@@ -24,7 +24,8 @@ vision/LLM model could be added later.
 
 | Model | Calls | Input tokens | Output tokens | Total tokens | Est. cost |
 |---|---|---|---|---|---|
-| RapidOCR (local) | 11 image inferences (935 text boxes) | n/a (images) | n/a | n/a | $0.00 (local CPU, ~25.0 s total, ~2.3 s/image) |
+| pypdf / Poppler pdftotext (local) | 4 PDFs, text cached by hash | n/a | n/a | n/a | $0.00 |
+| RapidOCR (local) | 11 image inferences (935 text boxes) | n/a (images) | n/a | n/a | $0.00 (local CPU, ~22.8 s total, ~2.1 s/image) |
 | Hosted LLM | 0 | 0 | 0 | 0 | $0.00 |
 | **Overall** | **11 local inferences, 0 API calls** | **0** | **0** | **0** | **$0.00** |
 
@@ -36,7 +37,7 @@ vision/LLM model could be added later.
 | Tokens per request (total / average) | 0 / 0 |
 | OCR inferences per request | 11 / 518 ≈ 0.021 (each screenshot is read once, shared by all requests) |
 | Estimated cost per request | $0.00 |
-| Wall-clock, full run with fresh OCR | 26.1 s (≈ 50 ms per request; ~25 s of it is OCR) on 4 vCPU x86_64 — OCR time varies with CPU load (20–36 s observed) |
+| Wall-clock, full run with fresh OCR | 23.8 s (≈ 46 ms per request; ~23 s of it is OCR) on 4 vCPU x86_64 — OCR time varies with CPU load (20–36 s observed) |
 | Wall-clock, full run with OCR cache | ≈ 1.2 s (identifier-indexed linking; ~0.6 ms per request at 10x scale) |
 
 ## Efficiency notes

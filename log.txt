@@ -258,3 +258,25 @@ repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
 worktree=main
 parent_agent=none
 
+## [2026-10-25T09:21:51Z] Second external review: ten loopholes reproduced, fixed, tested
+
+User Prompt (verbatim, secrets redacted):
+codex-6-luna also went through again and i want you to check if u have solved for the following, if not then do it: (pasted review listing ten loopholes: ambiguous workflow matches made definite; missing account evidence yields COMPLETE; foreign phone/hash decoy links; has_pii None treated as safe; retention not enforced; undeclared pdftotext dependency; uncertain intent defaults to deletion; run actions not filtered by audit_at; absence inferred from partial captures; OCR negation; plus suggested tests and a note that the repo archive contains the dataset)
+
+Agent Response Summary:
+Measured each risk on the real data first (0 unknown-PII, 0 absent/expired retained records, 0 uncited COMPLETE checks; 108 ambiguous runs of which 13 are pure 3+-way ties). Fixed all ten: 3+-way pure ties no longer asserted (expected-value argument; samples 2/3 tie-breaks right), fail-closed handling for unknown PII, missing retained records and uncited COMPLETE checks, identity blocker over phones and known hashes, PDF cache plus pypdf fallback, no-signal intent fails closed with multilingual access/marketing patterns, audit_at filter on attributed actions, SQL-only absence coverage, negation-aware OCR states. Added adversarial_checks.py (21/21, no placeholder assertions) and a stricter validator. Samples: status 1.000, precision 1.000, F1 0.987, sequence 0.875; 13 test answers lose a guessed step, no status changes. code.zip excludes dataset/.
+
+Actions:
+* edited code/audit/engine.py, activity.py, policy.py, intent.py, validate.py, evidence/{media,text_docs,registry}.py, main.py
+* added code/evaluation/adversarial_checks.py; updated reports, README, requirements
+* fresh-OCR full run; validator, samples, custom, adversarial, robustness suites
+* rebuilt code.zip and agent-trace.zip; committed and pushed
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
+worktree=main
+parent_agent=none
+

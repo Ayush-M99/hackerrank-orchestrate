@@ -127,13 +127,14 @@ class AuditEngine:
         return (o.observed_at, o.available_at, SOURCE_PRIORITY.get(o.source_kind, 0), o.evidence_id)
 
     # ---- linking ---------------------------------------------------------------
-    @staticmethod
-    def _links_subject(subject: Subject, o: Observation) -> bool:
+    def _links_subject(self, subject: Subject, o: Observation) -> bool:
         if subject.matches(o.contained):
             return True
-        foreign = Identifiers(emails=set(o.contained.emails), user_refs=set(o.contained.user_refs))
-        if not foreign.empty():
-            return False  # record names someone else; a matching lookup key is a decoy hit
+        c = o.contained
+        # The record itself names someone else (email, user ref, phone, or a known person's
+        # email hash): a matching lookup key is then a decoy hit, not a link.
+        if c.emails or c.user_refs or c.phones or (self.identities.owners(c) - {subject.user_id}):
+            return False
         return subject.matches(o.lookup)
 
     def episode_start(self, subject: Subject, requested_at: str) -> str:
@@ -200,11 +201,18 @@ class AuditEngine:
         since = self.episode_start(subject, req["requested_at"])
         resources = self.relevant_resources(subject, audit_at, since)
         account = self.workflow.account_for(case_id)
+        tie = self.workflow.tie_breaks.get(case_id)
+        if account and tie and tie["margin"] == 0 and tie["candidates"] > 2:
+            # Pure tie among 3+ runs: the pick is wrong more often than right, so do not assert it.
+            flags.append("unresolved_workflow_account")
+            account = ""
         if account:
             # The request concerns the account its own workflow run processed; other
             # accounts tied to the same person belong to earlier requests.
             resources = {r for r in resources if not r.startswith("account_")} | {account}
-        resources |= self.run_actions.get(case_id, set())
+        if account:
+            # Workflow actions attributed to this run, only those that had happened by the cutoff.
+            resources |= {rid for rid, t in self.run_actions.get(case_id, set()) if since < t <= audit_at}
         if case_id in self.workflow.ambiguous:
             flags.append("ambiguous_workflow_account")
 
@@ -219,7 +227,7 @@ class AuditEngine:
                                                   evidence_id=self.absence_evidence(rid, audit_at), inferred=True))
                 continue
             latest = history[-1]
-            a = assess(rid, latest.system_id or system_for_resource(rid), latest, history, self.rules)
+            a = assess(rid, latest.system_id or system_for_resource(rid), latest, history, self.rules, audit_at)
             if a:
                 assessments.append(a)
 
@@ -239,6 +247,12 @@ class AuditEngine:
             for rid in sorted(self.retained_resources(subject, since) - known):
                 assessments.append(Assessment(rid, system_for_resource(rid), "SECURITY_AUDIT_LOG", "RETAIN", True,
                                               verification="VERIFY_RECORD_PRESENT"))
+        if status == "COMPLETE":
+            unproven = [a for a in assessments if a.inferred and not a.evidence_id]
+            if unproven:
+                # A workflow claim alone does not prove absence: do not emit an uncited check.
+                assessments = [a for a in assessments if a not in unproven]
+                flags.append("account_absence_unproven")
         if status == "COMPLETE" and not any(a.verification and a.evidence_id for a in assessments):
             # No surviving trace of the subject. The labelled samples (case_04) grade this as
             # COMPLETE, so keep the status but flag it for human review instead of failing closed.
@@ -251,9 +265,10 @@ class AuditEngine:
     def plan(status: str, assessments: list[Assessment]) -> list[Step]:
         steps: list[Step] = []
         for a in assessments:
-            if status == "INCOMPLETE" and not a.compliant:
+            if status == "INCOMPLETE" and not a.compliant and a.finding:
                 steps.append(Step(OP_PHASE[a.finding], a.system_id, a.resource_id, a.finding,
                                   OP_STATE[a.finding], a.evidence_id))
+            if status == "INCOMPLETE" and not a.compliant and a.remediation:
                 steps.append(Step(OP_PHASE[a.remediation], a.system_id, a.resource_id, a.remediation,
                                   OP_STATE[a.remediation], ""))
             if a.verification:

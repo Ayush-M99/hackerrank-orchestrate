@@ -77,8 +77,18 @@ class Assessment:
     inferred: bool = False  # state inferred (no direct observation of the resource)
 
 
+RETENTION_FIELDS = ("retention_until", "retained_until", "retain_until")
+
+
+def retention_end(o: Observation) -> str:
+    for key, value in o.fields.items():
+        if key.rsplit(".", 1)[-1] in RETENTION_FIELDS and isinstance(value, str) and value[:4].isdigit():
+            return value
+    return ""
+
+
 def assess(resource_id: str, system_id: str, latest: Observation, history: list[Observation],
-           rules: dict) -> Assessment | None:
+           rules: dict, audit_at: str = "9999") -> Assessment | None:
     category = infer_category(history)
     action = treatment(category, rules)
     a = Assessment(resource_id, system_id, category, action, True, evidence_id=latest.evidence_id)
@@ -87,18 +97,23 @@ def assess(resource_id: str, system_id: str, latest: Observation, history: list[
         a.compliant = not exists
         a.finding, a.remediation, a.verification = "REPORT_REMAINING_RECORD", "DELETE_RECORD", "VERIFY_RECORD_ABSENT"
     elif action == "REDACT":
-        a.compliant = not exists or not latest.has_pii
+        # Unknown PII state (has_pii None) is not proof of redaction.
+        a.compliant = not exists or latest.has_pii is False
         a.finding, a.remediation, a.verification = "REPORT_EXPOSED_PII", "REDACT_RECORD", "VERIFY_RECORD_REDACTED"
         if not exists:
             a.verification = "VERIFY_RECORD_ABSENT"
     elif action == "ANONYMIZE":
-        a.compliant = not exists or not attributable(latest)
+        a.compliant = not exists or (latest.has_pii is False and not attributable(latest))
         a.finding, a.remediation, a.verification = "REPORT_EXPOSED_PII", "ANONYMIZE_RECORD", "VERIFY_RECORD_ANONYMIZED"
         if not exists:
             a.verification = "VERIFY_RECORD_ABSENT"
     elif action == "RETAIN":
-        a.compliant = True
-        a.verification = "VERIFY_RECORD_PRESENT" if exists else ""
+        until = retention_end(latest)
+        if until and until < audit_at:
+            return None  # retention period over: the RETAIN rule's condition no longer holds
+        # A record policy requires keeping must still be available.
+        a.compliant = exists
+        a.verification = "VERIFY_RECORD_PRESENT"
     elif action == "DISABLE":
         a.compliant = latest.enabled is False or not exists
         a.finding, a.remediation, a.verification = "REPORT_ACTIVE_DATA_FLOW", "DISABLE_DATA_FLOW", "VERIFY_DATA_FLOW_DISABLED"

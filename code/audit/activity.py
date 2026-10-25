@@ -94,6 +94,7 @@ class WorkflowMatcher:
         self.run_time = run_time
         self._propagate()
         self.ambiguous = {c for c, cands in self.candidates.items() if len(cands) > 1}
+        self.tie_breaks: dict[str, dict] = {}
 
     def break_ties(self, score) -> None:
         """Resolve remaining ties one request at a time: highest `score(case, account)`
@@ -109,6 +110,10 @@ class WorkflowMatcher:
                     if best is None or key < best[0]:
                         best = (key, case_id, rid)
             _, case_id, rid = best
+            scores = sorted((score(case_id, c) for c in self.candidates[case_id]), reverse=True)
+            # How the tie was broken: by a fingerprint margin, or by order alone among k candidates.
+            self.tie_breaks[case_id] = {"candidates": len(scores), "best": scores[0],
+                                        "margin": scores[0] - (scores[1] if len(scores) > 1 else 0)}
             self.candidates[case_id] = {rid}
             for other in open_cases:
                 if other != case_id and rid in self.candidates[other] and len(self.candidates[other]) > 1:
@@ -140,7 +145,7 @@ ACTION_TYPES = ("ANONYMIZE_RECORD", "REDACT_RECORD", "DISABLE_DATA_FLOW", "BLOCK
 
 
 def attribute_unowned_actions(activities: list[Activity], case_runs: dict, owned: set[str],
-                              tolerance: int = 1) -> dict[str, set[str]]:
+                              tolerance: int = 1) -> dict[str, set[tuple[str, str]]]:
     """Attribute workflow actions whose resource no evidence ties to anyone.
 
     `case_runs` maps case_id -> (account run time, reported_at). A run issues its
@@ -148,7 +153,8 @@ def attribute_unowned_actions(activities: list[Activity], case_runs: dict, owned
     For each action type the phase is estimated without labels as the mode of
     (action - run) mod 60s over all time-feasible (action, run) pairs: wrong pairings
     spread uniformly, the true phase piles up. An action is attributed only when
-    the closest phase match among feasible runs is unique.
+    the closest phase match among feasible runs is unique. Returns case_id -> {(resource_id,
+    event_time)} so callers can drop actions that happen after a case's audit cutoff.
     """
     runs = {c: (_ts(t), _ts(rep)) for c, (t, rep) in case_runs.items() if t}
     pending = [a for a in activities if a.event_type in ACTION_TYPES and not a.resource_id.startswith("account_")
@@ -178,7 +184,7 @@ def attribute_unowned_actions(activities: list[Activity], case_runs: dict, owned
         best = min((dist[c] for c in hits), default=None)
         closest = [c for c in hits if dist[c] == best]
         if len(closest) == 1:
-            out[closest[0]].add(a.resource_id)
+            out[closest[0]].add((a.resource_id, a.event_time))
     return out
 
 

@@ -21,6 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from audit.config import CACHE_DIR, DATASET_DIR, OUTPUT_PATH, case_sort_key  # noqa: E402
 from audit.engine import AuditEngine  # noqa: E402
 from audit.evidence.media import OCR_CACHE, OCR_STATS  # noqa: E402
+from audit.evidence.text_docs import PDF_STATS  # noqa: E402
 from audit.loaders import load_requests  # noqa: E402
 
 USAGE_PATH = CACHE_DIR / "usage.json"
@@ -45,9 +46,14 @@ def run(requests_file: str, out_path: Path, dataset_dir: Path, verbose: bool = F
         "requests_file": requests_file, "requests": len(results), "seconds_total": round(elapsed, 2),
         "llm_api_calls": 0, "llm_input_tokens": 0, "llm_output_tokens": 0, "estimated_cost_usd": 0.0,
         "ocr": {k: round(v, 2) if isinstance(v, float) else v for k, v in OCR_STATS.items()},
+        "pdf": dict(PDF_STATS),
         "observations": len(engine.observations), "flags": flags,
         "status_counts": {s: sum(r.status == s for r in results) for s in ("COMPLETE", "INCOMPLETE", "NOT_APPLICABLE")},
     }
+    unreadable = OCR_STATS["unreadable"] + PDF_STATS["unreadable"]
+    if unreadable:
+        print(f"WARNING: {len(unreadable)} evidence file(s) could not be read: {unreadable}. "
+              "Install code/requirements.txt (or keep code/cache/) for full results.", file=sys.stderr)
     if requests_file == "deletion_requests.csv":
         USAGE_PATH.parent.mkdir(parents=True, exist_ok=True)
         USAGE_PATH.write_text(json.dumps(usage, indent=2), encoding="utf-8")

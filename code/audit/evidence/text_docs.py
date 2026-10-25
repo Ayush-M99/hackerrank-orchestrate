@@ -1,12 +1,13 @@
 """Plain-text handover records and PDF documents (via pdftotext)."""
 from __future__ import annotations
 
+import hashlib
 import re
 import shutil
 import subprocess
 from pathlib import Path
 
-from ..config import system_for_resource
+from ..config import CACHE_DIR, system_for_resource
 from ..loaders import RESOURCE_TOKEN_RE
 from ..model import EMAIL_RE, USER_RE, Identifiers
 from .records import build_observation
@@ -31,11 +32,42 @@ def parse_text(path: Path, evidence_id: str, available_at: str) -> list:
     return obs
 
 
+PDF_CACHE = CACHE_DIR / "pdf"
+PDF_STATS = {"documents": 0, "cache_hits": 0, "pdftotext": 0, "pypdf": 0, "unreadable": []}
+
+
+def _extract(path: Path) -> tuple[str, str]:
+    if shutil.which("pdftotext"):
+        out = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, text=True)
+        if out.stdout.strip():
+            return out.stdout, "pdftotext"
+    try:
+        from pypdf import PdfReader  # pure-Python fallback when Poppler is not installed
+        text = "\n".join(page.extract_text() or "" for page in PdfReader(str(path)).pages)
+        if text.strip():
+            return text, "pypdf"
+    except ImportError:
+        pass
+    return "", ""
+
+
 def pdf_text(path: Path) -> str:
-    if not shutil.which("pdftotext"):
+    """Text of a PDF: cached by content hash, else pdftotext, else pypdf. An unreadable PDF is
+    recorded in PDF_STATS (and reported by main.py) instead of failing silently."""
+    PDF_STATS["documents"] += 1
+    digest = hashlib.sha256(path.read_bytes()).hexdigest()[:16]
+    cp = PDF_CACHE / f"{path.stem}.{digest}.txt"
+    if cp.exists():
+        PDF_STATS["cache_hits"] += 1
+        return cp.read_text(encoding="utf-8")
+    text, engine = _extract(path)
+    if not text:
+        PDF_STATS["unreadable"].append(path.name)
         return ""
-    out = subprocess.run(["pdftotext", "-layout", str(path), "-"], capture_output=True, text=True)
-    return out.stdout
+    PDF_STATS[engine] += 1
+    PDF_CACHE.mkdir(parents=True, exist_ok=True)
+    cp.write_text(text, encoding="utf-8")
+    return text
 
 
 RETAIN_RE = re.compile(r"retain(?:ed)?\s+until\s+(\d{1,2}\s+\w{3}\s+\d{4})", re.I)

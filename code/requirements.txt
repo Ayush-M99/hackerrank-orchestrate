@@ -1,1 +1,2 @@
-rapidocr-onnxruntime==1.2.3  # local OCR for screenshot evidence (CPU, ONNX). Optional: without it screenshots fall back to code/cache/ocr
+rapidocr-onnxruntime==1.2.3  # local OCR for screenshot evidence (CPU, ONNX); without it the cache in code/cache/ocr is used
+pypdf>=4.0                   # PDF text when Poppler pdftotext is not installed; without both the cache in code/cache/pdf is used

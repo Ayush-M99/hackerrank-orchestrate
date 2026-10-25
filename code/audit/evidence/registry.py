@@ -44,10 +44,11 @@ def load_observations(dataset_dir=DATASET_DIR, verbose: bool = False,
         if path.suffix.lower() == ".sql":
             for system, captured in sql_scope(path).items():
                 coverage.append((entry["captured_at"], captured or entry["captured_at"], system, entry["file_id"]))
-    # Full snapshots (SQL captures, snapshot bundles) cover whole systems: a resource of a
+    # Full SQL captures cover whole systems: a resource of a
     # covered system that is missing from the capture was absent at capture time.
+    # JSON snapshot bundles are curated extracts, not full captures, so only SQL dumps count.
     for o in observations:
-        if o.source_kind in ("sql", "snapshot"):
+        if o.source_kind == "sql":
             coverage.append((o.available_at, o.observed_at, o.system_id, o.evidence_id))
     report["_coverage"] = sorted(set(coverage))
     if verbose:

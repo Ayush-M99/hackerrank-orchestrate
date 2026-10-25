@@ -6,6 +6,7 @@ All numbers come from the scripts in this folder:
 python3 code/evaluation/main.py          # 32 labelled samples: metrics + per-case diffs
 python3 code/evaluation/custom_cases.py  # 9 custom trap cases built by us
 python3 code/evaluation/robustness.py    # perturbation / robustness probes on the real dataset
+python3 code/evaluation/adversarial_checks.py  # 21 targeted checks, one per externally reported failure mode
 python3 -m audit.validate ../output.csv  # (from code/) contract checks on the 518-row submission
 ```
 
@@ -24,9 +25,9 @@ python3 -m audit.validate ../output.csv  # (from code/) contract checks on the 5
 | Metric | Score |
 |---|---|
 | **Case-level status accuracy** | **1.000** (32/32) |
-| Step precision | 0.995 |
+| Step precision | 1.000 |
 | Step recall | 0.974 |
-| **Step F1** | **0.984** |
+| **Step F1** | **0.987** |
 | **Evidence accuracy** | **1.000** |
 | **Sequence accuracy (exact array)** | **0.875** (28/32) |
 | Field accuracy — phase | 0.979 |
@@ -58,6 +59,7 @@ Each row is one change, measured with `python3 code/evaluation/main.py` immediat
 | 7 | Tie-breaking ambiguous runs by phase agreement of the subject's own evidence-linked actions, strictly one-to-one (fixed a bug giving two requests the same run) | 1.000 | 0.984 | 1.000 | 0.875 |
 | 8 | **Local OCR for screenshots** (8 test cases had *no* steps without it) — first version regressed samples to 0.812 by attaching old screenshots to newer requests | 1.000 | 0.974 | 1.000 | 0.812 |
 | 9 | **Episode scoping:** a person can file several requests; evidence up to an earlier request's `audit_at` belongs to that request | 1.000 | 0.984 | 1.000 | 0.875 |
+| 11 | **Second review (fail-closed hardening)**: 3+-way pure workflow ties no longer asserted; unknown PII / missing retained records / uncited COMPLETE checks fail closed; identity blocker covers phones and known hashes; PDF cache + `pypdf` fallback; negation-aware OCR states; no-signal intent fails closed. Samples: precision 0.995 → 1.000; 13 test answers lose a guessed step, 0 statuses change | 1.000 | 0.987 | 1.000 | 0.875 |
 | 10 | **Review fixes** (see "Independent cross-check"): pipe-delimited logs lost their trace id; screenshot-only rows need corroboration; multilingual/export/unsubscribe intent patterns. Samples unchanged; **15 of 518 test answers changed**, removing false "remaining account" findings and adding real ones | 1.000 | 0.984 | 1.000 | 0.875 |
 
 ## Custom evaluation cases (created by us)
@@ -159,3 +161,21 @@ contradictory observations. "No evidence ⇒ COMPLETE" was tested as fail-closed
 - **Free-form intent.** Rules cover the dataset's languages and common non-deletion actions; an LLM classifier generalises better to unseen phrasing. LLM-only pipelines (K2, Gemini Flash, …) are in turn prone to hallucinated resource ids, mis-ordered steps and citations of evidence captured after `audit_at` — all of which are enforced here by code and checked by `audit.validate`.
 - **Workflow-run ties.** 108 requests needed tie-breaking; ties without any evidence-linked actions fall back to the earliest run (sample `case_23` is such a coin flip).
 - **Unlinkable subjects.** Records with no identifier in any participant file (samples 04/18/20) cannot be recovered by any method.
+
+## Second external review: ten reported loopholes
+
+Each claim was reproduced, measured on the real data, fixed, and locked in by
+`adversarial_checks.py` (21/21). "In data" = how often the situation occurs in the 518 + 32 requests.
+
+| # | Reported loophole | In data | Resolution |
+|---|---|---|---|
+| 1 | Ambiguous workflow matches become definite answers | 108 ambiguous: 9 broken by fingerprint margin, 40 pure 2-way, 13 pure 3+-way (samples: 2/3 tie-breaks right; 28/28 unambiguous right) | 3+-way pure ties are **not asserted** (flag `unresolved_workflow_account`); expected F1 of a 1-in-3 guess is negative, of a 1-in-2 guess slightly positive, so 2-way and margin-resolved picks stay. Sample precision rose to 1.000 (case_23's wrong account removed) |
+| 2 | Workflow claim / missing observation yields COMPLETE | 0 uncited COMPLETE checks | An inferred account without absence evidence is dropped from COMPLETE (flag `account_absence_unproven`); the validator now rejects any uncited COMPLETE step. Status itself stays COMPLETE when nothing survives, because sample case_04 is graded that way |
+| 3 | Foreign phone / hash not blocking a decoy link | not observed | `_links_subject` blocks on any contained email, user ref, phone or a hash belonging to another known person |
+| 4 | `has_pii=None` treated as anonymised/redacted | 0 | Unknown PII state is non-compliant for REDACT and ANONYMIZE |
+| 5 | Retention not enforced | 0 absent / 0 expired | A missing retained record is a violation (verify PRESENT); a record past `retention_until` is no longer certified as retained |
+| 6 | PDFs silently empty without Poppler | reproduced (case_07) | PDF text cached by content hash (`code/cache/pdf/`), `pypdf` fallback declared in requirements; unreadable files are reported at run time |
+| 7 | No-signal intent defaults to deletion | 1 sample text affected by the mixed-signal rule | No signal ⇒ NOT_APPLICABLE (fail closed); access/copy/marketing patterns in fr/es/de/pt/ja/ko; mixed texts follow the majority signal. All 550 texts still classify as before (10 non-deletion) |
+| 8 | Attributed actions not filtered by `audit_at` | not observed | Actions carry their event time and are kept only in (`episode start`, `audit_at`] |
+| 9 | Absence inferred from partial captures | n/a | Only SQL dumps count as full-system coverage; JSON snapshot bundles no longer do |
+| 10 | OCR states ignore negation | n/a | Negation-aware state words ("not blocked", "not running", "not deleted"); unreadable screenshots are reported |

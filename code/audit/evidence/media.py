@@ -32,7 +32,7 @@ RESTORE_BLOCKED_WORDS = ("restore blocked", "blocked", "legal lock", "restore di
 ABSENT_WORDS = ("not found", "deleted", "no results", "0 hits", "purged")
 
 _engine = None
-OCR_STATS = {"images": 0, "ocr_model_runs": 0, "cache_hits": 0, "boxes": 0, "seconds": 0.0}
+OCR_STATS = {"images": 0, "ocr_model_runs": 0, "cache_hits": 0, "boxes": 0, "seconds": 0.0, "unreadable": []}
 
 
 def _ocr_engine():
@@ -101,17 +101,37 @@ def identifiers_in(text: str) -> Identifiers:
     return ids
 
 
+NEGATION_RE = re.compile(r"\b(?:not|no|never|isn't|is not|wasn't|cannot|can't|un)[\s-]*$")
+
+
+def _says(text: str, words) -> bool | None:
+    """True if a state word appears affirmatively, False if only negated ("not blocked"), None if absent."""
+    seen = None
+    for w in words:
+        for m in re.finditer(re.escape(w), text):
+            negated = bool(NEGATION_RE.search(text[max(0, m.start() - 12):m.start()]))
+            if not negated:
+                return True
+            seen = False
+    return seen
+
+
 def _state(text: str) -> dict:
     t = text.lower()
     state = {}
-    if any(w in t for w in ABSENT_WORDS):
+    absent = _says(t, ABSENT_WORDS)
+    if absent is True:
         state["exists"] = False
-    if any(w in t for w in DISABLED_WORDS):
+    disabled, enabled = _says(t, DISABLED_WORDS), _says(t, ENABLED_WORDS)
+    if disabled is True or enabled is False:
         state["enabled"] = False
-    elif any(w in t for w in ENABLED_WORDS):
+    elif enabled is True or disabled is False:
         state["enabled"] = True
-    if any(w in t for w in RESTORE_BLOCKED_WORDS):
+    blocked = _says(t, RESTORE_BLOCKED_WORDS)
+    if blocked is True:
         state["restore_allowed"] = False
+    elif blocked is False:
+        state["restore_allowed"] = True  # "not blocked": restorable
     return state
 
 
@@ -147,7 +167,10 @@ def parse_image(path: Path, evidence_id: str, available_at: str, aliases: dict |
     try:
         boxes = ocr_boxes(path)
     except ImportError:
-        return []  # OCR engine not installed: screenshots contribute nothing (flagged downstream)
+        OCR_STATS["unreadable"].append(path.name)  # no OCR engine and no cache: reported by main.py
+        return []
+    if not boxes:
+        OCR_STATS["unreadable"].append(path.name)
     records = screen_records(boxes, aliases or {})
     if not records and catalog_links:
         # No resource id printed (e.g. reference registries): use the catalog entry

@@ -26,6 +26,8 @@ def validate(path: Path = OUTPUT_PATH, dataset_dir: Path = DATASET_DIR) -> list[
     if header != ["case_id", "deletion_status", "steps_json"]:
         errors.append(f"bad header {header}")
     ids = [r[0] for r in rows]
+    if len(set(ids)) != len(ids):
+        errors.append("duplicate case_id rows")
     if ids != sorted(requests, key=case_sort_key):
         errors.append("case_id set/order differs from deletion_requests.csv (natural case_id order)")
     if len(rows) != len(requests):
@@ -62,6 +64,8 @@ def validate(path: Path = OUTPUT_PATH, dataset_dir: Path = DATASET_DIR) -> list[
             if s["phase"] == "REMEDIATION" or (status == "INCOMPLETE" and s["phase"] == "VERIFICATION"):
                 if ev:
                     errors.append(f"{where} step {i} future step must have empty evidence_id")
+            elif status == "COMPLETE" and not ev:
+                errors.append(f"{where} step {i} COMPLETE check must cite evidence")
             elif ev:
                 if ev not in evidence_time:
                     errors.append(f"{where} step {i} unknown evidence {ev}")
