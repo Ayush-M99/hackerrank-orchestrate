@@ -399,3 +399,22 @@ repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
 worktree=main
 parent_agent=none
 
+## [2026-10-25T09:54:48Z] Which API keys are needed
+
+User Prompt (verbatim, secrets redacted):
+so which api keys do u need? i can give them all and then u can decide which works best, gimme a list
+
+Agent Response Summary:
+Explained that a single NVIDIA build key covers every hosted model in the plan (agent, intent, vision, Nemotron Parse, comparison models); OpenAI (currently zero balance) and Anthropic keys are optional extra comparison rows. Listed the domains each provider needs in Allowed domains, stressing that integrate.api.nvidia.com must be allowed before any key works. Plan: tool-call test each candidate, compare on samples, pick by measured score.
+
+Actions:
+* no code changes; appended this log entry
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
+worktree=main
+parent_agent=none
+
