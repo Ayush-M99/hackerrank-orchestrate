@@ -609,3 +609,28 @@ branch=main
 repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
 worktree=main
 parent_agent=none
+
+## [2026-10-25T11:59:24Z] Pre-submission checklist against the official requirements
+
+User Prompt (verbatim, secrets redacted):
+just a final check before submitting: [pasted challenge description and upload-page screenshot: Upload Code / Upload Output / Upload Transcript]
+
+Agent Response Summary:
+Checked every requirement against the submission:
+- reads the CSVs and media files, and writes output.csv in the exact schema (518 rows, validator 0 problems);
+- the evaluation workflow is included;
+- no case-id literals appear in the prediction code;
+- code.zip holds code/ plus the root README, with no dataset/, venv or caches, and is 0.66 MB against the 50 MB limit;
+- log.txt follows the AGENTS.md format.
+Mapped the files to the three upload steps and noted that agent-trace.zip is not part of this upload form.
+
+Actions:
+* grep for hardcoded case ids; inspected code.zip layout and output/log headers; appended this log entry
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
+worktree=main
+parent_agent=none
