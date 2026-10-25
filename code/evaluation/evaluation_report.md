@@ -4,7 +4,8 @@ All numbers come from the scripts in this folder:
 
 ```bash
 python3 code/evaluation/main.py          # 32 labelled samples: metrics + per-case diffs
-python3 code/evaluation/custom_cases.py  # 8 custom trap cases built by us
+python3 code/evaluation/custom_cases.py  # 9 custom trap cases built by us
+python3 code/evaluation/robustness.py    # perturbation / robustness probes on the real dataset
 python3 -m audit.validate ../output.csv  # (from code/) contract checks on the 518-row submission
 ```
 
@@ -38,7 +39,7 @@ python3 -m audit.validate ../output.csv  # (from code/) contract checks on the 5
 Full submission (518 requests): validator reports **0 contract problems** (header, row count and
 order, valid JSON, consecutive `step_no`, allowed phase/operation/state triples, canonical order,
 no evidence captured after `audit_at`, empty `evidence_id` on future steps, every remediated
-resource verified). Status mix: 360 INCOMPLETE, 148 COMPLETE, 10 NOT_APPLICABLE — the 10
+resource verified). Status mix: 358 INCOMPLETE, 150 COMPLETE, 10 NOT_APPLICABLE — the 10
 non-deletion requests match the 10 independent `CLASSIFY_REQUEST … non-deletion` events in
 `system_activity.csv`.
 
@@ -57,6 +58,7 @@ Each row is one change, measured with `python3 code/evaluation/main.py` immediat
 | 7 | Tie-breaking ambiguous runs by phase agreement of the subject's own evidence-linked actions, strictly one-to-one (fixed a bug giving two requests the same run) | 1.000 | 0.984 | 1.000 | 0.875 |
 | 8 | **Local OCR for screenshots** (8 test cases had *no* steps without it) — first version regressed samples to 0.812 by attaching old screenshots to newer requests | 1.000 | 0.974 | 1.000 | 0.812 |
 | 9 | **Episode scoping:** a person can file several requests; evidence up to an earlier request's `audit_at` belongs to that request | 1.000 | 0.984 | 1.000 | 0.875 |
+| 10 | **Review fixes** (see "Independent cross-check"): pipe-delimited logs lost their trace id; screenshot-only rows need corroboration; multilingual/export/unsubscribe intent patterns. Samples unchanged; **15 of 518 test answers changed**, removing false "remaining account" findings and adding real ones | 1.000 | 0.984 | 1.000 | 0.875 |
 
 ## Custom evaluation cases (created by us)
 
@@ -73,8 +75,9 @@ real engine, and compares status and every `(operation, resource_id, evidence_id
 | `restore_before_delete` | Restorable backup + remaining export | BLOCK_RESTORE ordered before DELETE | PASS |
 | `tombstone_with_pii` | Deleted-account tombstone still shows the email | REDACT (keep reference), not DELETE | PASS |
 | `non_deletion_other_language` | Spanish "change my phone, I don't want to close the account" | NOT_APPLICABLE, `[]` | PASS (after fix) |
+| `pipe_format_log` | `ts \| LVL \| svc \| trace \| event \| kv` log: lookup key and search hit joined by the trace column | INCOMPLETE: REMAINING search entry | PASS (after fix) |
 
-**Result: 8/8.** The last case initially **failed** — negations were only recognised in English —
+**Result: 9/9.** The last case initially **failed** — negations were only recognised in English —
 which led to multilingual negative patterns (es/pt/fr/de/ja/ko). Re-checking all 550 real request
 texts afterwards showed no change in their classification (10 non-deletion, no new false negatives).
 
@@ -86,7 +89,7 @@ texts afterwards showed no change in their classification (10 non-deletion, no n
 | case_18, case_20 | missing one retained `audit_record` each | The record id appears in **no** participant file (evidence ceiling). |
 | case_23 | `account_7015` instead of `account_410` | Two runs with identical result (FAILED) in the same window and no evidence-linked actions to fingerprint: a genuine tie, broken deterministically. |
 
-Ceiling given the data: 29–30/32 exact. 112 test requests are flagged `ambiguous_workflow_account`
+Ceiling given the data: 29–30/32 exact. 108 test requests are flagged `ambiguous_workflow_account`
 (resolved by fingerprint or deterministic tie-break) and 10 `no_account_observation`
 (hand-made screenshot families whose account is not in the data).
 
@@ -101,3 +104,56 @@ Ceiling given the data: 29–30/32 exact. 112 test requests are flagged `ambiguo
 7. **OCR artefacts** (`audit_record_oo3`, `1data_flow_9846`, emails glued to ids with `·`/`-`) → OCR-tolerant id regex and token cleaning before identifier extraction.
 8. **Repeat requesters** (three people filed two requests each) → episode scoping (row 9).
 9. **English-only intent negations** → multilingual patterns (custom case 8).
+
+## Independent cross-check against a second agent's solution
+
+A second, independently built solution to the same task (same dataset, verified identical except
+line endings) was run through the **same scorer**; the scorer reproduced that agent's own reported
+numbers exactly, so the comparison is like-for-like.
+
+| Samples (32) | Other agent | This solution |
+|---|---|---|
+| Status accuracy | 1.000 | 1.000 |
+| Step precision / recall | 0.956 / 0.782 | **0.995 / 0.974** |
+| Step F1 | 0.860 | **0.984** |
+| Evidence accuracy | 1.000 | 1.000 |
+| Exact sequence | 0.188 | **0.875** |
+
+On the 518 unlabelled requests the two agree on 445 statuses and 2,185 steps. Every disagreement
+class was traced to raw evidence:
+
+| Disagreement | Verdict | Root cause |
+|---|---|---|
+| Other reports 18 accounts as still present | **other wrong** | evidence says `result="NOT_FOUND"` at audit time — consistent with a substring test matching `FOUND` inside `NOT_FOUND` |
+| Other reports support records with only `customer_reference` left as exposed PII | **other wrong** | gold samples (e.g. `support_4715`) grade exactly that shape as REDACTED |
+| Other reports restore risk / active flow on `restore_allowed '0'`, `BLOCKED`, `DISABLED` | **other wrong** | string `'0'` treated as truthy; result tokens mis-mapped |
+| Mine reports search hits / PII scans in cloud-runtime and syslog logs | **mine right** | raw lines show `result="hit"` and `message_pii_scan matched_value=<subject email>`; the other parser skips those syntaxes |
+| Other links search / flow / backup records in `operations_stream_*` logs that mine missed | **other right → fixed here** | my pipe-format regex expected a word after the timestamp, so all 231 lines lost their trace id; fixed and covered by custom case `pipe_format_log` |
+| Mine verified six audit rows from one security-explorer screenshot | **mine over-reported → fixed** | screenshot-only rows now need corroboration (catalog link or another source); one audit record remains, matching every gold sample |
+
+The other agent's own adversarial review listed nine failure modes; each was checked here:
+screenshots (handled by local OCR), multilingual non-deletion (patterns added + custom case),
+missing primary-account verification (workflow-run matching), `REDACTED` profile treated as
+complete (here a profile must be absent, so it is reported), and — measured on this dataset —
+**0** emails shared by two users, **0** resource ids spanning systems, **0** same-instant
+contradictory observations. "No evidence ⇒ COMPLETE" was tested as fail-closed, but sample
+`case_04` is graded COMPLETE with no surviving trace, so the engine keeps COMPLETE and emits a
+`no_verifiable_evidence` flag instead.
+
+## Robustness suite (`robustness.py`)
+
+| Probe | Result |
+|---|---|
+| Determinism: two full runs | byte-identical |
+| Shuffle row order of all six input CSVs | 0 answers change |
+| Upper-case / pad / title-case request emails | 0 answers change |
+| Move every `audit_at` 3 days earlier | no crash; validator finds no evidence cited after the new cutoff |
+| Remove all screenshots | 8 statuses / 11 step lists change — OCR evidence is load-bearing for those cases |
+| 21 unseen multilingual deletion / non-deletion phrasings (written for this probe) | 1.00 after adding export / unsubscribe / address-update patterns (0.86 before). These phrasings were also used to extend the rules, so this is regression coverage, not proof of generalisation; free-form intents remain the main risk of a rules-only design, and an LLM fallback for texts with no rule signal is the recommended extension. |
+
+## Where this design can still fail (and how LLM-based designs differ)
+
+- **New evidence syntax or screen layout.** Parsers are generic (key=value, JSON, SQL, OCR geometry) but a new format can still be silently skipped — exactly what happened with pipe logs. Mitigation: parse-coverage check per file (every line with a `resource_id` should carry an event and trace unless it is a ledger line), now part of the review workflow.
+- **Free-form intent.** Rules cover the dataset's languages and common non-deletion actions; an LLM classifier generalises better to unseen phrasing. LLM-only pipelines (K2, Gemini Flash, …) are in turn prone to hallucinated resource ids, mis-ordered steps and citations of evidence captured after `audit_at` — all of which are enforced here by code and checked by `audit.validate`.
+- **Workflow-run ties.** 108 requests needed tie-breaking; ties without any evidence-linked actions fall back to the earliest run (sample `case_23` is such a coin flip).
+- **Unlinkable subjects.** Records with no identifier in any participant file (samples 04/18/20) cannot be recovered by any method.

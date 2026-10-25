@@ -16,7 +16,7 @@ from .records import build_observation, to_bool
 TS_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z)\s+(.*)$")
 KV_RE = re.compile(r'([A-Za-z_][\w.]*)=("(?:[^"\\]|\\.)*"|\S+)')
 SYSLOG_RE = re.compile(r"^<\d+>\d+\s+(\S+)\s+(\S+)\s+(\S+)\s+\S+\s+\S+\s+(.*)$")
-PIPE_RE = re.compile(r"^(\w+)\s*\|\s*(\S+)\s*\|\s*(\S+)\s*\|\s*(\S+)\s*\|\s*(.*)$")
+PIPE_RE = re.compile(r"^\|?\s*(\w+)\s*\|\s*(\S+)\s*\|\s*(\S+)\s*\|\s*(\S+)\s*\|\s*(.*)$")  # "ts | LVL | svc | trace | event | kv"
 BRACKET_RE = re.compile(r"^\[(\w+)\]\s+\[(\S+)\]\s+\[(\S+)\]\s+(\w+):\s*(.*)$")
 
 LOOKUP_KEYS = ("lookup_key", "match_key", "scan_key", "subject_key", "correlation_key", "lookup_value",

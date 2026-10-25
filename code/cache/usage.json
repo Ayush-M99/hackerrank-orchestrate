@@ -1,7 +1,7 @@
 {
   "requests_file": "deletion_requests.csv",
   "requests": 518,
-  "seconds_total": 27.48,
+  "seconds_total": 41.41,
   "llm_api_calls": 0,
   "llm_input_tokens": 0,
   "llm_output_tokens": 0,
@@ -11,16 +11,16 @@
     "ocr_model_runs": 11,
     "cache_hits": 0,
     "boxes": 935,
-    "seconds": 21.54
+    "seconds": 35.46
   },
   "observations": 2919,
   "flags": {
     "no_account_observation": 10,
-    "ambiguous_workflow_account": 112
+    "ambiguous_workflow_account": 108
   },
   "status_counts": {
-    "COMPLETE": 148,
-    "INCOMPLETE": 360,
+    "COMPLETE": 150,
+    "INCOMPLETE": 358,
     "NOT_APPLICABLE": 10
   }
 }

@@ -93,6 +93,17 @@ CASES = [
              'event=connector_config_read_started subject_key="test.person@example.com" attempt=1',
              '2026-09-12T08:59:02Z level=WARN service=integration_service trace_id=tr-1 resource_id=data_flow_9001 '
              'event=connector_heartbeat enabled=true scheduler_registered=true'])]),
+    Case("pipe_format_log", "pipe-delimited log: lookup key and search hit joined by the trace column",
+         "Please delete my account.", "INCOMPLETE",
+         [("REPORT_REMAINING_RECORD", "search_9003", "evidence_02"), ("DELETE_RECORD", "search_9003", ""),
+          ("VERIFY_RECORD_ABSENT", "account_9001", ""), ("VERIFY_RECORD_ABSENT", "search_9003", ""),
+          ("VERIFY_RECORD_PRESENT", "audit_record_9001", "")],
+         ledger=[("2026-09-10T09:00:00Z", BASE)],
+         logs=[("2026-09-12T09:00:00Z", [
+             '2026-09-12T08:59:00Z | DEBUG | search_service | tr-7 | index_query_started | instance="s-1" '
+             'match_key="test.person@example.com" attempt="1"',
+             '2026-09-12T08:59:01Z | INFO | search_service | tr-7 | index_query_completed | instance="s-1" '
+             'resource_id="search_9003" index="customer_directory_v3" result="hit"'])]),
     Case("restore_before_delete", "restorable backup + remaining export: block restore is ordered before delete",
          "Please erase my account and anything that could bring it back.", "INCOMPLETE",
          [("REPORT_REMAINING_RECORD", "export_9001", "evidence_01"), ("REPORT_RESTORE_RISK", "backup_9001", "evidence_01"),

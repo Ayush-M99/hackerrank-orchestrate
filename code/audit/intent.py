@@ -17,6 +17,8 @@ NEGATIVE_PATTERNS = [
     r"still (?:use|need|want)", r"marketing lists only", r"stop the promotional",
     r"information request", r"copy of (?:the|my|last)", r"download my", r"reset(?:ting)? the login",
     r"correct it", r"misspelled", r"out of date", r"change the email",
+    r"keep(?:ing)? (?:my|the) account", r"\bunsubscribe\b", r"(?:send|give|provide) me (?:an? )?(?:export|copy)",
+    r"\bupdate my (?:shipping |billing |delivery )?(?:address|email|phone|name|number)",
     # es / pt / fr / de / ja / ko: "don't close/delete", "keep using", change/correct requests
     r"no (?:quiero|deseo) (?:cerrar|eliminar|borrar)", r"seguir usando", r"cambi(?:ar|en) mi",
     r"n[ãa]o (?:quero|desejo) (?:fechar|excluir|apagar)", r"continuar usando", r"alterar (?:o|meu|minha)",
