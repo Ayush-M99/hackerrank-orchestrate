@@ -1,0 +1,530 @@
+[
+ {
+  "x": 242,
+  "y": 20,
+  "text": "BridgeOps",
+  "conf": 0.871
+ },
+ {
+  "x": 487,
+  "y": 20,
+  "text": "Search connectors...",
+  "conf": 0.899
+ },
+ {
+  "x": 1634,
+  "y": 21,
+  "text": "Production Help",
+  "conf": 0.891
+ },
+ {
+  "x": 55,
+  "y": 24,
+  "text": "Northstar Shop",
+  "conf": 0.868
+ },
+ {
+  "x": 244,
+  "y": 80,
+  "text": "Northstar Shop/BridgeOps / Connections",
+  "conf": 0.872
+ },
+ {
+  "x": 52,
+  "y": 99,
+  "text": "Connections",
+  "conf": 0.853
+ },
+ {
+  "x": 245,
+  "y": 104,
+  "text": "Connections",
+  "conf": 0.879
+ },
+ {
+  "x": 571,
+  "y": 106,
+  "text": "12 connectors",
+  "conf": 0.856
+ },
+ {
+  "x": 1651,
+  "y": 106,
+  "text": "Export",
+  "conf": 0.791
+ },
+ {
+  "x": 1592,
+  "y": 107,
+  "text": "Filter",
+  "conf": 0.763
+ },
+ {
+  "x": 1722,
+  "y": 108,
+  "text": "Actions",
+  "conf": 0.787
+ },
+ {
+  "x": 244,
+  "y": 135,
+  "text": "PRODUCTION -eu-west -07Aug 2026 08:00 UTC",
+  "conf": 0.883
+ },
+ {
+  "x": 50,
+  "y": 140,
+  "text": "Topology",
+  "conf": 0.887
+ },
+ {
+  "x": 246,
+  "y": 174,
+  "text": "Topology",
+  "conf": 0.883
+ },
+ {
+  "x": 328,
+  "y": 176,
+  "text": "Throughput",
+  "conf": 0.908
+ },
+ {
+  "x": 424,
+  "y": 176,
+  "text": "Recent deliveries",
+  "conf": 0.843
+ },
+ {
+  "x": 51,
+  "y": 185,
+  "text": "Monitoring",
+  "conf": 0.885
+ },
+ {
+  "x": 51,
+  "y": 231,
+  "text": "Events",
+  "conf": 0.82
+ },
+ {
+  "x": 256,
+  "y": 232,
+  "text": "Healthy",
+  "conf": 0.751
+ },
+ {
+  "x": 565,
+  "y": 232,
+  "text": "Events / hour",
+  "conf": 0.903
+ },
+ {
+  "x": 873,
+  "y": 232,
+  "text": "Delivery p95",
+  "conf": 0.853
+ },
+ {
+  "x": 1180,
+  "y": 232,
+  "text": "Backlog",
+  "conf": 0.846
+ },
+ {
+  "x": 1490,
+  "y": 233,
+  "text": "Destination health",
+  "conf": 0.874
+ },
+ {
+  "x": 1488,
+  "y": 247,
+  "text": "Healthy",
+  "conf": 0.874
+ },
+ {
+  "x": 256,
+  "y": 251,
+  "text": "12",
+  "conf": 0.54
+ },
+ {
+  "x": 565,
+  "y": 251,
+  "text": "4,113",
+  "conf": 0.702
+ },
+ {
+  "x": 872,
+  "y": 251,
+  "text": "1.8 s",
+  "conf": 0.807
+ },
+ {
+  "x": 1180,
+  "y": 251,
+  "text": "18",
+  "conf": 0.52
+ },
+ {
+  "x": 51,
+  "y": 279,
+  "text": "Destinations",
+  "conf": 0.895
+ },
+ {
+  "x": 51,
+  "y": 321,
+  "text": "Settings",
+  "conf": 0.839
+ },
+ {
+  "x": 258,
+  "y": 327,
+  "text": "Topology",
+  "conf": 0.887
+ },
+ {
+  "x": 1217,
+  "y": 329,
+  "text": "Updated moments ago - 4 records",
+  "conf": 0.881
+ },
+ {
+  "x": 1439,
+  "y": 330,
+  "text": "data_flow_1121",
+  "conf": 0.876
+ },
+ {
+  "x": 254,
+  "y": 368,
+  "text": "Connector",
+  "conf": 0.889
+ },
+ {
+  "x": 1138,
+  "y": 368,
+  "text": "Events/hour",
+  "conf": 0.907
+ },
+ {
+  "x": 778,
+  "y": 370,
+  "text": "Selector",
+  "conf": 0.834
+ },
+ {
+  "x": 1009,
+  "y": 370,
+  "text": "Mode",
+  "conf": 0.637
+ },
+ {
+  "x": 484,
+  "y": 371,
+  "text": "Destination",
+  "conf": 0.87
+ },
+ {
+  "x": 1277,
+  "y": 371,
+  "text": "Last contact",
+  "conf": 0.888
+ },
+ {
+  "x": 1554,
+  "y": 376,
+  "text": "Healthy",
+  "conf": 0.816
+ },
+ {
+  "x": 1438,
+  "y": 377,
+  "text": "Status",
+  "conf": 0.856
+ },
+ {
+  "x": 1139,
+  "y": 405,
+  "text": "1,284",
+  "conf": 0.746
+ },
+ {
+  "x": 1278,
+  "y": 405,
+  "text": "07:59:42",
+  "conf": 0.819
+ },
+ {
+  "x": 278,
+  "y": 406,
+  "text": "data_flow_1121",
+  "conf": 0.896
+ },
+ {
+  "x": 483,
+  "y": 406,
+  "text": "customer_analytics_warehouse",
+  "conf": 0.944
+ },
+ {
+  "x": 778,
+  "y": 406,
+  "text": "jain.aditi@gmail.com",
+  "conf": 0.899
+ },
+ {
+  "x": 1011,
+  "y": 406,
+  "text": "Continuous",
+  "conf": 0.844
+ },
+ {
+  "x": 1438,
+  "y": 409,
+  "text": "Owner",
+  "conf": 0.828
+ },
+ {
+  "x": 1555,
+  "y": 411,
+  "text": "Data Platform",
+  "conf": 0.869
+ },
+ {
+  "x": 1437,
+  "y": 442,
+  "text": "Destination",
+  "conf": 0.888
+ },
+ {
+  "x": 1555,
+  "y": 444,
+  "text": "customer_analytics_warehouse",
+  "conf": 0.937
+ },
+ {
+  "x": 1138,
+  "y": 446,
+  "text": "842",
+  "conf": 0.71
+ },
+ {
+  "x": 777,
+  "y": 447,
+  "text": "lucia-torres@gmail.com",
+  "conf": 0.918
+ },
+ {
+  "x": 1011,
+  "y": 447,
+  "text": "Continuous",
+  "conf": 0.841
+ },
+ {
+  "x": 1278,
+  "y": 447,
+  "text": "07:59:36",
+  "conf": 0.847
+ },
+ {
+  "x": 274,
+  "y": 448,
+  "text": "1data_flow_9846",
+  "conf": 0.861
+ },
+ {
+  "x": 484,
+  "y": 448,
+  "text": "customer_analytics_warehouse",
+  "conf": 0.907
+ },
+ {
+  "x": 258,
+  "y": 449,
+  "text": "[2]",
+  "conf": 0.698
+ },
+ {
+  "x": 1438,
+  "y": 475,
+  "text": "Selector",
+  "conf": 0.888
+ },
+ {
+  "x": 1554,
+  "y": 477,
+  "text": "jain.aditi@gmail.com",
+  "conf": 0.916
+ },
+ {
+  "x": 1139,
+  "y": 487,
+  "text": "650",
+  "conf": 0.729
+ },
+ {
+  "x": 1011,
+  "y": 488,
+  "text": "Continuous",
+  "conf": 0.834
+ },
+ {
+  "x": 1278,
+  "y": 488,
+  "text": "07:59:28",
+  "conf": 0.856
+ },
+ {
+  "x": 279,
+  "y": 489,
+  "text": "Order notifications",
+  "conf": 0.832
+ },
+ {
+  "x": 483,
+  "y": 489,
+  "text": "notification_service",
+  "conf": 0.858
+ },
+ {
+  "x": 779,
+  "y": 490,
+  "text": "order events",
+  "conf": 0.839
+ },
+ {
+  "x": 1438,
+  "y": 507,
+  "text": "Sync mode",
+  "conf": 0.862
+ },
+ {
+  "x": 1556,
+  "y": 510,
+  "text": "Continuous sync",
+  "conf": 0.909
+ },
+ {
+  "x": 1139,
+  "y": 528,
+  "text": "420",
+  "conf": 0.669
+ },
+ {
+  "x": 1277,
+  "y": 528,
+  "text": "07:59:13",
+  "conf": 0.886
+ },
+ {
+  "x": 257,
+  "y": 529,
+  "text": "Delivery tracking",
+  "conf": 0.922
+ },
+ {
+  "x": 484,
+  "y": 529,
+  "text": "logistics_warehouse",
+  "conf": 0.94
+ },
+ {
+  "x": 1011,
+  "y": 529,
+  "text": "Continuous",
+  "conf": 0.856
+ },
+ {
+  "x": 779,
+  "y": 531,
+  "text": "shipment events",
+  "conf": 0.846
+ },
+ {
+  "x": 1555,
+  "y": 541,
+  "text": "200OK.1.8s",
+  "conf": 0.768
+ },
+ {
+  "x": 1439,
+  "y": 542,
+  "text": "Last response",
+  "conf": 0.892
+ },
+ {
+  "x": 1439,
+  "y": 588,
+  "text": "Activity",
+  "conf": 0.782
+ },
+ {
+  "x": 1461,
+  "y": 610,
+  "text": "07:59:42",
+  "conf": 0.849
+ },
+ {
+  "x": 1461,
+  "y": 626,
+  "text": "124 events delivered",
+  "conf": 0.914
+ },
+ {
+  "x": 1462,
+  "y": 657,
+  "text": "07:58:10",
+  "conf": 0.829
+ },
+ {
+  "x": 1461,
+  "y": 671,
+  "text": "checkpoint committed",
+  "conf": 0.937
+ },
+ {
+  "x": 1461,
+  "y": 700,
+  "text": "07:56:44",
+  "conf": 0.838
+ },
+ {
+  "x": 1462,
+  "y": 717,
+  "text": "18 events retried",
+  "conf": 0.871
+ },
+ {
+  "x": 1461,
+  "y": 745,
+  "text": "07:55:02",
+  "conf": 0.878
+ },
+ {
+  "x": 1461,
+  "y": 761,
+  "text": "destination acknowledged batch",
+  "conf": 0.898
+ },
+ {
+  "x": 21,
+  "y": 1070,
+  "text": "BridgeOps",
+  "conf": 0.755
+ },
+ {
+  "x": 21,
+  "y": 1088,
+  "text": "Production workspace",
+  "conf": 0.948
+ },
+ {
+  "x": 20,
+  "y": 1104,
+  "text": "build 2026.10.4",
+  "conf": 0.865
+ }
+]

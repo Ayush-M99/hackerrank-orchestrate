@@ -1,0 +1,458 @@
+[
+ {
+  "x": 243,
+  "y": 21,
+  "text": "Audience Operations",
+  "conf": 0.905
+ },
+ {
+  "x": 1334,
+  "y": 21,
+  "text": "Production Help",
+  "conf": 0.892
+ },
+ {
+  "x": 488,
+  "y": 22,
+  "text": "Search customers,audiences, campaigns...",
+  "conf": 0.88
+ },
+ {
+  "x": 55,
+  "y": 24,
+  "text": "Northstar Shop",
+  "conf": 0.826
+ },
+ {
+  "x": 244,
+  "y": 79,
+  "text": "Northstar Shop/ Audience Operations / Audience Operations",
+  "conf": 0.891
+ },
+ {
+  "x": 51,
+  "y": 97,
+  "text": "Home",
+  "conf": 0.799
+ },
+ {
+  "x": 245,
+  "y": 104,
+  "text": "Soo-jin Park",
+  "conf": 0.87
+ },
+ {
+  "x": 605,
+  "y": 105,
+  "text": "Live",
+  "conf": 0.799
+ },
+ {
+  "x": 1292,
+  "y": 107,
+  "text": "Filter",
+  "conf": 0.773
+ },
+ {
+  "x": 1422,
+  "y": 107,
+  "text": "Actions",
+  "conf": 0.863
+ },
+ {
+  "x": 244,
+  "y": 136,
+  "text": "marketing_001-sj.park@naver.com·+8210-5837-9451",
+  "conf": 0.911
+ },
+ {
+  "x": 53,
+  "y": 144,
+  "text": "Audience Operations",
+  "conf": 0.849
+ },
+ {
+  "x": 246,
+  "y": 175,
+  "text": "Profile",
+  "conf": 0.819
+ },
+ {
+  "x": 313,
+  "y": 175,
+  "text": "Attributes",
+  "conf": 0.902
+ },
+ {
+  "x": 397,
+  "y": 175,
+  "text": "Memberships",
+  "conf": 0.915
+ },
+ {
+  "x": 502,
+  "y": 175,
+  "text": "Activity",
+  "conf": 0.854
+ },
+ {
+  "x": 52,
+  "y": 189,
+  "text": "Campaigns",
+  "conf": 0.805
+ },
+ {
+  "x": 256,
+  "y": 231,
+  "text": "Market",
+  "conf": 0.856
+ },
+ {
+  "x": 753,
+  "y": 231,
+  "text": "Email opt-in",
+  "conf": 0.866
+ },
+ {
+  "x": 1000,
+  "y": 231,
+  "text": "SMS opt-in",
+  "conf": 0.815
+ },
+ {
+  "x": 1249,
+  "y": 231,
+  "text": "Last refreshed",
+  "conf": 0.887
+ },
+ {
+  "x": 505,
+  "y": 232,
+  "text": "Language",
+  "conf": 0.821
+ },
+ {
+  "x": 50,
+  "y": 233,
+  "text": "Journeys",
+  "conf": 0.834
+ },
+ {
+  "x": 256,
+  "y": 251,
+  "text": "South Korea",
+  "conf": 0.835
+ },
+ {
+  "x": 505,
+  "y": 251,
+  "text": "Korean",
+  "conf": 0.821
+ },
+ {
+  "x": 752,
+  "y": 251,
+  "text": "Yes",
+  "conf": 0.749
+ },
+ {
+  "x": 1000,
+  "y": 251,
+  "text": "No",
+  "conf": 0.666
+ },
+ {
+  "x": 1250,
+  "y": 252,
+  "text": "15Sep202623:40UTC",
+  "conf": 0.933
+ },
+ {
+  "x": 51,
+  "y": 279,
+  "text": "Products",
+  "conf": 0.843
+ },
+ {
+  "x": 50,
+  "y": 322,
+  "text": "Analytics",
+  "conf": 0.837
+ },
+ {
+  "x": 1139,
+  "y": 329,
+  "text": "Audiencemembership",
+  "conf": 0.924
+ },
+ {
+  "x": 258,
+  "y": 330,
+  "text": "Profile",
+  "conf": 0.766
+ },
+ {
+  "x": 919,
+  "y": 331,
+  "text": "Updated moments ago · 4 records",
+  "conf": 0.877
+ },
+ {
+  "x": 51,
+  "y": 368,
+  "text": "Data",
+  "conf": 0.717
+ },
+ {
+  "x": 729,
+  "y": 370,
+  "text": "Detail",
+  "conf": 0.846
+ },
+ {
+  "x": 255,
+  "y": 371,
+  "text": "Time",
+  "conf": 0.798
+ },
+ {
+  "x": 410,
+  "y": 371,
+  "text": "Activity",
+  "conf": 0.815
+ },
+ {
+  "x": 1139,
+  "y": 377,
+  "text": "Audience",
+  "conf": 0.839
+ },
+ {
+  "x": 1256,
+  "y": 379,
+  "text": "Returning customers-East Asia",
+  "conf": 0.878
+ },
+ {
+  "x": 409,
+  "y": 403,
+  "text": "Product-category update",
+  "conf": 0.941
+ },
+ {
+  "x": 730,
+  "y": 406,
+  "text": "Desk accessories - Drinkware",
+  "conf": 0.889
+ },
+ {
+  "x": 276,
+  "y": 407,
+  "text": "23:40",
+  "conf": 0.83
+ },
+ {
+  "x": 50,
+  "y": 410,
+  "text": "Settings",
+  "conf": 0.882
+ },
+ {
+  "x": 1139,
+  "y": 410,
+  "text": "Segments",
+  "conf": 0.853
+ },
+ {
+  "x": 1255,
+  "y": 411,
+  "text": "Repeat customer·Home & lifestyle",
+  "conf": 0.874
+ },
+ {
+  "x": 1257,
+  "y": 428,
+  "text": "• Mobile shopper",
+  "conf": 0.882
+ },
+ {
+  "x": 279,
+  "y": 447,
+  "text": "23:38",
+  "conf": 0.83
+ },
+ {
+  "x": 411,
+  "y": 447,
+  "text": "Campaign eligibility check",
+  "conf": 0.905
+ },
+ {
+  "x": 729,
+  "y": 447,
+  "text": "Autumn offers - Eligible",
+  "conf": 0.875
+ },
+ {
+  "x": 257,
+  "y": 449,
+  "text": "[2]",
+  "conf": 0.615
+ },
+ {
+  "x": 1138,
+  "y": 458,
+  "text": "Preferred",
+  "conf": 0.869
+ },
+ {
+  "x": 1255,
+  "y": 460,
+  "text": "Desk accessories · Drinkware",
+  "conf": 0.916
+ },
+ {
+  "x": 1139,
+  "y": 473,
+  "text": "categories",
+  "conf": 0.883
+ },
+ {
+  "x": 410,
+  "y": 488,
+  "text": "Profile refresh",
+  "conf": 0.838
+ },
+ {
+  "x": 729,
+  "y": 488,
+  "text": "Live profile fields updated",
+  "conf": 0.897
+ },
+ {
+  "x": 280,
+  "y": 489,
+  "text": "23:35",
+  "conf": 0.831
+ },
+ {
+  "x": 1139,
+  "y": 502,
+  "text": "Last campaign",
+  "conf": 0.874
+ },
+ {
+  "x": 1256,
+  "y": 502,
+  "text": "Autumn offers",
+  "conf": 0.873
+ },
+ {
+  "x": 276,
+  "y": 529,
+  "text": "23:32",
+  "conf": 0.83
+ },
+ {
+  "x": 411,
+  "y": 529,
+  "text": "Audience evaluation",
+  "conf": 0.912
+ },
+ {
+  "x": 729,
+  "y": 529,
+  "text": "Returning customers -East Asia",
+  "conf": 0.873
+ },
+ {
+  "x": 258,
+  "y": 531,
+  "text": "[4]",
+  "conf": 0.693
+ },
+ {
+  "x": 1139,
+  "y": 533,
+  "text": "Open rate",
+  "conf": 0.891
+ },
+ {
+  "x": 1255,
+  "y": 533,
+  "text": "32.4%",
+  "conf": 0.675
+ },
+ {
+  "x": 1139,
+  "y": 565,
+  "text": "Click rate",
+  "conf": 0.848
+ },
+ {
+  "x": 1255,
+  "y": 566,
+  "text": "6.8%",
+  "conf": 0.792
+ },
+ {
+  "x": 1139,
+  "y": 609,
+  "text": "Activity",
+  "conf": 0.856
+ },
+ {
+  "x": 1164,
+  "y": 637,
+  "text": "Autumn offers",
+  "conf": 0.9
+ },
+ {
+  "x": 1162,
+  "y": 651,
+  "text": "32.4% open rate",
+  "conf": 0.846
+ },
+ {
+  "x": 1162,
+  "y": 682,
+  "text": "Home & Lifestyle Picks",
+  "conf": 0.878
+ },
+ {
+  "x": 1161,
+  "y": 695,
+  "text": "28.7% open rate",
+  "conf": 0.913
+ },
+ {
+  "x": 1161,
+  "y": 727,
+  "text": "Profile refreshed from live data",
+  "conf": 0.915
+ },
+ {
+  "x": 1163,
+  "y": 744,
+  "text": "Recorded",
+  "conf": 0.859
+ },
+ {
+  "x": 22,
+  "y": 842,
+  "text": "Audience Operations",
+  "conf": 0.921
+ },
+ {
+  "x": 20,
+  "y": 857,
+  "text": "Production workspace",
+  "conf": 0.886
+ },
+ {
+  "x": 21,
+  "y": 874,
+  "text": "build 2026.10.4",
+  "conf": 0.827
+ }
+]

@@ -1,0 +1,572 @@
+[
+ {
+  "x": 242,
+  "y": 19,
+  "text": "Vault Recovery Manager",
+  "conf": 0.894
+ },
+ {
+  "x": 487,
+  "y": 20,
+  "text": "Search archives, accounts or restore requests...",
+  "conf": 0.922
+ },
+ {
+  "x": 1634,
+  "y": 21,
+  "text": "Production Help",
+  "conf": 0.904
+ },
+ {
+  "x": 55,
+  "y": 24,
+  "text": "Northstar Shop",
+  "conf": 0.863
+ },
+ {
+  "x": 1754,
+  "y": 24,
+  "text": "VR",
+  "conf": 0.645
+ },
+ {
+  "x": 244,
+  "y": 80,
+  "text": "Northstar Shop/ Vault Recovery Manager/ Recovery Manager",
+  "conf": 0.925
+ },
+ {
+  "x": 51,
+  "y": 99,
+  "text": "Overview",
+  "conf": 0.837
+ },
+ {
+  "x": 246,
+  "y": 104,
+  "text": "Customer-platform archives",
+  "conf": 0.923
+ },
+ {
+  "x": 581,
+  "y": 104,
+  "text": "Healthy",
+  "conf": 0.827
+ },
+ {
+  "x": 1651,
+  "y": 106,
+  "text": "Export",
+  "conf": 0.787
+ },
+ {
+  "x": 1592,
+  "y": 107,
+  "text": "Filter",
+  "conf": 0.783
+ },
+ {
+  "x": 1722,
+  "y": 108,
+  "text": "Actions",
+  "conf": 0.745
+ },
+ {
+  "x": 244,
+  "y": 135,
+  "text": "Northstar Production -weekly snapshots",
+  "conf": 0.909
+ },
+ {
+  "x": 52,
+  "y": 144,
+  "text": "Recovery Manager",
+  "conf": 0.868
+ },
+ {
+  "x": 324,
+  "y": 175,
+  "text": "Recent restores",
+  "conf": 0.88
+ },
+ {
+  "x": 247,
+  "y": 176,
+  "text": "Archives",
+  "conf": 0.817
+ },
+ {
+  "x": 443,
+  "y": 176,
+  "text": "Infrastructure health",
+  "conf": 0.846
+ },
+ {
+  "x": 50,
+  "y": 188,
+  "text": "Customerplatforms",
+  "conf": 0.941
+ },
+ {
+  "x": 1411,
+  "y": 231,
+  "text": "Stored",
+  "conf": 0.856
+ },
+ {
+  "x": 641,
+  "y": 232,
+  "text": "Storage growth",
+  "conf": 0.895
+ },
+ {
+  "x": 1027,
+  "y": 232,
+  "text": "Restore success",
+  "conf": 0.862
+ },
+ {
+  "x": 258,
+  "y": 233,
+  "text": "Service health",
+  "conf": 0.861
+ },
+ {
+  "x": 51,
+  "y": 234,
+  "text": "Restore requests",
+  "conf": 0.898
+ },
+ {
+  "x": 255,
+  "y": 247,
+  "text": "Healthy",
+  "conf": 0.874
+ },
+ {
+  "x": 1411,
+  "y": 251,
+  "text": "1.35PB",
+  "conf": 0.807
+ },
+ {
+  "x": 641,
+  "y": 252,
+  "text": "+12.4%",
+  "conf": 0.801
+ },
+ {
+  "x": 1028,
+  "y": 253,
+  "text": "99.6%",
+  "conf": 0.782
+ },
+ {
+  "x": 51,
+  "y": 279,
+  "text": "Infrastructure",
+  "conf": 0.923
+ },
+ {
+  "x": 51,
+  "y": 323,
+  "text": "Reports",
+  "conf": 0.867
+ },
+ {
+  "x": 258,
+  "y": 329,
+  "text": "Archives",
+  "conf": 0.888
+ },
+ {
+  "x": 1438,
+  "y": 329,
+  "text": "backup_9287",
+  "conf": 0.821
+ },
+ {
+  "x": 1219,
+  "y": 330,
+  "text": "Updated moments ago 4 records",
+  "conf": 0.896
+ },
+ {
+  "x": 255,
+  "y": 369,
+  "text": "Archive ID",
+  "conf": 0.861
+ },
+ {
+  "x": 1184,
+  "y": 369,
+  "text": "Encryption",
+  "conf": 0.875
+ },
+ {
+  "x": 1318,
+  "y": 369,
+  "text": "Tier",
+  "conf": 0.782
+ },
+ {
+  "x": 452,
+  "y": 370,
+  "text": "Account",
+  "conf": 0.848
+ },
+ {
+  "x": 748,
+  "y": 370,
+  "text": "Region",
+  "conf": 0.798
+ },
+ {
+  "x": 919,
+  "y": 370,
+  "text": "Created",
+  "conf": 0.873
+ },
+ {
+  "x": 1069,
+  "y": 370,
+  "text": "Size",
+  "conf": 0.793
+ },
+ {
+  "x": 1438,
+  "y": 377,
+  "text": "Account",
+  "conf": 0.86
+ },
+ {
+  "x": 1555,
+  "y": 378,
+  "text": "areed1433@gmail.com",
+  "conf": 0.913
+ },
+ {
+  "x": 919,
+  "y": 405,
+  "text": "26 Apr 02:00",
+  "conf": 0.798
+ },
+ {
+  "x": 1071,
+  "y": 405,
+  "text": "102.3 GB",
+  "conf": 0.815
+ },
+ {
+  "x": 1184,
+  "y": 405,
+  "text": "AES-256",
+  "conf": 0.873
+ },
+ {
+  "x": 1319,
+  "y": 405,
+  "text": "Archive",
+  "conf": 0.804
+ },
+ {
+  "x": 257,
+  "y": 406,
+  "text": "backup_9291",
+  "conf": 0.863
+ },
+ {
+  "x": 452,
+  "y": 406,
+  "text": "bluepeakco@outlook.com",
+  "conf": 0.925
+ },
+ {
+  "x": 749,
+  "y": 406,
+  "text": "ap-southeast-1",
+  "conf": 0.863
+ },
+ {
+  "x": 1437,
+  "y": 409,
+  "text": "Path",
+  "conf": 0.799
+ },
+ {
+  "x": 1555,
+  "y": 411,
+  "text": "s3://northstar-backups/customer-",
+  "conf": 0.865
+ },
+ {
+  "x": 1555,
+  "y": 426,
+  "text": "platform/weekly/segment-42-",
+  "conf": 0.904
+ },
+ {
+  "x": 1554,
+  "y": 440,
+  "text": "20260426.tar.zst",
+  "conf": 0.88
+ },
+ {
+  "x": 451,
+  "y": 446,
+  "text": "miller.logistics@company.com",
+  "conf": 0.904
+ },
+ {
+  "x": 1070,
+  "y": 446,
+  "text": "67.1 GB",
+  "conf": 0.773
+ },
+ {
+  "x": 1184,
+  "y": 446,
+  "text": "AES-256",
+  "conf": 0.829
+ },
+ {
+  "x": 257,
+  "y": 447,
+  "text": "2 backup_9288",
+  "conf": 0.832
+ },
+ {
+  "x": 749,
+  "y": 447,
+  "text": "us-west-2",
+  "conf": 0.853
+ },
+ {
+  "x": 919,
+  "y": 447,
+  "text": "26 Apr 02:00",
+  "conf": 0.806
+ },
+ {
+  "x": 1319,
+  "y": 447,
+  "text": "Archive",
+  "conf": 0.817
+ },
+ {
+  "x": 1438,
+  "y": 473,
+  "text": "Region",
+  "conf": 0.856
+ },
+ {
+  "x": 1554,
+  "y": 474,
+  "text": "eu-west-1",
+  "conf": 0.895
+ },
+ {
+  "x": 276,
+  "y": 488,
+  "text": "backup_9287",
+  "conf": 0.825
+ },
+ {
+  "x": 749,
+  "y": 488,
+  "text": "eu-west-1",
+  "conf": 0.868
+ },
+ {
+  "x": 919,
+  "y": 488,
+  "text": "26 Apr 02:00",
+  "conf": 0.806
+ },
+ {
+  "x": 1070,
+  "y": 488,
+  "text": "84.7 GB",
+  "conf": 0.744
+ },
+ {
+  "x": 1183,
+  "y": 488,
+  "text": "AES-256",
+  "conf": 0.872
+ },
+ {
+  "x": 1319,
+  "y": 488,
+  "text": "Archive",
+  "conf": 0.77
+ },
+ {
+  "x": 452,
+  "y": 489,
+  "text": "areed1433@gmail.com",
+  "conf": 0.891
+ },
+ {
+  "x": 1438,
+  "y": 505,
+  "text": "Created",
+  "conf": 0.835
+ },
+ {
+  "x": 1555,
+  "y": 507,
+  "text": "26 Apr2026 02:00 UTC",
+  "conf": 0.86
+ },
+ {
+  "x": 1070,
+  "y": 528,
+  "text": "91.4 GB",
+  "conf": 0.7
+ },
+ {
+  "x": 256,
+  "y": 529,
+  "text": "4backup_9286",
+  "conf": 0.884
+ },
+ {
+  "x": 748,
+  "y": 529,
+  "text": "us-east-1",
+  "conf": 0.886
+ },
+ {
+  "x": 919,
+  "y": 529,
+  "text": "26 Apr 02:00",
+  "conf": 0.806
+ },
+ {
+  "x": 1184,
+  "y": 529,
+  "text": "AES-256",
+  "conf": 0.74
+ },
+ {
+  "x": 1318,
+  "y": 529,
+  "text": "Archive",
+  "conf": 0.875
+ },
+ {
+  "x": 452,
+  "y": 530,
+  "text": "summit-retail@company.com",
+  "conf": 0.912
+ },
+ {
+  "x": 1438,
+  "y": 538,
+  "text": "Encryption",
+  "conf": 0.876
+ },
+ {
+  "x": 1555,
+  "y": 539,
+  "text": "AES-256",
+  "conf": 0.829
+ },
+ {
+  "x": 1438,
+  "y": 571,
+  "text": "Checksum",
+  "conf": 0.831
+ },
+ {
+  "x": 1554,
+  "y": 572,
+  "text": "Verified",
+  "conf": 0.821
+ },
+ {
+  "x": 1438,
+  "y": 603,
+  "text": "Last drill",
+  "conf": 0.868
+ },
+ {
+  "x": 1554,
+  "y": 604,
+  "text": "29 Mar 2026",
+  "conf": 0.844
+ },
+ {
+  "x": 1438,
+  "y": 636,
+  "text": "Retention end",
+  "conf": 0.883
+ },
+ {
+  "x": 1555,
+  "y": 637,
+  "text": "26 Jul 2026",
+  "conf": 0.859
+ },
+ {
+  "x": 1439,
+  "y": 684,
+  "text": "Activity",
+  "conf": 0.795
+ },
+ {
+  "x": 1462,
+  "y": 708,
+  "text": "25 Apr",
+  "conf": 0.836
+ },
+ {
+  "x": 1460,
+  "y": 722,
+  "text": "backup_9286 restored -Completed",
+  "conf": 0.935
+ },
+ {
+  "x": 1461,
+  "y": 752,
+  "text": "24 Apr",
+  "conf": 0.849
+ },
+ {
+  "x": 1460,
+  "y": 767,
+  "text": "backup_9281 restored-Completed",
+  "conf": 0.944
+ },
+ {
+  "x": 1461,
+  "y": 797,
+  "text": "22 Apr",
+  "conf": 0.849
+ },
+ {
+  "x": 1460,
+  "y": 813,
+  "text": "checksum verification · Completed",
+  "conf": 0.932
+ },
+ {
+  "x": 21,
+  "y": 1069,
+  "text": "Vault Recovery Manager",
+  "conf": 0.953
+ },
+ {
+  "x": 19,
+  "y": 1085,
+  "text": "Production workspace",
+  "conf": 0.886
+ },
+ {
+  "x": 20,
+  "y": 1104,
+  "text": "build 2026.10.4",
+  "conf": 0.896
+ }
+]

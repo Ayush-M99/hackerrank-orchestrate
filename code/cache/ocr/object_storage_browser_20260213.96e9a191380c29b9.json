@@ -1,0 +1,602 @@
+[
+ {
+  "x": 241,
+  "y": 17,
+  "text": "Nimbus Object Storage",
+  "conf": 0.869
+ },
+ {
+  "x": 488,
+  "y": 21,
+  "text": "Search objects by name or prefix...",
+  "conf": 0.899
+ },
+ {
+  "x": 1634,
+  "y": 21,
+  "text": "Production Help",
+  "conf": 0.797
+ },
+ {
+  "x": 55,
+  "y": 24,
+  "text": "Northstar Shop",
+  "conf": 0.861
+ },
+ {
+  "x": 244,
+  "y": 80,
+  "text": "Northstar Shop / Nimbus Object Storage / northstar-customer-data",
+  "conf": 0.913
+ },
+ {
+  "x": 51,
+  "y": 97,
+  "text": "Buckets",
+  "conf": 0.701
+ },
+ {
+  "x": 547,
+  "y": 104,
+  "text": "8objects",
+  "conf": 0.885
+ },
+ {
+  "x": 243,
+  "y": 105,
+  "text": "northstar-customer-data",
+  "conf": 0.893
+ },
+ {
+  "x": 1592,
+  "y": 106,
+  "text": "Filter",
+  "conf": 0.777
+ },
+ {
+  "x": 1652,
+  "y": 107,
+  "text": "Export",
+  "conf": 0.801
+ },
+ {
+  "x": 1722,
+  "y": 108,
+  "text": "Actions",
+  "conf": 0.787
+ },
+ {
+  "x": 243,
+  "y": 136,
+  "text": "eu-west-1/support-attachments/2026/02",
+  "conf": 0.929
+ },
+ {
+  "x": 52,
+  "y": 146,
+  "text": "Accesspolicies",
+  "conf": 0.899
+ },
+ {
+  "x": 246,
+  "y": 176,
+  "text": "Objects",
+  "conf": 0.842
+ },
+ {
+  "x": 319,
+  "y": 176,
+  "text": "Versions",
+  "conf": 0.802
+ },
+ {
+  "x": 397,
+  "y": 176,
+  "text": "Access",
+  "conf": 0.791
+ },
+ {
+  "x": 50,
+  "y": 185,
+  "text": "Monitoring",
+  "conf": 0.85
+ },
+ {
+  "x": 51,
+  "y": 231,
+  "text": "Settings",
+  "conf": 0.869
+ },
+ {
+  "x": 256,
+  "y": 231,
+  "text": "Account",
+  "conf": 0.833
+ },
+ {
+  "x": 1028,
+  "y": 231,
+  "text": "Captured",
+  "conf": 0.888
+ },
+ {
+  "x": 641,
+  "y": 232,
+  "text": "Region",
+  "conf": 0.846
+ },
+ {
+  "x": 1413,
+  "y": 233,
+  "text": "Storage class",
+  "conf": 0.847
+ },
+ {
+  "x": 1411,
+  "y": 251,
+  "text": "All",
+  "conf": 0.733
+ },
+ {
+  "x": 257,
+  "y": 252,
+  "text": "NorthstarProduction",
+  "conf": 0.925
+ },
+ {
+  "x": 641,
+  "y": 253,
+  "text": "eu-west-1",
+  "conf": 0.83
+ },
+ {
+  "x": 1029,
+  "y": 253,
+  "text": "13Feb202608:00UTC",
+  "conf": 0.899
+ },
+ {
+  "x": 51,
+  "y": 280,
+  "text": "northstar-assets",
+  "conf": 0.904
+ },
+ {
+  "x": 51,
+  "y": 316,
+  "text": "northstar-customer-",
+  "conf": 0.933
+ },
+ {
+  "x": 259,
+  "y": 328,
+  "text": "Objects",
+  "conf": 0.815
+ },
+ {
+  "x": 1439,
+  "y": 329,
+  "text": "delivery_confirmation_19.pdf",
+  "conf": 0.923
+ },
+ {
+  "x": 1219,
+  "y": 330,
+  "text": "Updated moments ago - 8 records",
+  "conf": 0.874
+ },
+ {
+  "x": 51,
+  "y": 333,
+  "text": "data",
+  "conf": 0.798
+ },
+ {
+  "x": 51,
+  "y": 369,
+  "text": "northstar-logs",
+  "conf": 0.896
+ },
+ {
+  "x": 730,
+  "y": 369,
+  "text": "Size",
+  "conf": 0.739
+ },
+ {
+  "x": 254,
+  "y": 370,
+  "text": "Name",
+  "conf": 0.799
+ },
+ {
+  "x": 860,
+  "y": 370,
+  "text": "Modified (UTC)",
+  "conf": 0.892
+ },
+ {
+  "x": 1287,
+  "y": 370,
+  "text": "Version",
+  "conf": 0.869
+ },
+ {
+  "x": 1084,
+  "y": 371,
+  "text": "Storage class",
+  "conf": 0.901
+ },
+ {
+  "x": 1438,
+  "y": 376,
+  "text": "Size",
+  "conf": 0.797
+ },
+ {
+  "x": 1555,
+  "y": 377,
+  "text": "684KB",
+  "conf": 0.766
+ },
+ {
+  "x": 731,
+  "y": 405,
+  "text": "684 KB",
+  "conf": 0.724
+ },
+ {
+  "x": 860,
+  "y": 405,
+  "text": "12 Feb 18:42",
+  "conf": 0.888
+ },
+ {
+  "x": 1084,
+  "y": 405,
+  "text": "Standard",
+  "conf": 0.835
+ },
+ {
+  "x": 1286,
+  "y": 405,
+  "text": "v3",
+  "conf": 0.663
+ },
+ {
+  "x": 279,
+  "y": 407,
+  "text": "delivery_confirmation_19.pdf",
+  "conf": 0.915
+ },
+ {
+  "x": 1438,
+  "y": 409,
+  "text": "Version",
+  "conf": 0.873
+ },
+ {
+  "x": 1553,
+  "y": 409,
+  "text": "v3",
+  "conf": 0.652
+ },
+ {
+  "x": 1438,
+  "y": 439,
+  "text": "Content type",
+  "conf": 0.911
+ },
+ {
+  "x": 1553,
+  "y": 442,
+  "text": "application/pdf",
+  "conf": 0.896
+ },
+ {
+  "x": 730,
+  "y": 444,
+  "text": "712 KB",
+  "conf": 0.791
+ },
+ {
+  "x": 860,
+  "y": 446,
+  "text": "11 Feb 14:17",
+  "conf": 0.903
+ },
+ {
+  "x": 1084,
+  "y": 446,
+  "text": "Standard",
+  "conf": 0.788
+ },
+ {
+  "x": 1286,
+  "y": 446,
+  "text": "v1",
+  "conf": 0.629
+ },
+ {
+  "x": 279,
+  "y": 448,
+  "text": "delivery_confirmation_20.pdf",
+  "conf": 0.912
+ },
+ {
+  "x": 259,
+  "y": 449,
+  "text": "21",
+  "conf": 0.621
+ },
+ {
+  "x": 1438,
+  "y": 475,
+  "text": "Encryption",
+  "conf": 0.877
+ },
+ {
+  "x": 1554,
+  "y": 475,
+  "text": "AES-256",
+  "conf": 0.863
+ },
+ {
+  "x": 730,
+  "y": 487,
+  "text": "203KB",
+  "conf": 0.829
+ },
+ {
+  "x": 1286,
+  "y": 487,
+  "text": "v1",
+  "conf": 0.629
+ },
+ {
+  "x": 1084,
+  "y": 488,
+  "text": "Standard",
+  "conf": 0.877
+ },
+ {
+  "x": 273,
+  "y": 489,
+  "text": "1 return_label_4821.pdf",
+  "conf": 0.836
+ },
+ {
+  "x": 861,
+  "y": 489,
+  "text": "10 Feb 09:33",
+  "conf": 0.852
+ },
+ {
+  "x": 1439,
+  "y": 507,
+  "text": "Checksum",
+  "conf": 0.828
+ },
+ {
+  "x": 1554,
+  "y": 508,
+  "text": "e71b6d...",
+  "conf": 0.863
+ },
+ {
+  "x": 859,
+  "y": 527,
+  "text": "11 Feb 16:05",
+  "conf": 0.874
+ },
+ {
+  "x": 731,
+  "y": 528,
+  "text": "198 KB",
+  "conf": 0.819
+ },
+ {
+  "x": 1084,
+  "y": 528,
+  "text": "Standard",
+  "conf": 0.87
+ },
+ {
+  "x": 257,
+  "y": 529,
+  "text": " return_label_4876.pdf",
+  "conf": 0.899
+ },
+ {
+  "x": 1286,
+  "y": 529,
+  "text": "v2",
+  "conf": 0.622
+ },
+ {
+  "x": 1438,
+  "y": 540,
+  "text": "Uploader",
+  "conf": 0.816
+ },
+ {
+  "x": 1555,
+  "y": 540,
+  "text": "support-service",
+  "conf": 0.932
+ },
+ {
+  "x": 730,
+  "y": 569,
+  "text": "318 KB",
+  "conf": 0.833
+ },
+ {
+  "x": 860,
+  "y": 569,
+  "text": "10 Feb 11:21",
+  "conf": 0.843
+ },
+ {
+  "x": 1084,
+  "y": 569,
+  "text": "Standard",
+  "conf": 0.87
+ },
+ {
+  "x": 257,
+  "y": 570,
+  "text": "invoice_NS-10493.pdf",
+  "conf": 0.928
+ },
+ {
+  "x": 1286,
+  "y": 570,
+  "text": "v1",
+  "conf": 0.592
+ },
+ {
+  "x": 1438,
+  "y": 572,
+  "text": "Modified",
+  "conf": 0.842
+ },
+ {
+  "x": 1555,
+  "y": 573,
+  "text": "12Feb202618:42UTC",
+  "conf": 0.925
+ },
+ {
+  "x": 729,
+  "y": 609,
+  "text": "2.4 MB",
+  "conf": 0.835
+ },
+ {
+  "x": 256,
+  "y": 610,
+  "text": "6parcel_damage_7713.jpg",
+  "conf": 0.909
+ },
+ {
+  "x": 1084,
+  "y": 610,
+  "text": "Standard",
+  "conf": 0.87
+ },
+ {
+  "x": 860,
+  "y": 611,
+  "text": "12 Feb 10:08",
+  "conf": 0.846
+ },
+ {
+  "x": 1286,
+  "y": 611,
+  "text": "v1",
+  "conf": 0.588
+ },
+ {
+  "x": 1440,
+  "y": 621,
+  "text": "Activity",
+  "conf": 0.832
+ },
+ {
+  "x": 1461,
+  "y": 644,
+  "text": "v3",
+  "conf": 0.625
+ },
+ {
+  "x": 731,
+  "y": 651,
+  "text": "128 MB",
+  "conf": 0.801
+ },
+ {
+  "x": 860,
+  "y": 652,
+  "text": "10 Feb 23:14",
+  "conf": 0.842
+ },
+ {
+  "x": 1084,
+  "y": 652,
+  "text": "Standard",
+  "conf": 0.877
+ },
+ {
+  "x": 280,
+  "y": 654,
+  "text": "customer_export_2026-02-10.zip",
+  "conf": 0.909
+ },
+ {
+  "x": 1461,
+  "y": 659,
+  "text": "12 Feb 18:42 - metadata update",
+  "conf": 0.896
+ },
+ {
+  "x": 1461,
+  "y": 689,
+  "text": "V2",
+  "conf": 0.505
+ },
+ {
+  "x": 731,
+  "y": 692,
+  "text": "131 MB",
+  "conf": 0.798
+ },
+ {
+  "x": 860,
+  "y": 693,
+  "text": "12 Feb 21:56",
+  "conf": 0.808
+ },
+ {
+  "x": 1084,
+  "y": 693,
+  "text": "Standard",
+  "conf": 0.877
+ },
+ {
+  "x": 278,
+  "y": 694,
+  "text": "customer_export_2026-02-12.zip",
+  "conf": 0.886
+ },
+ {
+  "x": 1461,
+  "y": 704,
+  "text": "12 Feb 18:39 - upload complete",
+  "conf": 0.855
+ },
+ {
+  "x": 1461,
+  "y": 749,
+  "text": "12 Feb 18:38 - object created",
+  "conf": 0.839
+ },
+ {
+  "x": 20,
+  "y": 1070,
+  "text": "Nimbus Object Storage",
+  "conf": 0.926
+ },
+ {
+  "x": 20,
+  "y": 1085,
+  "text": "Production workspace",
+  "conf": 0.904
+ },
+ {
+  "x": 20,
+  "y": 1104,
+  "text": "build 2026.10.4",
+  "conf": 0.895
+ }
+]

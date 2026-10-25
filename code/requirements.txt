@@ -1,0 +1,1 @@
+rapidocr-onnxruntime==1.2.3  # local OCR for screenshot evidence (CPU, ONNX). Optional: without it screenshots fall back to code/cache/ocr

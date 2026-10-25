@@ -1,0 +1,488 @@
+[
+ {
+  "x": 487,
+  "y": 20,
+  "text": "Search exports...",
+  "conf": 0.868
+ },
+ {
+  "x": 1634,
+  "y": 20,
+  "text": "Production Help",
+  "conf": 0.91
+ },
+ {
+  "x": 244,
+  "y": 21,
+  "text": "CustomerDownloadCenter",
+  "conf": 0.918
+ },
+ {
+  "x": 55,
+  "y": 23,
+  "text": "Northstar Shop",
+  "conf": 0.832
+ },
+ {
+  "x": 1754,
+  "y": 23,
+  "text": "CD",
+  "conf": 0.664
+ },
+ {
+  "x": 243,
+  "y": 79,
+  "text": "Northstar Shop/Customer Download Center/ Data exports",
+  "conf": 0.91
+ },
+ {
+  "x": 51,
+  "y": 99,
+  "text": "Home",
+  "conf": 0.79
+ },
+ {
+  "x": 244,
+  "y": 103,
+  "text": "Data exports",
+  "conf": 0.913
+ },
+ {
+  "x": 566,
+  "y": 103,
+  "text": "4jobs",
+  "conf": 0.83
+ },
+ {
+  "x": 1592,
+  "y": 107,
+  "text": "Filter",
+  "conf": 0.768
+ },
+ {
+  "x": 1652,
+  "y": 107,
+  "text": "Export",
+  "conf": 0.807
+ },
+ {
+  "x": 1722,
+  "y": 108,
+  "text": "Actions",
+  "conf": 0.748
+ },
+ {
+  "x": 245,
+  "y": 136,
+  "text": "Create and manage customer download packages",
+  "conf": 0.917
+ },
+ {
+  "x": 51,
+  "y": 142,
+  "text": "Orders",
+  "conf": 0.855
+ },
+ {
+  "x": 400,
+  "y": 175,
+  "text": "Processing",
+  "conf": 0.902
+ },
+ {
+  "x": 490,
+  "y": 175,
+  "text": "Expired",
+  "conf": 0.823
+ },
+ {
+  "x": 247,
+  "y": 176,
+  "text": "All exports",
+  "conf": 0.851
+ },
+ {
+  "x": 338,
+  "y": 176,
+  "text": "Ready",
+  "conf": 0.833
+ },
+ {
+  "x": 51,
+  "y": 189,
+  "text": "Customers",
+  "conf": 0.879
+ },
+ {
+  "x": 1026,
+  "y": 229,
+  "text": "Created today",
+  "conf": 0.832
+ },
+ {
+  "x": 1411,
+  "y": 229,
+  "text": "Downloads today",
+  "conf": 0.881
+ },
+ {
+  "x": 640,
+  "y": 230,
+  "text": "Processing",
+  "conf": 0.786
+ },
+ {
+  "x": 256,
+  "y": 231,
+  "text": "Ready",
+  "conf": 0.831
+ },
+ {
+  "x": 51,
+  "y": 232,
+  "text": "Data exports",
+  "conf": 0.881
+ },
+ {
+  "x": 52,
+  "y": 279,
+  "text": "Products",
+  "conf": 0.783
+ },
+ {
+  "x": 51,
+  "y": 321,
+  "text": "Marketing",
+  "conf": 0.761
+ },
+ {
+  "x": 1217,
+  "y": 330,
+  "text": "Updated moments ago : 4 records",
+  "conf": 0.879
+ },
+ {
+  "x": 260,
+  "y": 331,
+  "text": "All exports",
+  "conf": 0.83
+ },
+ {
+  "x": 1438,
+  "y": 331,
+  "text": "export_1260",
+  "conf": 0.915
+ },
+ {
+  "x": 50,
+  "y": 367,
+  "text": "Analytics",
+  "conf": 0.796
+ },
+ {
+  "x": 256,
+  "y": 370,
+  "text": "Export ID",
+  "conf": 0.892
+ },
+ {
+  "x": 460,
+  "y": 371,
+  "text": "Filename",
+  "conf": 0.88
+ },
+ {
+  "x": 756,
+  "y": 371,
+  "text": "Owner",
+  "conf": 0.76
+ },
+ {
+  "x": 1064,
+  "y": 371,
+  "text": "Status",
+  "conf": 0.856
+ },
+ {
+  "x": 1204,
+  "y": 371,
+  "text": "Created",
+  "conf": 0.872
+ },
+ {
+  "x": 1438,
+  "y": 377,
+  "text": "Owner",
+  "conf": 0.798
+ },
+ {
+  "x": 1555,
+  "y": 378,
+  "text": "ingrid.dahl@outlook.com",
+  "conf": 0.914
+ },
+ {
+  "x": 1064,
+  "y": 403,
+  "text": "Collecting",
+  "conf": 0.901
+ },
+ {
+  "x": 278,
+  "y": 405,
+  "text": "export_1261",
+  "conf": 0.846
+ },
+ {
+  "x": 460,
+  "y": 405,
+  "text": "customer_export_1261.zip",
+  "conf": 0.929
+ },
+ {
+  "x": 755,
+  "y": 406,
+  "text": "marcus.lee@northstar.shop",
+  "conf": 0.863
+ },
+ {
+  "x": 1204,
+  "y": 406,
+  "text": "20 Jun 14:18 UTC",
+  "conf": 0.867
+ },
+ {
+  "x": 1438,
+  "y": 409,
+  "text": "Created",
+  "conf": 0.829
+ },
+ {
+  "x": 1555,
+  "y": 410,
+  "text": "18 Jun 2026 06:42UTC",
+  "conf": 0.889
+ },
+ {
+  "x": 51,
+  "y": 411,
+  "text": "Settings",
+  "conf": 0.837
+ },
+ {
+  "x": 1438,
+  "y": 442,
+  "text": "Expires",
+  "conf": 0.808
+ },
+ {
+  "x": 1555,
+  "y": 443,
+  "text": "25Jun202606:42UTC",
+  "conf": 0.883
+ },
+ {
+  "x": 1064,
+  "y": 445,
+  "text": "Ready",
+  "conf": 0.751
+ },
+ {
+  "x": 277,
+  "y": 446,
+  "text": "export_1260",
+  "conf": 0.882
+ },
+ {
+  "x": 461,
+  "y": 447,
+  "text": "customer_export_1260.zip",
+  "conf": 0.92
+ },
+ {
+  "x": 757,
+  "y": 447,
+  "text": "ingrid.dahl@outlook.com",
+  "conf": 0.931
+ },
+ {
+  "x": 1204,
+  "y": 447,
+  "text": "18 Jun06:42UTC",
+  "conf": 0.826
+ },
+ {
+  "x": 1438,
+  "y": 474,
+  "text": "Size",
+  "conf": 0.796
+ },
+ {
+  "x": 1554,
+  "y": 475,
+  "text": "18.4 MB",
+  "conf": 0.774
+ },
+ {
+  "x": 1064,
+  "y": 486,
+  "text": "Packaging",
+  "conf": 0.879
+ },
+ {
+  "x": 1205,
+  "y": 487,
+  "text": "17 Jun 11:03 UTC",
+  "conf": 0.872
+ },
+ {
+  "x": 461,
+  "y": 488,
+  "text": "customer_export_1259.zip",
+  "conf": 0.934
+ },
+ {
+  "x": 757,
+  "y": 488,
+  "text": "sara.kim@northstar.shop",
+  "conf": 0.914
+ },
+ {
+  "x": 277,
+  "y": 489,
+  "text": "export_1259",
+  "conf": 0.912
+ },
+ {
+  "x": 1438,
+  "y": 507,
+  "text": "Checksum",
+  "conf": 0.832
+ },
+ {
+  "x": 1555,
+  "y": 509,
+  "text": "SHA-256 -41ca09...",
+  "conf": 0.848
+ },
+ {
+  "x": 277,
+  "y": 529,
+  "text": "export_1258",
+  "conf": 0.876
+ },
+ {
+  "x": 756,
+  "y": 529,
+  "text": "daniel.park@northstar.shop",
+  "conf": 0.918
+ },
+ {
+  "x": 1064,
+  "y": 529,
+  "text": "Ready",
+  "conf": 0.796
+ },
+ {
+  "x": 1204,
+  "y": 529,
+  "text": "16 Jun 09:27UTC",
+  "conf": 0.843
+ },
+ {
+  "x": 461,
+  "y": 530,
+  "text": "customer_export_1258.zip",
+  "conf": 0.918
+ },
+ {
+  "x": 1439,
+  "y": 542,
+  "text": "Download count",
+  "conf": 0.908
+ },
+ {
+  "x": 1437,
+  "y": 571,
+  "text": "Included",
+  "conf": 0.818
+ },
+ {
+  "x": 1554,
+  "y": 572,
+  "text": "Profile · Orders · Saved addresses",
+  "conf": 0.911
+ },
+ {
+  "x": 1439,
+  "y": 621,
+  "text": "Activity",
+  "conf": 0.778
+ },
+ {
+  "x": 1461,
+  "y": 643,
+  "text": "06:46",
+  "conf": 0.829
+ },
+ {
+  "x": 1460,
+  "y": 658,
+  "text": "Ready for download",
+  "conf": 0.889
+ },
+ {
+  "x": 1461,
+  "y": 688,
+  "text": "06:45",
+  "conf": 0.748
+ },
+ {
+  "x": 1460,
+  "y": 705,
+  "text": "Package created",
+  "conf": 0.893
+ },
+ {
+  "x": 1462,
+  "y": 734,
+  "text": "06:43",
+  "conf": 0.827
+ },
+ {
+  "x": 1461,
+  "y": 749,
+  "text": "Collecting customer records",
+  "conf": 0.904
+ },
+ {
+  "x": 1461,
+  "y": 777,
+  "text": "06:42",
+  "conf": 0.753
+ },
+ {
+  "x": 1462,
+  "y": 795,
+  "text": "Export requested",
+  "conf": 0.933
+ },
+ {
+  "x": 21,
+  "y": 1021,
+  "text": "Customer Download Center",
+  "conf": 0.896
+ },
+ {
+  "x": 20,
+  "y": 1036,
+  "text": "Production workspace",
+  "conf": 0.916
+ },
+ {
+  "x": 21,
+  "y": 1055,
+  "text": "build 2026.10.4",
+  "conf": 0.837
+ }
+]

@@ -1,0 +1,446 @@
+[
+ {
+  "x": 487,
+  "y": 21,
+  "text": "Search customers,orders,tickets...",
+  "conf": 0.918
+ },
+ {
+  "x": 1634,
+  "y": 21,
+  "text": "Production Help",
+  "conf": 0.893
+ },
+ {
+  "x": 244,
+  "y": 22,
+  "text": "CustomerOperations",
+  "conf": 0.878
+ },
+ {
+  "x": 55,
+  "y": 24,
+  "text": "Northstar Shop",
+  "conf": 0.864
+ },
+ {
+  "x": 244,
+  "y": 80,
+  "text": "Northstar Shop/Customer Operations/Customers",
+  "conf": 0.93
+ },
+ {
+  "x": 52,
+  "y": 97,
+  "text": "Customers",
+  "conf": 0.897
+ },
+ {
+  "x": 243,
+  "y": 103,
+  "text": "Haruka Sato",
+  "conf": 0.873
+ },
+ {
+  "x": 407,
+  "y": 103,
+  "text": "silver",
+  "conf": 0.787
+ },
+ {
+  "x": 1721,
+  "y": 105,
+  "text": "Actions",
+  "conf": 0.857
+ },
+ {
+  "x": 1592,
+  "y": 108,
+  "text": "Filter",
+  "conf": 0.737
+ },
+ {
+  "x": 244,
+  "y": 136,
+  "text": "user_11·account_5762",
+  "conf": 0.903
+ },
+ {
+  "x": 51,
+  "y": 142,
+  "text": "Orders",
+  "conf": 0.804
+ },
+ {
+  "x": 329,
+  "y": 173,
+  "text": "Orders",
+  "conf": 0.738
+ },
+ {
+  "x": 246,
+  "y": 175,
+  "text": "Overview",
+  "conf": 0.881
+ },
+ {
+  "x": 397,
+  "y": 176,
+  "text": "Addresses",
+  "conf": 0.865
+ },
+ {
+  "x": 484,
+  "y": 177,
+  "text": "Support history",
+  "conf": 0.859
+ },
+ {
+  "x": 51,
+  "y": 188,
+  "text": "Support",
+  "conf": 0.872
+ },
+ {
+  "x": 1283,
+  "y": 230,
+  "text": "Preferred language",
+  "conf": 0.861
+ },
+ {
+  "x": 256,
+  "y": 231,
+  "text": "Email",
+  "conf": 0.831
+ },
+ {
+  "x": 513,
+  "y": 231,
+  "text": "Phone",
+  "conf": 0.83
+ },
+ {
+  "x": 51,
+  "y": 232,
+  "text": "Catalog",
+  "conf": 0.815
+ },
+ {
+  "x": 1026,
+  "y": 232,
+  "text": "Market",
+  "conf": 0.856
+ },
+ {
+  "x": 771,
+  "y": 233,
+  "text": "Signup channel",
+  "conf": 0.917
+ },
+ {
+  "x": 1541,
+  "y": 233,
+  "text": "Last contact",
+  "conf": 0.906
+ },
+ {
+  "x": 770,
+  "y": 250,
+  "text": "mobile_app",
+  "conf": 0.836
+ },
+ {
+  "x": 1026,
+  "y": 251,
+  "text": "JP",
+  "conf": 0.665
+ },
+ {
+  "x": 512,
+  "y": 252,
+  "text": "+819076102507",
+  "conf": 0.882
+ },
+ {
+  "x": 1540,
+  "y": 252,
+  "text": "24Sep202609:14JST",
+  "conf": 0.883
+ },
+ {
+  "x": 1284,
+  "y": 253,
+  "text": "Japanese",
+  "conf": 0.879
+ },
+ {
+  "x": 258,
+  "y": 254,
+  "text": "haruka.s1838@zoho.com",
+  "conf": 0.892
+ },
+ {
+  "x": 50,
+  "y": 276,
+  "text": "Promotions",
+  "conf": 0.904
+ },
+ {
+  "x": 51,
+  "y": 324,
+  "text": "Analytics",
+  "conf": 0.896
+ },
+ {
+  "x": 259,
+  "y": 330,
+  "text": "Overview",
+  "conf": 0.836
+ },
+ {
+  "x": 1440,
+  "y": 331,
+  "text": "Customer details",
+  "conf": 0.898
+ },
+ {
+  "x": 1219,
+  "y": 332,
+  "text": "Updated moments ago - 2 records",
+  "conf": 0.934
+ },
+ {
+  "x": 255,
+  "y": 370,
+  "text": "Order ID",
+  "conf": 0.873
+ },
+ {
+  "x": 509,
+  "y": 371,
+  "text": "Date",
+  "conf": 0.789
+ },
+ {
+  "x": 684,
+  "y": 371,
+  "text": "Item",
+  "conf": 0.788
+ },
+ {
+  "x": 923,
+  "y": 371,
+  "text": "Qty",
+  "conf": 0.742
+ },
+ {
+  "x": 1003,
+  "y": 371,
+  "text": "Total",
+  "conf": 0.774
+ },
+ {
+  "x": 1162,
+  "y": 371,
+  "text": "Status",
+  "conf": 0.798
+ },
+ {
+  "x": 1440,
+  "y": 379,
+  "text": "Default address",
+  "conf": 0.832
+ },
+ {
+  "x": 1555,
+  "y": 379,
+  "text": "2-18-4 Kichijoji, Musashino, Tokyo",
+  "conf": 0.926
+ },
+ {
+  "x": 1556,
+  "y": 396,
+  "text": "180-0004",
+  "conf": 0.884
+ },
+ {
+  "x": 510,
+  "y": 403,
+  "text": "12 Sep 2026",
+  "conf": 0.862
+ },
+ {
+  "x": 1003,
+  "y": 405,
+  "text": "JPY 8,900",
+  "conf": 0.76
+ },
+ {
+  "x": 279,
+  "y": 407,
+  "text": "ORD-20265762",
+  "conf": 0.91
+ },
+ {
+  "x": 687,
+  "y": 407,
+  "text": "Ceramic coffee set",
+  "conf": 0.875
+ },
+ {
+  "x": 1163,
+  "y": 407,
+  "text": "Delivered - 18 Sep",
+  "conf": 0.865
+ },
+ {
+  "x": 1438,
+  "y": 425,
+  "text": "Loyalty tier",
+  "conf": 0.905
+ },
+ {
+  "x": 1554,
+  "y": 425,
+  "text": "Silver",
+  "conf": 0.792
+ },
+ {
+  "x": 509,
+  "y": 447,
+  "text": "28 Aug 2026",
+  "conf": 0.864
+ },
+ {
+  "x": 1004,
+  "y": 447,
+  "text": "JPY12,400",
+  "conf": 0.853
+ },
+ {
+  "x": 1162,
+  "y": 447,
+  "text": "Returned - 03 Sep",
+  "conf": 0.892
+ },
+ {
+  "x": 279,
+  "y": 448,
+  "text": "ORD-20265518",
+  "conf": 0.906
+ },
+ {
+  "x": 688,
+  "y": 449,
+  "text": "Travel backpack",
+  "conf": 0.86
+ },
+ {
+  "x": 1438,
+  "y": 459,
+  "text": "Support",
+  "conf": 0.842
+ },
+ {
+  "x": 1555,
+  "y": 460,
+  "text": "cS-8538·support_9538",
+  "conf": 0.881
+ },
+ {
+  "x": 1438,
+  "y": 488,
+  "text": "Member since",
+  "conf": 0.875
+ },
+ {
+  "x": 1554,
+  "y": 490,
+  "text": "12 Jan 2024",
+  "conf": 0.837
+ },
+ {
+  "x": 1439,
+  "y": 539,
+  "text": "Activity",
+  "conf": 0.778
+ },
+ {
+  "x": 1460,
+  "y": 562,
+  "text": "24 Sep",
+  "conf": 0.724
+ },
+ {
+  "x": 1460,
+  "y": 576,
+  "text": "Customer replied to CS-8538",
+  "conf": 0.917
+ },
+ {
+  "x": 1461,
+  "y": 607,
+  "text": "22 Sep",
+  "conf": 0.84
+ },
+ {
+  "x": 1460,
+  "y": 622,
+  "text": "Support agent responded",
+  "conf": 0.917
+ },
+ {
+  "x": 1461,
+  "y": 651,
+  "text": "18 Sep",
+  "conf": 0.77
+ },
+ {
+  "x": 1461,
+  "y": 667,
+  "text": "Order ORD-20265762 delivered",
+  "conf": 0.913
+ },
+ {
+  "x": 1461,
+  "y": 697,
+  "text": "03Sep",
+  "conf": 0.828
+ },
+ {
+  "x": 1461,
+  "y": 712,
+  "text": "Order ORD-20265518 returned",
+  "conf": 0.937
+ },
+ {
+  "x": 1460,
+  "y": 740,
+  "text": "28 Aug",
+  "conf": 0.798
+ },
+ {
+  "x": 1460,
+  "y": 757,
+  "text": "support_9538 created",
+  "conf": 0.921
+ },
+ {
+  "x": 22,
+  "y": 1122,
+  "text": "Customer Operations",
+  "conf": 0.877
+ },
+ {
+  "x": 20,
+  "y": 1137,
+  "text": "Production workspace",
+  "conf": 0.918
+ },
+ {
+  "x": 21,
+  "y": 1155,
+  "text": "build 2026.10.4",
+  "conf": 0.87
+ }
+]

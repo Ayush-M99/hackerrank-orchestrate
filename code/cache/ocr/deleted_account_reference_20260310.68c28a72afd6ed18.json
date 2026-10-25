@@ -1,0 +1,512 @@
+[
+ {
+  "x": 243,
+  "y": 13,
+  "text": "CustomerReference",
+  "conf": 0.894
+ },
+ {
+  "x": 487,
+  "y": 20,
+  "text": "Search references, orders, support cases or finance records...",
+  "conf": 0.935
+ },
+ {
+  "x": 1634,
+  "y": 20,
+  "text": "Production Help",
+  "conf": 0.895
+ },
+ {
+  "x": 55,
+  "y": 23,
+  "text": "Northstar Shop",
+  "conf": 0.818
+ },
+ {
+  "x": 1754,
+  "y": 23,
+  "text": "CR",
+  "conf": 0.661
+ },
+ {
+  "x": 241,
+  "y": 28,
+  "text": "Registry",
+  "conf": 0.846
+ },
+ {
+  "x": 244,
+  "y": 80,
+  "text": "Northstar Shop / Customer Reference Registry / Customer references",
+  "conf": 0.888
+ },
+ {
+  "x": 51,
+  "y": 99,
+  "text": "Home",
+  "conf": 0.793
+ },
+ {
+  "x": 243,
+  "y": 102,
+  "text": "user_17",
+  "conf": 0.834
+ },
+ {
+  "x": 523,
+  "y": 103,
+  "text": "Retained reference",
+  "conf": 0.916
+ },
+ {
+  "x": 1592,
+  "y": 107,
+  "text": "Filter",
+  "conf": 0.766
+ },
+ {
+  "x": 1652,
+  "y": 107,
+  "text": "Export",
+  "conf": 0.801
+ },
+ {
+  "x": 1721,
+  "y": 107,
+  "text": "Actions",
+  "conf": 0.836
+ },
+ {
+  "x": 245,
+  "y": 135,
+  "text": "Customerkey - Account Platform - eu-west",
+  "conf": 0.883
+ },
+ {
+  "x": 52,
+  "y": 145,
+  "text": "Customer references",
+  "conf": 0.899
+ },
+ {
+  "x": 441,
+  "y": 174,
+  "text": "History",
+  "conf": 0.848
+ },
+ {
+  "x": 246,
+  "y": 176,
+  "text": "Overview",
+  "conf": 0.848
+ },
+ {
+  "x": 330,
+  "y": 177,
+  "text": "Linked records",
+  "conf": 0.883
+ },
+ {
+  "x": 51,
+  "y": 189,
+  "text": "Orders",
+  "conf": 0.802
+ },
+ {
+  "x": 255,
+  "y": 229,
+  "text": "Reference type",
+  "conf": 0.921
+ },
+ {
+  "x": 51,
+  "y": 232,
+  "text": "Support",
+  "conf": 0.842
+ },
+ {
+  "x": 642,
+  "y": 232,
+  "text": "Created",
+  "conf": 0.774
+ },
+ {
+  "x": 1026,
+  "y": 232,
+  "text": "Most recent update",
+  "conf": 0.905
+ },
+ {
+  "x": 1413,
+  "y": 233,
+  "text": "Owner team",
+  "conf": 0.851
+ },
+ {
+  "x": 256,
+  "y": 250,
+  "text": "Customerkey",
+  "conf": 0.842
+ },
+ {
+  "x": 1411,
+  "y": 252,
+  "text": "Account Platform",
+  "conf": 0.852
+ },
+ {
+  "x": 643,
+  "y": 253,
+  "text": "11Jan202408:42UTC",
+  "conf": 0.801
+ },
+ {
+  "x": 1029,
+  "y": 253,
+  "text": "10Mar202607:18UTC",
+  "conf": 0.883
+ },
+ {
+  "x": 51,
+  "y": 277,
+  "text": "Finance",
+  "conf": 0.872
+ },
+ {
+  "x": 51,
+  "y": 325,
+  "text": "Datamanagement",
+  "conf": 0.873
+ },
+ {
+  "x": 1438,
+  "y": 328,
+  "text": "History",
+  "conf": 0.874
+ },
+ {
+  "x": 260,
+  "y": 331,
+  "text": "Overview",
+  "conf": 0.882
+ },
+ {
+  "x": 1218,
+  "y": 331,
+  "text": "Updated moments ago • 4 records",
+  "conf": 0.901
+ },
+ {
+  "x": 51,
+  "y": 369,
+  "text": "Reports",
+  "conf": 0.867
+ },
+ {
+  "x": 256,
+  "y": 371,
+  "text": "System",
+  "conf": 0.79
+ },
+ {
+  "x": 453,
+  "y": 371,
+  "text": "Record reference",
+  "conf": 0.934
+ },
+ {
+  "x": 715,
+  "y": 371,
+  "text": "Relationship",
+  "conf": 0.917
+ },
+ {
+  "x": 991,
+  "y": 371,
+  "text": "Created (UTC)",
+  "conf": 0.883
+ },
+ {
+  "x": 1265,
+  "y": 371,
+  "text": "Status",
+  "conf": 0.855
+ },
+ {
+  "x": 1438,
+  "y": 377,
+  "text": "10Mar2026",
+  "conf": 0.786
+ },
+ {
+  "x": 1555,
+  "y": 378,
+  "text": "Metadata reviewed",
+  "conf": 0.866
+ },
+ {
+  "x": 1265,
+  "y": 405,
+  "text": "Active",
+  "conf": 0.755
+ },
+ {
+  "x": 279,
+  "y": 406,
+  "text": "Orders",
+  "conf": 0.856
+ },
+ {
+  "x": 715,
+  "y": 406,
+  "text": "Linked to customer",
+  "conf": 0.854
+ },
+ {
+  "x": 991,
+  "y": 406,
+  "text": "11 Jan 2024 08:45",
+  "conf": 0.908
+ },
+ {
+  "x": 455,
+  "y": 407,
+  "text": "ORD-20263245",
+  "conf": 0.906
+ },
+ {
+  "x": 1438,
+  "y": 409,
+  "text": "22 Aug 2024",
+  "conf": 0.836
+ },
+ {
+  "x": 1555,
+  "y": 410,
+  "text": "Finance link added",
+  "conf": 0.873
+ },
+ {
+  "x": 1438,
+  "y": 442,
+  "text": "03Jun2024",
+  "conf": 0.87
+ },
+ {
+  "x": 1554,
+  "y": 443,
+  "text": "Support link added",
+  "conf": 0.848
+ },
+ {
+  "x": 1264,
+  "y": 445,
+  "text": "Active",
+  "conf": 0.828
+ },
+ {
+  "x": 714,
+  "y": 446,
+  "text": "Linked to customer",
+  "conf": 0.934
+ },
+ {
+  "x": 454,
+  "y": 447,
+  "text": "CS-3245",
+  "conf": 0.847
+ },
+ {
+  "x": 991,
+  "y": 447,
+  "text": "14 Feb 2024 12:16",
+  "conf": 0.854
+ },
+ {
+  "x": 278,
+  "y": 448,
+  "text": "Support",
+  "conf": 0.802
+ },
+ {
+  "x": 259,
+  "y": 449,
+  "text": "2]",
+  "conf": 0.603
+ },
+ {
+  "x": 1439,
+  "y": 476,
+  "text": "14 Feb 2024",
+  "conf": 0.807
+ },
+ {
+  "x": 1554,
+  "y": 476,
+  "text": "Support link added",
+  "conf": 0.903
+ },
+ {
+  "x": 454,
+  "y": 487,
+  "text": "CS-3378",
+  "conf": 0.851
+ },
+ {
+  "x": 714,
+  "y": 487,
+  "text": "Linked to customer",
+  "conf": 0.876
+ },
+ {
+  "x": 991,
+  "y": 487,
+  "text": "03 Jun 2024 09:27",
+  "conf": 0.889
+ },
+ {
+  "x": 1265,
+  "y": 487,
+  "text": "Active",
+  "conf": 0.753
+ },
+ {
+  "x": 279,
+  "y": 489,
+  "text": "Support",
+  "conf": 0.872
+ },
+ {
+  "x": 259,
+  "y": 490,
+  "text": "3]",
+  "conf": 0.558
+ },
+ {
+  "x": 1438,
+  "y": 507,
+  "text": "11 Jan 2024",
+  "conf": 0.867
+ },
+ {
+  "x": 1555,
+  "y": 509,
+  "text": "Reference created",
+  "conf": 0.917
+ },
+ {
+  "x": 453,
+  "y": 528,
+  "text": "FIN-7742",
+  "conf": 0.808
+ },
+ {
+  "x": 715,
+  "y": 529,
+  "text": "Linked to customer",
+  "conf": 0.897
+ },
+ {
+  "x": 991,
+  "y": 529,
+  "text": "22 Aug 2024 15:03",
+  "conf": 0.866
+ },
+ {
+  "x": 1265,
+  "y": 529,
+  "text": "Active",
+  "conf": 0.856
+ },
+ {
+  "x": 278,
+  "y": 530,
+  "text": "Finance",
+  "conf": 0.863
+ },
+ {
+  "x": 1439,
+  "y": 556,
+  "text": "Activity",
+  "conf": 0.801
+ },
+ {
+  "x": 1461,
+  "y": 578,
+  "text": "Reference created",
+  "conf": 0.905
+ },
+ {
+  "x": 1460,
+  "y": 592,
+  "text": "Recorded",
+  "conf": 0.888
+ },
+ {
+  "x": 1462,
+  "y": 625,
+  "text": "Order link added",
+  "conf": 0.921
+ },
+ {
+  "x": 1462,
+  "y": 640,
+  "text": "ORD-20263245",
+  "conf": 0.886
+ },
+ {
+  "x": 1460,
+  "y": 668,
+  "text": "Support links added",
+  "conf": 0.909
+ },
+ {
+  "x": 1462,
+  "y": 683,
+  "text": "CS-3245, CS-3378",
+  "conf": 0.895
+ },
+ {
+  "x": 1461,
+  "y": 714,
+  "text": "Finance link added",
+  "conf": 0.897
+ },
+ {
+  "x": 1461,
+  "y": 729,
+  "text": "FIN-7742",
+  "conf": 0.836
+ },
+ {
+  "x": 1461,
+  "y": 759,
+  "text": "Metadata reviewed",
+  "conf": 0.852
+ },
+ {
+  "x": 1461,
+  "y": 773,
+  "text": "Recorded",
+  "conf": 0.816
+ },
+ {
+  "x": 20,
+  "y": 1019,
+  "text": "Customer Reference Registry",
+  "conf": 0.886
+ },
+ {
+  "x": 20,
+  "y": 1036,
+  "text": "Production workspace",
+  "conf": 0.926
+ },
+ {
+  "x": 21,
+  "y": 1055,
+  "text": "build 2026.10.4",
+  "conf": 0.837
+ }
+]

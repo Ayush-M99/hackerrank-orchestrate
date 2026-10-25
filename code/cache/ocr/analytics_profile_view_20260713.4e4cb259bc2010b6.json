@@ -1,0 +1,548 @@
+[
+ {
+  "x": 242,
+  "y": 21,
+  "text": "Pulse Analytics",
+  "conf": 0.887
+ },
+ {
+  "x": 1634,
+  "y": 21,
+  "text": "Production Help",
+  "conf": 0.892
+ },
+ {
+  "x": 488,
+  "y": 22,
+  "text": "Search users, products, orders or events...",
+  "conf": 0.895
+ },
+ {
+  "x": 56,
+  "y": 23,
+  "text": "Northstar Shop",
+  "conf": 0.906
+ },
+ {
+  "x": 1753,
+  "y": 24,
+  "text": "PA",
+  "conf": 0.661
+ },
+ {
+  "x": 244,
+  "y": 80,
+  "text": "Northstar Shop / Pulse Analytics / Users",
+  "conf": 0.894
+ },
+ {
+  "x": 51,
+  "y": 99,
+  "text": "Overview",
+  "conf": 0.841
+ },
+ {
+  "x": 245,
+  "y": 104,
+  "text": "OmarDarwish",
+  "conf": 0.863
+ },
+ {
+  "x": 587,
+  "y": 104,
+  "text": "Last 90 days",
+  "conf": 0.886
+ },
+ {
+  "x": 1651,
+  "y": 106,
+  "text": "Export",
+  "conf": 0.792
+ },
+ {
+  "x": 1592,
+  "y": 107,
+  "text": "Filter",
+  "conf": 0.76
+ },
+ {
+  "x": 1722,
+  "y": 108,
+  "text": "Actions",
+  "conf": 0.746
+ },
+ {
+  "x": 244,
+  "y": 136,
+  "text": "user_20-analytics_7438-darwish.omar@icloud.com",
+  "conf": 0.944
+ },
+ {
+  "x": 51,
+  "y": 144,
+  "text": "Real-time",
+  "conf": 0.856
+ },
+ {
+  "x": 461,
+  "y": 175,
+  "text": "Orders (2)",
+  "conf": 0.817
+ },
+ {
+  "x": 547,
+  "y": 175,
+  "text": "Products viewed (19)",
+  "conf": 0.899
+ },
+ {
+  "x": 359,
+  "y": 176,
+  "text": "Sessions (12)",
+  "conf": 0.885
+ },
+ {
+  "x": 248,
+  "y": 178,
+  "text": "Event timeline",
+  "conf": 0.909
+ },
+ {
+  "x": 51,
+  "y": 189,
+  "text": "Users",
+  "conf": 0.832
+ },
+ {
+  "x": 1283,
+  "y": 229,
+  "text": "Mobile / Desktop",
+  "conf": 0.863
+ },
+ {
+  "x": 1539,
+  "y": 230,
+  "text": "Acquisition",
+  "conf": 0.873
+ },
+ {
+  "x": 256,
+  "y": 232,
+  "text": "Sessions",
+  "conf": 0.871
+ },
+ {
+  "x": 769,
+  "y": 232,
+  "text": "Completed orders",
+  "conf": 0.891
+ },
+ {
+  "x": 1027,
+  "y": 232,
+  "text": "Revenue",
+  "conf": 0.822
+ },
+ {
+  "x": 514,
+  "y": 233,
+  "text": "Products viewed",
+  "conf": 0.932
+ },
+ {
+  "x": 51,
+  "y": 234,
+  "text": "Products",
+  "conf": 0.878
+ },
+ {
+  "x": 256,
+  "y": 251,
+  "text": "12",
+  "conf": 0.54
+ },
+ {
+  "x": 512,
+  "y": 251,
+  "text": "19",
+  "conf": 0.656
+ },
+ {
+  "x": 1540,
+  "y": 251,
+  "text": "Organic search",
+  "conf": 0.93
+ },
+ {
+  "x": 1027,
+  "y": 252,
+  "text": "USD167.42",
+  "conf": 0.864
+ },
+ {
+  "x": 1285,
+  "y": 252,
+  "text": "67%/33%",
+  "conf": 0.737
+ },
+ {
+  "x": 51,
+  "y": 279,
+  "text": "Funnels",
+  "conf": 0.865
+ },
+ {
+  "x": 51,
+  "y": 322,
+  "text": "Journeys",
+  "conf": 0.866
+ },
+ {
+  "x": 259,
+  "y": 329,
+  "text": "Eventtimeline",
+  "conf": 0.924
+ },
+ {
+  "x": 1218,
+  "y": 329,
+  "text": "Updated moments ago - 5 records",
+  "conf": 0.88
+ },
+ {
+  "x": 1439,
+  "y": 330,
+  "text": "Profile attributes",
+  "conf": 0.866
+ },
+ {
+  "x": 51,
+  "y": 368,
+  "text": "Audiences",
+  "conf": 0.897
+ },
+ {
+  "x": 255,
+  "y": 370,
+  "text": "Time",
+  "conf": 0.798
+ },
+ {
+  "x": 449,
+  "y": 370,
+  "text": "Event",
+  "conf": 0.779
+ },
+ {
+  "x": 738,
+  "y": 370,
+  "text": "Product / detail",
+  "conf": 0.827
+ },
+ {
+  "x": 1049,
+  "y": 370,
+  "text": "Value",
+  "conf": 0.828
+ },
+ {
+  "x": 1252,
+  "y": 370,
+  "text": "Device",
+  "conf": 0.828
+ },
+ {
+  "x": 1438,
+  "y": 376,
+  "text": "Market",
+  "conf": 0.802
+ },
+ {
+  "x": 1554,
+  "y": 378,
+  "text": "AE",
+  "conf": 0.663
+ },
+ {
+  "x": 256,
+  "y": 405,
+  "text": " 14:22",
+  "conf": 0.759
+ },
+ {
+  "x": 1050,
+  "y": 405,
+  "text": "USD 84.21",
+  "conf": 0.809
+ },
+ {
+  "x": 1251,
+  "y": 405,
+  "text": "Mobile",
+  "conf": 0.853
+ },
+ {
+  "x": 450,
+  "y": 406,
+  "text": "Order completed",
+  "conf": 0.917
+ },
+ {
+  "x": 739,
+  "y": 406,
+  "text": "Ceramic coffee set",
+  "conf": 0.871
+ },
+ {
+  "x": 1438,
+  "y": 410,
+  "text": "Audience",
+  "conf": 0.844
+ },
+ {
+  "x": 1555,
+  "y": 411,
+  "text": "Returning shopper",
+  "conf": 0.942
+ },
+ {
+  "x": 51,
+  "y": 414,
+  "text": "Reports",
+  "conf": 0.866
+ },
+ {
+  "x": 1553,
+  "y": 439,
+  "text": "Coffee & dining",
+  "conf": 0.863
+ },
+ {
+  "x": 1438,
+  "y": 442,
+  "text": "Interest",
+  "conf": 0.84
+ },
+ {
+  "x": 1049,
+  "y": 445,
+  "text": "USD 84.21",
+  "conf": 0.85
+ },
+ {
+  "x": 737,
+  "y": 446,
+  "text": "2 items",
+  "conf": 0.746
+ },
+ {
+  "x": 1251,
+  "y": 446,
+  "text": "Mobile",
+  "conf": 0.852
+ },
+ {
+  "x": 275,
+  "y": 447,
+  "text": "14:20",
+  "conf": 0.825
+ },
+ {
+  "x": 451,
+  "y": 448,
+  "text": "Checkout started",
+  "conf": 0.829
+ },
+ {
+  "x": 258,
+  "y": 449,
+  "text": "[2]",
+  "conf": 0.635
+ },
+ {
+  "x": 1438,
+  "y": 475,
+  "text": "Last activity",
+  "conf": 0.92
+ },
+ {
+  "x": 1555,
+  "y": 476,
+  "text": "13 Jul 202614:22UTC",
+  "conf": 0.851
+ },
+ {
+  "x": 278,
+  "y": 488,
+  "text": "14:17",
+  "conf": 0.799
+ },
+ {
+  "x": 449,
+  "y": 488,
+  "text": "Product viewed",
+  "conf": 0.875
+ },
+ {
+  "x": 738,
+  "y": 488,
+  "text": "Ceramic coffee set",
+  "conf": 0.91
+ },
+ {
+  "x": 1251,
+  "y": 488,
+  "text": "Mobile",
+  "conf": 0.727
+ },
+ {
+  "x": 1437,
+  "y": 506,
+  "text": "First seen",
+  "conf": 0.867
+ },
+ {
+  "x": 1554,
+  "y": 508,
+  "text": "21 Apr 2026 09:14 UTC",
+  "conf": 0.868
+ },
+ {
+  "x": 256,
+  "y": 529,
+  "text": " 14:16",
+  "conf": 0.794
+ },
+ {
+  "x": 450,
+  "y": 529,
+  "text": "Added to cart",
+  "conf": 0.922
+ },
+ {
+  "x": 739,
+  "y": 529,
+  "text": "Ceramic coffee set",
+  "conf": 0.882
+ },
+ {
+  "x": 1050,
+  "y": 529,
+  "text": "USD 42.00",
+  "conf": 0.786
+ },
+ {
+  "x": 1251,
+  "y": 529,
+  "text": "Mobile",
+  "conf": 0.85
+ },
+ {
+  "x": 1439,
+  "y": 556,
+  "text": "Activity",
+  "conf": 0.782
+ },
+ {
+  "x": 1251,
+  "y": 568,
+  "text": "Desktop",
+  "conf": 0.818
+ },
+ {
+  "x": 738,
+  "y": 569,
+  "text": "Stoneware mug",
+  "conf": 0.881
+ },
+ {
+  "x": 275,
+  "y": 570,
+  "text": "14:12",
+  "conf": 0.761
+ },
+ {
+  "x": 449,
+  "y": 570,
+  "text": "Product viewed",
+  "conf": 0.865
+ },
+ {
+  "x": 1050,
+  "y": 570,
+  "text": "USD18.00",
+  "conf": 0.84
+ },
+ {
+  "x": 259,
+  "y": 572,
+  "text": "5]",
+  "conf": 0.651
+ },
+ {
+  "x": 1462,
+  "y": 579,
+  "text": "13 Jul",
+  "conf": 0.843
+ },
+ {
+  "x": 1460,
+  "y": 593,
+  "text": "6 events in active session",
+  "conf": 0.905
+ },
+ {
+  "x": 1461,
+  "y": 623,
+  "text": "inr 80",
+  "conf": 0.664
+ },
+ {
+  "x": 1461,
+  "y": 639,
+  "text": "Order completed - USD 83.21",
+  "conf": 0.922
+ },
+ {
+  "x": 1462,
+  "y": 670,
+  "text": "30 Jun",
+  "conf": 0.799
+ },
+ {
+  "x": 1461,
+  "y": 684,
+  "text": "Product search - coffee set",
+  "conf": 0.95
+ },
+ {
+  "x": 1461,
+  "y": 713,
+  "text": "22 Jun",
+  "conf": 0.815
+ },
+ {
+  "x": 1461,
+  "y": 729,
+  "text": "Campaign opened",
+  "conf": 0.912
+ },
+ {
+  "x": 21,
+  "y": 1071,
+  "text": "Pulse Analytics",
+  "conf": 0.896
+ },
+ {
+  "x": 21,
+  "y": 1088,
+  "text": "Production workspace",
+  "conf": 0.948
+ },
+ {
+  "x": 20,
+  "y": 1104,
+  "text": "build 2026.10.4",
+  "conf": 0.867
+ }
+]

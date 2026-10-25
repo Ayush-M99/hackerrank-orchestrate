@@ -1,0 +1,53 @@
+"""Does the request text authorize deletion?
+
+Explicit negations and non-deletion actions (correct, export, opt-out, reset...) in the
+dataset's languages mark a request NON_DELETION; deletion verbs mark it DELETION. Texts with
+neither signal (follow-ups such as "please check whether my account is gone") default to
+deletion, because they ask the auditor to finish or verify an existing deletion.
+"""
+from __future__ import annotations
+
+import re
+
+# Explicit statements that the person is NOT asking for deletion, or wants to keep the account.
+NEGATIVE_PATTERNS = [
+    r"not asking for (?:deletion|erasure)", r"not a request to (?:erase|delete)",
+    r"(?:do not|don't|dont) (?:close|delete|remove|erase)", r"without removing",
+    r"leave (?:the|my) (?:account|profile)", r"keep the account", r"continue using",
+    r"still (?:use|need|want)", r"marketing lists only", r"stop the promotional",
+    r"information request", r"copy of (?:the|my|last)", r"download my", r"reset(?:ting)? the login",
+    r"correct it", r"misspelled", r"out of date", r"change the email",
+    # es / pt / fr / de / ja / ko: "don't close/delete", "keep using", change/correct requests
+    r"no (?:quiero|deseo) (?:cerrar|eliminar|borrar)", r"seguir usando", r"cambi(?:ar|en) mi",
+    r"n[ãa]o (?:quero|desejo) (?:fechar|excluir|apagar)", r"continuar usando", r"alterar (?:o|meu|minha)",
+    r"ne (?:pas|veux pas) (?:fermer|supprimer)", r"continuer (?:à|a) utiliser", r"modifier (?:mon|ma)",
+    r"nicht (?:löschen|schließen)", r"weiter (?:nutzen|verwenden)", r"(?:ändern|aktualisieren) sie",
+    r"削除しないで", r"引き続き(?:利用|使用)", r"삭제하지", r"계속 (?:사용|이용)",
+]
+
+# Deletion verbs across the request languages seen in the data.
+POSITIVE_PATTERNS = [
+    r"\bdelet", r"\berase", r"\berasure", r"\bremove\b", r"\bclose (?:my|this|the) account",
+    r"close the account completely", r"suppression", r"supprim", r"elimin", r"exclus[aã]o", r"l[öo]sch",
+    r"削除", r"삭제", r"borrad", r"apag", r"usuni", r"radera", r"slet", r"cancel(?:ar|la) (?:mi )?cuenta",
+]
+
+
+def rule_intent(text: str) -> tuple[str, str]:
+    """Return (label, reason). label in {DELETION, NON_DELETION, UNSURE}."""
+    t = text.lower()
+    neg = [p for p in NEGATIVE_PATTERNS if re.search(p, t)]
+    pos = [p for p in POSITIVE_PATTERNS if re.search(p, t)]
+    if neg and not pos:
+        return "NON_DELETION", f"negative:{neg[0]}"
+    if neg and pos:
+        # e.g. "please don't delete or change anything" contains a deletion verb negated
+        return "NON_DELETION" if len(neg) >= len(pos) else "UNSURE", f"mixed:{neg[0]}|{pos[0]}"
+    if pos:
+        return "DELETION", f"positive:{pos[0]}"
+    return "UNSURE", "no-signal"
+
+
+def classify(text: str) -> tuple[bool, str]:
+    label, reason = rule_intent(text)
+    return label != "NON_DELETION", reason

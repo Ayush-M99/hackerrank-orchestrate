@@ -1,0 +1,446 @@
+[
+ {
+  "x": 243,
+  "y": 21,
+  "text": "Helpline Console",
+  "conf": 0.897
+ },
+ {
+  "x": 487,
+  "y": 21,
+  "text": "Searchtickets,customers,orders...",
+  "conf": 0.906
+ },
+ {
+  "x": 1634,
+  "y": 21,
+  "text": "Production Help",
+  "conf": 0.828
+ },
+ {
+  "x": 55,
+  "y": 24,
+  "text": "Northstar Shop",
+  "conf": 0.867
+ },
+ {
+  "x": 1753,
+  "y": 24,
+  "text": "HC",
+  "conf": 0.649
+ },
+ {
+  "x": 244,
+  "y": 80,
+  "text": "Northstar Shop / Helpline Console / Inbox",
+  "conf": 0.906
+ },
+ {
+  "x": 51,
+  "y": 99,
+  "text": "Inbox",
+  "conf": 0.814
+ },
+ {
+  "x": 245,
+  "y": 103,
+  "text": "CS-5034.Whereismydelivery?",
+  "conf": 0.9
+ },
+ {
+  "x": 633,
+  "y": 103,
+  "text": "SLA 01:42",
+  "conf": 0.801
+ },
+ {
+  "x": 1592,
+  "y": 108,
+  "text": "Filter",
+  "conf": 0.733
+ },
+ {
+  "x": 1722,
+  "y": 108,
+  "text": "Actions",
+  "conf": 0.745
+ },
+ {
+  "x": 245,
+  "y": 136,
+  "text": "support_1034- Kofi Agyeman -Normal priority",
+  "conf": 0.915
+ },
+ {
+  "x": 51,
+  "y": 144,
+  "text": "My tickets",
+  "conf": 0.885
+ },
+ {
+  "x": 247,
+  "y": 176,
+  "text": "Conversation",
+  "conf": 0.843
+ },
+ {
+  "x": 353,
+  "y": 176,
+  "text": "Internal notes",
+  "conf": 0.913
+ },
+ {
+  "x": 458,
+  "y": 176,
+  "text": "Activity",
+  "conf": 0.888
+ },
+ {
+  "x": 51,
+  "y": 189,
+  "text": "Assigned to me",
+  "conf": 0.834
+ },
+ {
+  "x": 257,
+  "y": 229,
+  "text": "Customer",
+  "conf": 0.875
+ },
+ {
+  "x": 642,
+  "y": 231,
+  "text": "Email",
+  "conf": 0.751
+ },
+ {
+  "x": 1027,
+  "y": 231,
+  "text": "Assigned",
+  "conf": 0.884
+ },
+ {
+  "x": 51,
+  "y": 232,
+  "text": "Mentions",
+  "conf": 0.789
+ },
+ {
+  "x": 256,
+  "y": 250,
+  "text": "Kofi Agyeman",
+  "conf": 0.839
+ },
+ {
+  "x": 1027,
+  "y": 252,
+  "text": "Maya Chen",
+  "conf": 0.868
+ },
+ {
+  "x": 643,
+  "y": 253,
+  "text": "kagyeman8947@fastmail.com",
+  "conf": 0.885
+ },
+ {
+  "x": 1413,
+  "y": 253,
+  "text": "Delivery.Tracking·Orderupdate",
+  "conf": 0.874
+ },
+ {
+  "x": 51,
+  "y": 278,
+  "text": "Customer search",
+  "conf": 0.9
+ },
+ {
+  "x": 51,
+  "y": 324,
+  "text": "Knowledge base",
+  "conf": 0.884
+ },
+ {
+  "x": 1217,
+  "y": 330,
+  "text": "Updated moments ago : 4 records",
+  "conf": 0.879
+ },
+ {
+  "x": 260,
+  "y": 331,
+  "text": "Conversation",
+  "conf": 0.909
+ },
+ {
+  "x": 1440,
+  "y": 331,
+  "text": "OrderORD-20265034",
+  "conf": 0.91
+ },
+ {
+  "x": 51,
+  "y": 369,
+  "text": "Reports",
+  "conf": 0.868
+ },
+ {
+  "x": 592,
+  "y": 370,
+  "text": "Message",
+  "conf": 0.84
+ },
+ {
+  "x": 255,
+  "y": 371,
+  "text": "Time",
+  "conf": 0.798
+ },
+ {
+  "x": 408,
+  "y": 371,
+  "text": "Sender",
+  "conf": 0.791
+ },
+ {
+  "x": 1438,
+  "y": 377,
+  "text": "Product",
+  "conf": 0.872
+ },
+ {
+  "x": 1556,
+  "y": 380,
+  "text": "Running shoes",
+  "conf": 0.909
+ },
+ {
+  "x": 407,
+  "y": 403,
+  "text": "Kofi Agyeman",
+  "conf": 0.867
+ },
+ {
+  "x": 278,
+  "y": 407,
+  "text": "09:12",
+  "conf": 0.742
+ },
+ {
+  "x": 594,
+  "y": 407,
+  "text": "Could you let me know where my order is and when it is expected to arrive?",
+  "conf": 0.939
+ },
+ {
+  "x": 1438,
+  "y": 411,
+  "text": "Status",
+  "conf": 0.856
+ },
+ {
+  "x": 1554,
+  "y": 412,
+  "text": "In transit",
+  "conf": 0.899
+ },
+ {
+  "x": 1438,
+  "y": 442,
+  "text": "Carrier",
+  "conf": 0.81
+ },
+ {
+  "x": 1554,
+  "y": 443,
+  "text": "SwiftShip",
+  "conf": 0.774
+ },
+ {
+  "x": 593,
+  "y": 446,
+  "text": "We received your message and are checking the order details.",
+  "conf": 0.931
+ },
+ {
+  "x": 279,
+  "y": 447,
+  "text": "09:13",
+  "conf": 0.779
+ },
+ {
+  "x": 408,
+  "y": 447,
+  "text": "Northstar Bot",
+  "conf": 0.887
+ },
+ {
+  "x": 259,
+  "y": 449,
+  "text": "2] ",
+  "conf": 0.585
+ },
+ {
+  "x": 1437,
+  "y": 471,
+  "text": "Tracking",
+  "conf": 0.881
+ },
+ {
+  "x": 1555,
+  "y": 476,
+  "text": "SWF-884103",
+  "conf": 0.886
+ },
+ {
+  "x": 407,
+  "y": 487,
+  "text": "Maya Chen",
+  "conf": 0.858
+ },
+ {
+  "x": 593,
+  "y": 487,
+  "text": "The parcel reached the regional hub and is on track for delivery on 26 May.",
+  "conf": 0.936
+ },
+ {
+  "x": 278,
+  "y": 488,
+  "text": "09:28",
+  "conf": 0.815
+ },
+ {
+  "x": 259,
+  "y": 490,
+  "text": "3]",
+  "conf": 0.536
+ },
+ {
+  "x": 1553,
+  "y": 506,
+  "text": "26 May 2026",
+  "conf": 0.846
+ },
+ {
+  "x": 1439,
+  "y": 507,
+  "text": "Expected",
+  "conf": 0.873
+ },
+ {
+  "x": 406,
+  "y": 527,
+  "text": "Kofi Agyeman",
+  "conf": 0.901
+ },
+ {
+  "x": 594,
+  "y": 529,
+  "text": "Thanks for the update.",
+  "conf": 0.901
+ },
+ {
+  "x": 278,
+  "y": 530,
+  "text": "09:35",
+  "conf": 0.808
+ },
+ {
+  "x": 1553,
+  "y": 540,
+  "text": "Maya Chen",
+  "conf": 0.894
+ },
+ {
+  "x": 1439,
+  "y": 542,
+  "text": "Assigned agent",
+  "conf": 0.779
+ },
+ {
+  "x": 1439,
+  "y": 587,
+  "text": "Activity",
+  "conf": 0.783
+ },
+ {
+  "x": 1461,
+  "y": 610,
+  "text": "22 May",
+  "conf": 0.68
+ },
+ {
+  "x": 1460,
+  "y": 627,
+  "text": "Order confirmed",
+  "conf": 0.915
+ },
+ {
+  "x": 1461,
+  "y": 655,
+  "text": "23 May",
+  "conf": 0.723
+ },
+ {
+  "x": 1461,
+  "y": 671,
+  "text": "Dispatched",
+  "conf": 0.9
+ },
+ {
+  "x": 1462,
+  "y": 702,
+  "text": "24 May 07:46",
+  "conf": 0.83
+ },
+ {
+  "x": 1460,
+  "y": 715,
+  "text": "Reached regional hub",
+  "conf": 0.914
+ },
+ {
+  "x": 1461,
+  "y": 745,
+  "text": "24 May 08:15",
+  "conf": 0.888
+ },
+ {
+  "x": 1461,
+  "y": 761,
+  "text": "In transit",
+  "conf": 0.86
+ },
+ {
+  "x": 1461,
+  "y": 790,
+  "text": "26 May",
+  "conf": 0.726
+ },
+ {
+  "x": 1462,
+  "y": 807,
+  "text": "Delivery expected",
+  "conf": 0.895
+ },
+ {
+  "x": 21,
+  "y": 1121,
+  "text": "Helpline Console",
+  "conf": 0.907
+ },
+ {
+  "x": 19,
+  "y": 1137,
+  "text": "Production workspace",
+  "conf": 0.918
+ },
+ {
+  "x": 20,
+  "y": 1155,
+  "text": "build 2026.10.4",
+  "conf": 0.87
+ }
+]
