@@ -571,3 +571,22 @@ branch=main
 repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
 worktree=main
 parent_agent=none
+
+## [2026-10-25T11:55:01Z] Clarified evidence-gate effect on score
+
+User Prompt (verbatim, secrets redacted):
+also the evidence gate where we drop score, how to go about that or is it handled
+
+Agent Response Summary:
+Clarified that the gate does not lower the score. It is the safeguard, and the 0.933 to 0.867 drop happens only in the ungated ablation, which is never used for the submission. Confirmed that the submitted output equals the best measured score. The two remaining scored-sample misses (case_04 and case_23) cannot be fixed by the agent, because the evidence that would decide them does not exist in the participant data.
+
+Actions:
+* ran code/evaluation/main.py to list the non-exact samples; appended this log entry
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
+worktree=main
+parent_agent=none
