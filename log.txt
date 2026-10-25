@@ -280,3 +280,23 @@ repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
 worktree=main
 parent_agent=none
 
+## [2026-10-25T09:26:49Z] Lessons from other participants' issues (review only, no code changes)
+
+User Prompt (verbatim, secrets redacted):
+(screenshot of challenge requirements) i am going to give u some problems that people faced and lets discuss what can we do to not face those issues, we do not want to fix these as these are old messages we only need to learn from them okay, lets review each of them against our solution and see: 1. (participant: deterministic no-LLM solution, code zip 4.8/30 vs output CSV 28.5/30; media dependencies exit with code 3) 2. (participants asking why deterministic pipelines score lower; organizer reply: deterministic approach won't handle all scenarios, an agent is expected, a deterministic pipeline will get a low score) 3. (format Q&A: upload validates output.csv; keep deletion_requests.csv row order; COMPLETE with [] acceptable; link only in post-audit evidence unanswered)
+
+Agent Response Summary:
+Reviewed each message against this solution without changing code. Clean-room test of code.zip with Python isolated mode and no site-packages reproduced output.csv byte-for-byte in about 1 s; with OCR/PDF caches also removed it still writes 518 rows with a warning (11 cases degrade) instead of exiting. Identified the main risk as the organizer statement that deterministic pipelines without an agent score low on the code zip, since this solution makes zero LLM calls; outlined an agent layer (LLM orchestrating the deterministic engine as tools, VLM for screenshots, adjudication of flagged cases, rules as guardrail and baseline). Confirmed format answers match: input row order, COMPLETE with [] allowed, later-captured retained records only as future checks.
+
+Actions:
+* clean-room run of /home/user/submission/code.zip under python3 -I -S (with and without caches)
+* no source files changed
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
+worktree=main
+parent_agent=none
+
