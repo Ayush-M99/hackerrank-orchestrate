@@ -475,3 +475,23 @@ repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
 worktree=main
 parent_agent=none
 
+## [2026-10-25T10:15:38Z] NVIDIA secret added; connectivity and model smoke tests
+
+User Prompt (verbatim, secrets redacted):
+t i also added it to network secrets
+
+Agent Response Summary:
+Verified the network secret works in this session (models list and an authenticated chat call both HTTP 200, key injected by the proxy). Smoke-tested tool calling, vision and document parsing on the shortlisted NVIDIA models: nemotron-3-ultra, gpt-oss-20b, nemotron-3.5-lightning, glm-5.3, minimax-m3.1-flash and step-5-preview pass tool calling; nemotron-3.5-super-vl reads the screenshot correctly; nemotron-parse returns structured layout with the table rows. Super, Kimi and Nano-3 are not enabled for the account (404); Parse 2.0 has a server-side config error; some endpoints returned transient 502/503. Recorded results in code/evaluation/model_selection.md.
+
+Actions:
+* curl and Python urllib calls to integrate.api.nvidia.com (key injected by network secret, never printed)
+* created code/evaluation/model_selection.md; appended this log entry
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
+worktree=main
+parent_agent=none
+
