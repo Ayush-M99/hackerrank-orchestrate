@@ -36,24 +36,32 @@ AGENT_RUN_PATH = CACHE_DIR / "agent_run.json"
 
 
 def run(requests_file: str, out_path: Path, dataset_dir: Path, verbose: bool = False,
-        use_llm: bool = False, workers: int = 4) -> list:
+        use_llm: bool = False, workers: int = 4, budget_s: float | None = 3600.0) -> list:
     start = time.perf_counter()
     requests = sorted(load_requests(requests_file, dataset_dir), key=lambda r: case_sort_key(r["case_id"]))
     engine = AuditEngine(dataset_dir, verbose=verbose, requests=requests)
     agent_info = {}
+    results = None
     if use_llm:
-        from agent.llm import LEDGER, NvidiaClient, api_reachable
-        from agent.orchestrator import dump, run_agent
-        online = api_reachable()
-        if not online:
-            print("[agent] NVIDIA API not reachable: using cached model answers only", file=sys.stderr)
-        results, review = run_agent(engine, requests, NvidiaClient(offline=not online), workers=workers,
-                                    log=lambda m: print(m, file=sys.stderr))
-        agent_info = {"llm": LEDGER.as_dict(), "online": online,
-                      "routed_cases": len(review["investigations"]), "hinted_cases": len(review["hints"])}
-        if requests_file == "deletion_requests.csv":
-            dump(AGENT_RUN_PATH, review)
-    else:
+        try:
+            from agent.llm import LEDGER, NvidiaClient, api_reachable
+            from agent.orchestrator import dump, run_agent
+            online = api_reachable()
+            if not online:
+                print("[agent] NVIDIA API not reachable: using cached model answers only", file=sys.stderr)
+            client = NvidiaClient(offline=not online, budget_s=budget_s)
+            results, review = run_agent(engine, requests, client, workers=workers,
+                                        log=lambda m: print(m, file=sys.stderr))
+            if client.trip_reason:
+                print(f"[agent] switched to cache-only mode: {client.trip_reason}", file=sys.stderr)
+            agent_info = {"llm": LEDGER.as_dict(), "online": online, "cache_only_reason": client.trip_reason,
+                          "routed_cases": len(review["investigations"]), "hinted_cases": len(review["hints"])}
+            if requests_file == "deletion_requests.csv":
+                dump(AGENT_RUN_PATH, review)
+        except Exception as exc:  # any agent-layer failure: the engine's own answers are still complete
+            print(f"[agent] disabled after error {exc!r}; writing rules-engine answers", file=sys.stderr)
+            agent_info, results = {"error": repr(exc)}, None
+    if results is None:
         results = [engine.audit(r) for r in requests]
     with open(out_path, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
@@ -117,6 +125,8 @@ def main() -> None:
     p.add_argument("--fresh-ocr", action="store_true", help="delete cached OCR before running")
     p.add_argument("--no-llm", action="store_true", help="rules engine only, no model calls")
     p.add_argument("--workers", type=int, default=4, help="parallel agent investigations")
+    p.add_argument("--agent-budget", type=float, default=3600.0,
+                   help="max seconds of model calls per run; then cache-only, rules answers for the rest")
     p.add_argument("-v", "--verbose", action="store_true")
     args = p.parse_args()
     if args.fresh_ocr and OCR_CACHE.exists():
@@ -125,7 +135,7 @@ def main() -> None:
         inspect(args.inspect, args.at, Path(args.dataset))
         return
     run(args.requests, Path(args.out), Path(args.dataset), args.verbose, use_llm=not args.no_llm,
-        workers=args.workers)
+        workers=args.workers, budget_s=args.agent_budget)
 
 
 if __name__ == "__main__":

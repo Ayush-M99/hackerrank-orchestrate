@@ -61,6 +61,17 @@ both the account and the requester. Its other findings are recorded as review co
 (`cache/agent_run.json`) for a human. The intent vote did change answers on the samples: four LLM
 "not a deletion, just a verification" labels were outvoted by the rules and the Ultra judge.
 
+## 4b. Failure handling
+Model failures can only cost the agent layer, never the answer:
+- **Free-tier errors:** 429 and 5xx get retries with backoff, honouring Retry-After, then the next model
+  in the chain, even in the middle of a conversation.
+- **Bad key or no network:** a 401/403 or a dead network trips a circuit breaker to cache-only.
+- **Time:** a run-time budget caps total model time.
+- **Crashes:** any exception in the agent layer means the engine's answer is written.
+- **Prompt injection:** a clear rule verdict needs two models to agree before it is overturned.
+- **Tests:** `failure_injection.py` reproduces each case. A no-network, stdlib-only, clean-room run of
+  the zip reproduces `output.csv` byte-for-byte.
+
 ## 5. Evaluation
 - Metrics: status accuracy, step P/R/F1, evidence accuracy, field accuracy and exact sequence, on 32
   samples and on the 30 the organizers allow (18 and 20 are excluded).

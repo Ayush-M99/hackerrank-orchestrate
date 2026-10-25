@@ -93,6 +93,9 @@ def main() -> None:
               "- Evidence is parsed once and indexed by identifier, so engine cost per request stays at ~1 ms.",
               "- Retries with backoff absorb most 429/502/503 responses from the free tier. The fallback model takes",
               "  over when the primary fails on a conversation's first turn.",
+              "- Fault tolerance: Retry-After is honoured; a circuit breaker goes cache-only on 401/403 or a dead",
+              "  network; `--agent-budget` caps total model time; any agent failure falls back to the engine's",
+              "  answer (all tested in `failure_injection.py`).",
               "- No API key is stored anywhere: it is read from `NVIDIA_API_KEY` or injected by the egress proxy."]
     OUT.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("\n".join(lines))

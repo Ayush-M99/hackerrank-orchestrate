@@ -40,7 +40,7 @@ the API. Every answer is cached in `code/cache/llm/`, so a rerun makes 0 API cal
 | Tokens per routed case (investigator only, approx.) | 13,120 |
 | Estimated cost total / per request | **$0.00 / $0.00**: NVIDIA build free hosted endpoints (no per-token billing on this account) |
 | Wall-clock of the cold run | 620 s (6 parallel investigations) |
-| Wall-clock of a cached rerun | 1.8 s |
+| Wall-clock of a cached rerun | 2.6 s |
 
 If these calls were billed, cost would be total tokens × the provider's per-token price; the
 token counts above are the inputs for that estimate.
@@ -68,4 +68,7 @@ Separate from the submission run: `evaluation/vision_crosscheck.py` made 11 call
 - Evidence is parsed once and indexed by identifier, so engine cost per request stays at ~1 ms.
 - Retries with backoff absorb most 429/502/503 responses from the free tier. The fallback model takes
   over when the primary fails on a conversation's first turn.
+- Fault tolerance: Retry-After is honoured; a circuit breaker goes cache-only on 401/403 or a dead
+  network; `--agent-budget` caps total model time; any agent failure falls back to the engine's
+  answer (all tested in `failure_injection.py`).
 - No API key is stored anywhere: it is read from `NVIDIA_API_KEY` or injected by the egress proxy.

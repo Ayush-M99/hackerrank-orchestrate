@@ -29,12 +29,15 @@ def investigate(tools: CaseTools, client: NvidiaClient, models=AGENT_MODELS) -> 
         force = turn == MAX_TURNS - 1
         choice = {"type": "function", "function": {"name": "submit_decision"}} if force else "auto"
         try:
-            resp = client.chat(models if model is None else [model], messages, tools=SCHEMAS,
+            # Stay on the model that answered so far; if it fails mid-case, the others take over
+            # (all speak the same OpenAI tool-call format, so the conversation carries over).
+            order = list(models) if model is None else [model] + [m for m in models if m != model]
+            resp = client.chat(order, messages, tools=SCHEMAS,
                                tool_choice=choice, max_tokens=2048)
         except LLMUnavailable as exc:
             transcript.append({"error": str(exc)})
             break
-        model = resp["model"]  # stay on the model that answered, so the conversation is consistent
+        model = resp["model"]
         msg = resp["message"]
         calls = msg.get("tool_calls") or []
         messages.append({"role": "assistant", "content": msg.get("content") or "", **({"tool_calls": calls} if calls else {})})

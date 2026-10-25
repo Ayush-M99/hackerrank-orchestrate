@@ -12,6 +12,7 @@ import hashlib
 import json
 import os
 import ssl
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -44,19 +45,22 @@ class LLMUnavailable(RuntimeError):
 
 class Ledger:
     def __init__(self):
+        self._lock = threading.Lock()
         self.models: dict[str, dict] = defaultdict(lambda: {"calls": 0, "cache_hits": 0, "errors": 0,
                                                             "input_tokens": 0, "output_tokens": 0,
                                                             "seconds": 0.0})
 
     def add(self, model: str, usage: dict, seconds: float, cached: bool) -> None:
-        m = self.models[model]
-        m["cache_hits" if cached else "calls"] += 1
-        m["input_tokens"] += int(usage.get("prompt_tokens") or 0)
-        m["output_tokens"] += int(usage.get("completion_tokens") or 0)
-        m["seconds"] += 0.0 if cached else seconds
+        with self._lock:
+            m = self.models[model]
+            m["cache_hits" if cached else "calls"] += 1
+            m["input_tokens"] += int(usage.get("prompt_tokens") or 0)
+            m["output_tokens"] += int(usage.get("completion_tokens") or 0)
+            m["seconds"] += 0.0 if cached else seconds
 
     def error(self, model: str) -> None:
-        self.models[model]["errors"] += 1
+        with self._lock:
+            self.models[model]["errors"] += 1
 
     def as_dict(self) -> dict:
         out = {k: {**v, "seconds": round(v["seconds"], 1)} for k, v in sorted(self.models.items())}
@@ -75,12 +79,35 @@ def _ssl_context():
     return ssl.create_default_context(cafile=bundle) if bundle else ssl.create_default_context()
 
 
+AUTH_STATUS = {401, 403}
+MAX_BACKOFF = 60.0
+
+
 class NvidiaClient:
-    def __init__(self, offline: bool = False, timeout: float = 180.0, retries: int = 4):
+    """`budget_s` caps the wall-clock spent on network calls for a whole run; once it is spent, or
+    the API rejects the credentials, or the network keeps failing, the client switches to cache-only
+    mode and every remaining case keeps its rules answer."""
+
+    def __init__(self, offline: bool = False, timeout: float = 120.0, retries: int = 6,
+                 budget_s: float | None = None):
         self.offline = offline  # cache only: never touch the network
         self.timeout = timeout
         self.retries = retries
+        self.deadline = time.monotonic() + budget_s if budget_s else None
+        self.trip_reason = ""
+        self._net_failures = 0
+        self._lock = threading.Lock()
         self._ctx = _ssl_context()
+
+    def _trip(self, reason: str) -> None:
+        with self._lock:
+            if not self.offline:
+                self.offline, self.trip_reason = True, reason
+
+    def _budget_left(self) -> bool:
+        if self.deadline is not None and time.monotonic() > self.deadline:
+            self._trip("time budget spent")
+        return not self.offline
 
     def chat(self, models: list[str] | str, messages: list[dict], tools: list | None = None,
              tool_choice=None, max_tokens: int = 2048, fast: bool = True, **params) -> dict:
@@ -105,11 +132,14 @@ class NvidiaClient:
         key = hashlib.sha256(json.dumps(body, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
         path = LLM_CACHE / f"{key[:2]}" / f"{key}.json"
         if path.exists():
-            data = json.loads(path.read_text(encoding="utf-8"))
-            LEDGER.add(model, data.get("usage", {}), 0.0, cached=True)
-            return {**data, "cached": True}
-        if self.offline:
-            raise LLMUnavailable(f"{model}: not cached and offline")
+            try:
+                data = json.loads(path.read_text(encoding="utf-8"))
+                LEDGER.add(model, data.get("usage", {}), 0.0, cached=True)
+                return {**data, "cached": True}
+            except (OSError, ValueError):
+                pass  # damaged cache entry (e.g. interrupted write): treat as a miss
+        if not self._budget_left():
+            raise LLMUnavailable(f"{model}: not cached and offline ({self.trip_reason or 'offline mode'})")
         start = time.perf_counter()
         resp = self._post(body)
         seconds = time.perf_counter() - start
@@ -120,7 +150,9 @@ class NvidiaClient:
                 "finish_reason": choice.get("finish_reason"), "usage": resp.get("usage") or {}}
         LEDGER.add(model, data["usage"], seconds, cached=False)
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+        tmp = path.with_suffix(f".{threading.get_ident()}.tmp")
+        tmp.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
+        os.replace(tmp, path)  # atomic: an interrupted run never leaves a half-written answer
         return {**data, "cached": False}
 
     def _post(self, body: dict) -> dict:
@@ -131,18 +163,37 @@ class NvidiaClient:
         payload = json.dumps(body).encode()
         delay = 2.0
         for attempt in range(self.retries + 1):
+            if not self._budget_left():
+                raise LLMUnavailable(f"{body['model']}: {self.trip_reason}")
             req = urllib.request.Request(f"{BASE_URL}/chat/completions", data=payload, headers=headers)
+            wait = delay
             try:
                 with urllib.request.urlopen(req, timeout=self.timeout, context=self._ctx) as r:
-                    return json.loads(r.read().decode("utf-8"))
+                    data = json.loads(r.read().decode("utf-8"))
+                self._net_failures = 0
+                if not isinstance(data, dict):
+                    raise ValueError("non-object response")
+                return data
             except urllib.error.HTTPError as exc:
+                if exc.code in AUTH_STATUS:
+                    self._trip(f"HTTP {exc.code}: API key missing or rejected")
+                    raise LLMUnavailable(f"{body['model']}: HTTP {exc.code}") from None
                 if exc.code not in RETRY_STATUS or attempt == self.retries:
                     raise LLMUnavailable(f"{body['model']}: HTTP {exc.code}") from None
-            except (urllib.error.URLError, TimeoutError, ConnectionError) as exc:
+                retry_after = exc.headers.get("Retry-After") if exc.headers else None
+                if retry_after and retry_after.strip().isdigit():
+                    wait = max(wait, float(retry_after))  # rate limiter told us how long to wait
+            except (urllib.error.URLError, TimeoutError, ConnectionError, OSError) as exc:
+                self._net_failures += 1
+                if self._net_failures >= 3 * (self.retries + 1):
+                    self._trip("network unreachable")
                 if attempt == self.retries:
                     raise LLMUnavailable(f"{body['model']}: {type(exc).__name__}") from None
-            time.sleep(delay)
-            delay *= 2
+            except ValueError:  # malformed body from a proxy or overloaded gateway
+                if attempt == self.retries:
+                    raise LLMUnavailable(f"{body['model']}: malformed response") from None
+            time.sleep(min(wait, MAX_BACKOFF))
+            delay = min(delay * 2, MAX_BACKOFF)
         raise LLMUnavailable(body["model"])
 
 

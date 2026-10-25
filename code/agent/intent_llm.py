@@ -27,7 +27,10 @@ def classify_texts(texts: list[str], client: NvidiaClient, models=INTENT_MODELS)
         except LLMUnavailable:
             continue
         data = parse_json(resp["message"].get("content", "")) or {}
-        for item in data.get("results", []) if isinstance(data, dict) else []:
+        items = data.get("results", []) if isinstance(data, dict) else []
+        for item in items if isinstance(items, list) else []:
+            if not isinstance(item, dict):
+                continue
             try:
                 n = int(item["id"]) - 1
             except (KeyError, TypeError, ValueError):

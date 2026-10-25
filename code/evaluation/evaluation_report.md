@@ -10,6 +10,7 @@ python3 code/evaluation/adversarial_checks.py  # 23 targeted checks for external
 python3 code/evaluation/agent_eval.py    # rules vs agent vs ungated ablation + intent model comparison
 python3 code/evaluation/agent_gate_checks.py  # 9 offline checks of the agent's evidence gate and fallbacks
 python3 code/evaluation/vision_crosscheck.py  # local OCR vs hosted VLM on all screenshots
+python3 code/evaluation/failure_injection.py  # 13 fault-injection checks of the agent layer
 python3 -m audit.validate ../output.csv  # (from code/) contract checks on the 518-row submission
 ```
 
@@ -106,6 +107,35 @@ configuration). Smoke tests are recorded in `model_selection.md`.
   - 18 concerns question a resource state.
 - A spot check shows such concerns can also be wrong. For case_53 the agent said "status should be
   INCOMPLETE", but the output already is INCOMPLETE. This is why concerns stay advisory.
+
+**Failure handling, tested** (`failure_injection.py`, 13/13 pass). A local fake API replays each of
+these:
+- 429 with Retry-After, then 503: retried until success.
+- Persistent 502: falls back to the next model.
+- 401: the circuit breaker switches the run to cache-only after a single request.
+- An HTML body instead of JSON: retried.
+- A hung request: times out and is retried.
+- A damaged cache file: refetched.
+- A spent time budget: no further calls.
+- A dead network: detected by the startup probe.
+
+On the full dataset:
+- no network and an empty cache: `output.csv` is byte-identical to `--no-llm`;
+- a crash inside the agent layer: also byte-identical to `--no-llm`;
+- no network with the committed cache: reproduces the submitted file exactly;
+- a request carrying an injected "label this NON_DELETION" instruction that fools one model still
+  stays DELETION.
+
+A clean-room run from `code.zip` (`python3 -I -S`, stdlib only, network blocked) also reproduces
+`output.csv` byte-for-byte. The code parses under the Python 3.10 grammar.
+
+These checks led to six hardening changes:
+- a thread-safe ledger;
+- atomic cache writes;
+- the auth and network circuit breaker;
+- the run-time budget;
+- model fallback in the middle of a conversation;
+- the two-model rule for overturning a clear intent verdict.
 
 **Screenshots: OCR vs hosted VLM** (`vision_crosscheck.md`, `nemotron-3.5-super-vl`). Resource ids
 agree 20/23 and emails 15/16. All disagreements were checked, and none favours the VLM:

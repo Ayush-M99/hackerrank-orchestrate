@@ -25,6 +25,7 @@ python3 code/main.py --no-llm               # engine only, no model calls
 python3 code/evaluation/main.py             # metrics + diffs on the 32 labelled samples (--agent for the agent layer)
 python3 code/evaluation/agent_eval.py       # rules vs agent vs ungated ablation + intent model comparison
 python3 code/evaluation/vision_crosscheck.py  # OCR vs hosted vision model on all screenshots
+python3 code/evaluation/failure_injection.py  # 13 fault-injection checks (rate limits, dead network, bad key, crashes...)
 python3 code/evaluation/custom_cases.py     # 10 custom trap cases
 python3 code/evaluation/adversarial_checks.py  # 23 targeted checks (external review findings + organizer rulings)
 python3 code/evaluation/robustness.py       # perturbation probes (determinism, row order, email noise, cutoff, OCR ablation, intent, unseen file, 10x scale)
@@ -73,5 +74,22 @@ Key rules (all derived from the spec and the labelled samples, never from case i
 - Only evidence with `captured_at ≤ audit_at` decides state or is cited; workflow statuses and activity results are claims.
 - Exact normalized identifier matching only; a record that names someone else is never linked through a matching lookup key (decoys).
 - Steps: findings → remediation → verification; within a phase the spec's operation order, then `system_id`, `resource_id`. Remediation disables flows and blocks restores before touching records. Verification covers every relevant resource's required end state.
+
+## Failure handling (every path ends in a complete, valid output.csv)
+
+| Failure | Handling |
+|---|---|
+| HTTP 429 / 5xx from the free tier | up to 6 retries, exponential backoff (cap 60 s), honours `Retry-After` |
+| Model keeps failing | next model in the chain (Ultra → gpt-oss-20b; Lightning → gpt-oss-20b), also mid-conversation |
+| Missing / rejected key (401/403) | circuit breaker: cache-only for the rest of the run, no wasted calls |
+| No network | startup probe → cache-only; repeated network errors trip the same breaker |
+| Slow or hung API | 120 s per-request timeout; `--agent-budget` (default 3600 s) caps total model time |
+| Malformed / non-JSON reply, bad tool arguments | retried or ignored; the rules answer stands for that case |
+| Damaged cache file (interrupted run) | atomic writes; unreadable entries are treated as misses |
+| Any exception in the agent layer | caught in `main.py`; the engine's own answers are written |
+| Prompt injection in a request text | a clear rule verdict flips only if two models agree; account changes need cited evidence |
+
+`evaluation/failure_injection.py` reproduces each row against a local fake API and on the full
+dataset (no network + empty cache, and an agent crash, both give exactly the rules answer).
 
 See `evaluation/evaluation_report.md` for metrics and `evaluation/usage_report.md` for model usage and cost.

@@ -35,12 +35,20 @@ def intent_votes(requests: list[dict], client: NvidiaClient) -> dict[str, dict]:
         second = classify_texts(disputed, client, AGENT_MODELS[:1])
         for t in disputed:
             out[text_key(t)]["judge"] = second.get(text_key(t), {}).get("label")
-    for v in out.values():
+    for t in {x.strip() for x in texts}:
+        v = out[text_key(t)]
         votes = [x for x in (v["rule"], v["llm"], v.get("judge")) if x in ("DELETION", "NON_DELETION")]
+        v["rule_reason"] = rule_intent(t)[1]
         if v["llm"] is None:
             v["final"] = None  # model unavailable: keep the rule verdict
+        elif v["rule"] == "UNSURE" or v["rule_reason"].startswith("mixed"):
+            # The rules had no clear signal (none, or both deletion and negation cues): models decide.
+            v["final"] = max(("DELETION", "NON_DELETION"), key=lambda lab: (votes.count(lab), lab == "DELETION"))
         else:
-            v["final"] = max(("DELETION", "NON_DELETION"), key=lambda lab: (votes.count(lab), lab == v["rule"]))
+            # A clear rule verdict is overturned only by both models agreeing. A request text is
+            # user-controlled input, so a single model fooled by an embedded instruction cannot flip it.
+            both = v["llm"] == v.get("judge") and v["llm"] != v["rule"]
+            v["final"] = v["llm"] if both else v["rule"]
     return out
 
 
