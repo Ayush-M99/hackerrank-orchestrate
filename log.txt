@@ -320,3 +320,22 @@ repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
 worktree=main
 parent_agent=none
 
+## [2026-10-25T09:48:02Z] Using OpenAI API credits for the agent layer
+
+User Prompt (verbatim, secrets redacted):
+(screenshot of OpenAI platform billing credit grants: $15.00/$15.00, grant Inactive, balance $0.00/$15.00) i have this, i dont know how to use it, but can i?
+
+Agent Response Summary:
+Explained that OpenAI is an acceptable provider for the agent layer, but the screenshot shows the $15 grant is inactive with a $0.00 balance, so the account has no usable credit. Gave steps to add about $5 prepaid credit, set a spend limit, create an API key, and store it as OPENAI_API_KEY in the environment settings (never in chat), then start a new session from the GitHub repo.
+
+Actions:
+* no code changes; appended this log entry
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
+worktree=main
+parent_agent=none
+
