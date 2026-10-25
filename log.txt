@@ -358,3 +358,24 @@ repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
 worktree=main
 parent_agent=none
 
+## [2026-10-25T09:50:46Z] Which NVIDIA build free endpoints can be used
+
+User Prompt (verbatim, secrets redacted):
+https://build.nvidia.com/models check which of these free ones can be used. all of them are free dont worry about that, look for free endpoint
+
+Agent Response Summary:
+Scraped the catalogue (model names render client-side) and fetched the authoritative hosted-endpoint list from NVIDIA's OpenAI-compatible /v1/models (89 ids). Shortlisted tool-calling chat models for the agent (e.g. nvidia/nemotron-3-super-120b-a12b, nvidia/nemotron-3.5-lightning-30b-a3b, openai/gpt-oss-20b, moonshotai/kimi-k2.6), vision models for screenshot cross-checks (nvidia/nemotron-3.5-super-vl-120b-a12b, meta/llama-3.2-90b-vision-instruct) and nvidia/nemotron-parse(-2.0) for document parsing. Found that this environment's network policy blocks integrate.api.nvidia.com, so the host must be added to Allowed domains before any key can be used.
+
+Actions:
+* Firecrawl scrape of build.nvidia.com/models and integrate.api.nvidia.com/v1/models
+* curl to integrate.api.nvidia.com blocked by the egress proxy (connect_rejected)
+* no code changes; appended this log entry
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
+worktree=main
+parent_agent=none
+
