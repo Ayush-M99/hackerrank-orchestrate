@@ -1,7 +1,7 @@
 {
   "requests_file": "deletion_requests.csv",
   "requests": 518,
-  "seconds_total": 2.63,
+  "seconds_total": 2.46,
   "mode": "agent",
   "llm_api_calls": 0,
   "llm_input_tokens": 1563594,
