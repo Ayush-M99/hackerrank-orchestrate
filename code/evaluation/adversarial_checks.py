@@ -154,6 +154,41 @@ def main() -> int:
     check("10 'not running' is not read as running", _state("connector not running").get("enabled") is False)
     check("10 'not deleted' is not read as absent", "exists" not in _state("account not deleted"))
 
+    # R1. organizer ruling: a catalog claim contradicted by the record's own contents is not a link
+    def catalog_only(a):
+        who = engine.identities.owners(a.mentioned)
+        if not who:
+            return False
+        subj = engine.identities.subjects[next(iter(who))]
+        return not any(engine._links_subject(subj, o) for o in engine.by_resource.get(a.resource_id, []))
+    link = next(a for a in engine.activities.catalog_links if catalog_only(a))  # the ruling's scenario
+    owner = engine.identities.subjects[next(iter(engine.identities.owners(link.mentioned)))]
+    stranger = next(x for x in engine.identities.subjects.values() if x.user_id != owner.user_id)
+    fake = obs(link.resource_id, engine.by_resource[link.resource_id][0].system_id if engine.by_resource.get(
+        link.resource_id) else "object_storage", exists=True)
+    fake.available_at = fake.observed_at = link.event_time
+    fake.contained = Identifiers(emails={stranger.current_email})
+    linked_before = link.resource_id in engine.relevant_resources(owner, "9999-12-31T23:59:59Z")
+    engine.by_resource[link.resource_id].append(fake)
+    try:
+        dropped = link.resource_id not in engine.relevant_resources(owner, "9999-12-31T23:59:59Z")
+    finally:
+        engine.by_resource[link.resource_id].remove(fake)
+    check("R1 contradicted catalog-only claim does not link the record", linked_before and dropped,
+          f"{link.resource_id}: linked_before={linked_before} dropped={dropped}")
+
+    # R4. organizer ruling: activity-only legal hold -> future presence check on INCOMPLETE, never cited
+    inc = next(r for r in loaders.load_requests() if engine.audit(r).status == "INCOMPLETE"
+               and engine.workflow.account_for(r["case_id"]) and "unresolved_workflow_account" not in engine.audit(r).flags)
+    saved = engine.run_actions.get(inc["case_id"])
+    engine.run_actions[inc["case_id"]] = set(saved or ()) | {("legal_hold_99999", inc["requested_at"])}
+    try:
+        steps = [s for s in engine.audit(inc).steps if s.resource_id == "legal_hold_99999"]
+    finally:
+        engine.run_actions[inc["case_id"]] = saved if saved is not None else set()
+    check("R4 activity-only legal hold becomes an uncited VERIFY_RECORD_PRESENT",
+          [(s.operation, s.evidence_id) for s in steps] == [("VERIFY_RECORD_PRESENT", "")], str(steps))
+
     failures = [r for r in RESULTS if not r[1]]
     for name, ok, detail in RESULTS:
         print(f"[{'PASS' if ok else 'FAIL'}] {name}" + (f"  ({detail})" if not ok and detail else ""))

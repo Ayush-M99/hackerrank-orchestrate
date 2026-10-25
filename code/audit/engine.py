@@ -13,7 +13,7 @@ from .intent import classify
 from .intent import rule_intent
 from .loaders import load_activities, load_requests, load_rules
 from .model import Identifiers, Observation, Step
-from .policy import Assessment, assess
+from .policy import Assessment, assess, retention_end
 
 SOURCE_PRIORITY = {"service_export": 6, "log": 5, "sql": 4, "snapshot": 4, "ledger": 3, "report": 3,
                    "document": 2, "image": 2}
@@ -150,8 +150,9 @@ class AuditEngine:
                     continue  # screenshot rows are display context unless another source confirms the resource
                 resources.add(o.resource_id)
         resources |= {rid for rid in self.activities.linked_resources(subject, audit_at)
-                      if not since or any(a.event_time > since for a in self.activities.catalog_links
-                                          if a.resource_id == rid)}
+                      if (not since or any(a.event_time > since for a in self.activities.catalog_links
+                                           if a.resource_id == rid))
+                      and not self.catalog_contradicted(subject, rid, audit_at)}
         # Lineage: anything repopulated from one of the subject's resources.
         for a in self.activities.recreation_events(audit_at):
             if a.resource_id in resources:
@@ -167,6 +168,15 @@ class AuditEngine:
                 if best is None or (observed, available) > best[:2]:
                     best = (observed, available, evidence_id)
         return best[2] if best else ""
+
+    def catalog_contradicted(self, subject: Subject, resource_id: str, audit_at: str) -> bool:
+        """The record's own latest contents name someone else (organizer ruling: trust the record
+        over a conflicting catalog claim)."""
+        history = [o for o in self.by_resource.get(resource_id, []) if o.available_at <= audit_at]
+        if not history:
+            return False
+        owners = self.identities.owners(history[-1].contained)
+        return bool(owners) and subject.user_id not in owners
 
     def candidate_observations(self, subject: Subject) -> list[Observation]:
         """Observations sharing at least one identifier with the subject (deduplicated, stable order)."""
@@ -225,6 +235,11 @@ class AuditEngine:
                     assessments.append(Assessment(rid, "account_service", "USER_PROFILE", "DELETE", True,
                                                   verification="VERIFY_RECORD_ABSENT",
                                                   evidence_id=self.absence_evidence(rid, audit_at), inferred=True))
+                elif system_for_resource(rid) == "legal_service":
+                    # Workflow retained a legal hold for this request but no file shows it: keep it as a
+                    # future check (organizer ruling); uncited, so it is dropped from COMPLETE answers.
+                    assessments.append(Assessment(rid, "legal_service", "LEGAL_HOLD_RECORD", "RETAIN", True,
+                                                  verification="VERIFY_RECORD_PRESENT", inferred=True))
                 continue
             latest = history[-1]
             a = assess(rid, latest.system_id or system_for_resource(rid), latest, history, self.rules, audit_at)
@@ -245,14 +260,29 @@ class AuditEngine:
             # Retained records seen only in later captures still need a post-remediation check.
             known = {a.resource_id for a in assessments}
             for rid in sorted(self.retained_resources(subject, since) - known):
+                seen = self.by_resource.get(rid, [])
                 assessments.append(Assessment(rid, system_for_resource(rid), "SECURITY_AUDIT_LOG", "RETAIN", True,
-                                              verification="VERIFY_RECORD_PRESENT"))
+                                              verification="VERIFY_RECORD_PRESENT",
+                                              retention=retention_end(seen[-1]) if seen else ""))
+        audits = [a for a in assessments if a.category == "SECURITY_AUDIT_LOG" and a.action == "RETAIN"]
+        with_period = [a for a in audits if a.retention]
+        if len(audits) > 1 and with_period and len(with_period) < len(audits):
+            # Organizer ruling: when several audit records exist but only some state a retention
+            # period, verify only those (single records are kept: the samples verify them).
+            assessments = [a for a in assessments if a not in audits or a.retention]
+            flags.append("audit_records_without_retention_dropped")
         if status == "COMPLETE":
             unproven = [a for a in assessments if a.inferred and not a.evidence_id]
             if unproven:
                 # A workflow claim alone does not prove absence: do not emit an uncited check.
                 assessments = [a for a in assessments if a not in unproven]
                 flags.append("account_absence_unproven")
+        contradicted = [rid for rid in self.activities.linked_resources(subject, audit_at)
+                        if self.catalog_contradicted(subject, rid, audit_at)]
+        if contradicted:
+            flags.append("contradicted_catalog_link")
+            if status == "COMPLETE" and not any(a.verification and a.evidence_id for a in assessments):
+                status = "INCOMPLETE"  # organizer ruling: deletion cannot be proven
         if status == "COMPLETE" and not any(a.verification and a.evidence_id for a in assessments):
             # No surviving trace of the subject. The labelled samples (case_04) grade this as
             # COMPLETE, so keep the status but flag it for human review instead of failing closed.

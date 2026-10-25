@@ -4,9 +4,9 @@ All numbers come from the scripts in this folder:
 
 ```bash
 python3 code/evaluation/main.py          # 32 labelled samples: metrics + per-case diffs
-python3 code/evaluation/custom_cases.py  # 9 custom trap cases built by us
+python3 code/evaluation/custom_cases.py  # 10 custom trap cases built by us
 python3 code/evaluation/robustness.py    # perturbation / robustness probes on the real dataset
-python3 code/evaluation/adversarial_checks.py  # 21 targeted checks, one per externally reported failure mode
+python3 code/evaluation/adversarial_checks.py  # 23 targeted checks for externally reported failure modes and organizer rulings
 python3 -m audit.validate ../output.csv  # (from code/) contract checks on the 518-row submission
 ```
 
@@ -30,6 +30,7 @@ python3 -m audit.validate ../output.csv  # (from code/) contract checks on the 5
 | **Step F1** | **0.987** |
 | **Evidence accuracy** | **1.000** |
 | **Sequence accuracy (exact array)** | **0.875** (28/32) |
+| *Excluding samples 18 and 20 (organizer: "you can ignore these 2 cases")* | *status 1.000 · precision 1.000 · recall 0.982 · F1 0.991 · evidence 1.000 · sequence **0.933** (28/30)* |
 | Field accuracy — phase | 0.979 |
 | Field accuracy — system_id | 0.959 |
 | Field accuracy — resource_id | 0.953 |
@@ -79,7 +80,9 @@ real engine, and compares status and every `(operation, resource_id, evidence_id
 | `non_deletion_other_language` | Spanish "change my phone, I don't want to close the account" | NOT_APPLICABLE, `[]` | PASS (after fix) |
 | `pipe_format_log` | `ts \| LVL \| svc \| trace \| event \| kv` log: lookup key and search hit joined by the trace column | INCOMPLETE: REMAINING search entry | PASS (after fix) |
 
-**Result: 9/9.** The last case initially **failed** — negations were only recognised in English —
+| `partial_retention_periods` | two audit records, only one with a supplied retention period (organizer ruling) | verify only the one with a period | PASS (after fixing filter order) |
+
+**Result: 10/10.** The last case initially **failed** — negations were only recognised in English —
 which led to multilingual negative patterns (es/pt/fr/de/ja/ko). Re-checking all 550 real request
 texts afterwards showed no change in their classification (10 non-deletion, no new false negatives).
 
@@ -179,3 +182,16 @@ Each claim was reproduced, measured on the real data, fixed, and locked in by
 | 8 | Attributed actions not filtered by `audit_at` | not observed | Actions carry their event time and are kept only in (`episode start`, `audit_at`] |
 | 9 | Absence inferred from partial captures | n/a | Only SQL dumps count as full-system coverage; JSON snapshot bundles no longer do |
 | 10 | OCR states ignore negation | n/a | Negation-aware state words ("not blocked", "not running", "not deleted"); unreadable screenshots are reported |
+
+## Organizer rulings (Q&A) and how the engine follows them
+
+Measured on the real data before changing anything; none of these situations occurs in the 518
+requests, so `output.csv` is byte-identical before and after — they harden the engine for unseen data.
+
+| Ruling | Implementation | Test |
+|---|---|---|
+| Trust a record's contents over a conflicting catalog claim; unprovable deletion ⇒ INCOMPLETE | catalog links whose record names another person are dropped; if that leaves nothing provable the case is INCOMPLETE (flag `contradicted_catalog_link`) | adversarial R1 |
+| Verify only audit records with a supplied retention period | applied when several audit records exist and only some state a period (the labelled samples verify single audit records without a period, so those are kept) | custom `partial_retention_periods` (initially failed: a later step re-added the record — fixed) |
+| Repeat request: report a still-remaining record again from the latest eligible observation | **not applied as a blanket rule**: sample `case_07` (second request of the same person) is graded *without* the first request's remaining `object_19`; both carry-over candidates in the data are screenshot-only. Episode scoping keeps the sample-consistent behaviour — a documented, deliberate trade-off | sample case_07 |
+| Activity-only legal hold retained by the request's workflow ⇒ future `VERIFY_RECORD_PRESENT`, empty evidence, INCOMPLETE only | inferred RETAIN assessment for attributed `legal_hold_*` without observations; uncited, so never in COMPLETE answers | adversarial R4 |
+| Samples 18 and 20 can be ignored | metrics reported on 32 and on the 30 scored samples | `evaluation/main.py` |

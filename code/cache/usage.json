@@ -1,17 +1,17 @@
 {
   "requests_file": "deletion_requests.csv",
   "requests": 518,
-  "seconds_total": 23.79,
+  "seconds_total": 1.02,
   "llm_api_calls": 0,
   "llm_input_tokens": 0,
   "llm_output_tokens": 0,
   "estimated_cost_usd": 0.0,
   "ocr": {
     "images": 11,
-    "ocr_model_runs": 11,
-    "cache_hits": 0,
+    "ocr_model_runs": 0,
+    "cache_hits": 11,
     "boxes": 935,
-    "seconds": 22.77,
+    "seconds": 0.0,
     "unreadable": []
   },
   "pdf": {

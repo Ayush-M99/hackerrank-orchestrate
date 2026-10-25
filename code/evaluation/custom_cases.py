@@ -104,6 +104,21 @@ CASES = [
              'match_key="test.person@example.com" attempt="1"',
              '2026-09-12T08:59:01Z | INFO | search_service | tr-7 | index_query_completed | instance="s-1" '
              'resource_id="search_9003" index="customer_directory_v3" result="hit"'])]),
+    Case("partial_retention_periods", "two audit records, only one with a supplied retention period: verify only that one",
+         "Please delete my account.", "INCOMPLETE",
+         [("REPORT_REMAINING_RECORD", "search_9004", "evidence_02"), ("DELETE_RECORD", "search_9004", ""),
+          ("VERIFY_RECORD_ABSENT", "account_9001", ""), ("VERIFY_RECORD_ABSENT", "search_9004", ""),
+          ("VERIFY_RECORD_PRESENT", "audit_record_9002", "")],
+         ledger=[("2026-09-10T09:00:00Z", BASE)],
+         logs=[("2026-09-12T09:00:00Z", [
+             '2026-09-12T08:58:00Z level=DEBUG service=security_service trace_id=tr-8 event=audit_record_query_started '
+             'subject_ref="user_900"',
+             '2026-09-12T08:58:01Z level=INFO service=security_service trace_id=tr-8 resource_id=audit_record_9002 '
+             'event=audit_record_read_completed rows=1 retention_until=2034-09-30T23:59:59Z',
+             '2026-09-12T08:59:00Z level=DEBUG service=search_service trace_id=tr-9 event=index_query_started '
+             'match_key="test.person@example.com"',
+             '2026-09-12T08:59:01Z level=INFO service=search_service trace_id=tr-9 resource_id=search_9004 '
+             'event=index_query_completed result=hit'])]),
     Case("restore_before_delete", "restorable backup + remaining export: block restore is ordered before delete",
          "Please erase my account and anything that could bring it back.", "INCOMPLETE",
          [("REPORT_REMAINING_RECORD", "export_9001", "evidence_01"), ("REPORT_RESTORE_RISK", "backup_9001", "evidence_01"),

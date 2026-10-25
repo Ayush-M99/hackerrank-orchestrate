@@ -300,3 +300,23 @@ repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
 worktree=main
 parent_agent=none
 
+## [2026-10-25T09:45:39Z] Final to-do list; organizer rulings implemented; agent layer planned
+
+User Prompt (verbatim, secrets redacted):
+okay so finally, what are the things that needs to be done be it api key or whatever, up until now based on those messages: (plus organizer Q&A: 1 trust record contents over contradicted catalog claim, INCOMPLETE if deletion cannot be proven; 2 verify only audit records with a supplied retention period; 3 repeat requests report remaining records again using latest eligible observation; 4 activity-only legal hold as future VERIFY_RECORD_PRESENT with empty evidence in INCOMPLETE; 5 ignore sample cases 18 and 20)
+
+Agent Response Summary:
+Measured each ruling on the real data (none occur in the 518 requests; gold verifies single audit records without retention, and sample case_07 contradicts a blanket carry-over rule). User chose to add an LLM agent layer with an Anthropic API key. Implemented the key-independent items now: contradicted-catalog guard, partial-retention filter (a custom case caught a re-add ordering bug, fixed), activity-only legal-hold future checks, and 30-sample metrics (F1 0.991, sequence 0.933). Output byte-identical; custom 10/10, adversarial 23/23, validator clean. Agent-layer plan recorded for the next session.
+
+Actions:
+* edited code/audit/engine.py, policy.py, evaluation/main.py, custom_cases.py, adversarial_checks.py, reports, README
+* full run, validator, sample, custom, adversarial suites; rebuilt code.zip; committed and pushed
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
+worktree=main
+parent_agent=none
+

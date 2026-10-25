@@ -107,7 +107,15 @@ def main() -> None:
         import main as cli  # code/main.py
         pred_path = str(CODE_DIR / "cache" / "sample_predictions.csv")
         cli.run("sample_deletion_requests.csv", Path(pred_path), DATASET_DIR)
-    print_report(score(read(Path(pred_path)), read(Path(args.gold))), show_diffs=not args.quiet)
+    gold = read(Path(args.gold))
+    print_report(score(read(Path(pred_path)), gold), show_diffs=not args.quiet)
+    excluded = {"case_18", "case_20"}  # organizer: these two samples can be ignored (records in no file)
+    if excluded & gold.keys():
+        scored = {k: v for k, v in gold.items() if k not in excluded}
+        s30 = score(read(Path(pred_path)), scored)["summary"]
+        print(f"\n== excluding organizer-ignored samples {sorted(excluded)} ({len(scored)} cases) ==")
+        for k in ("status_accuracy", "step_precision", "step_recall", "step_f1", "evidence_accuracy", "sequence_accuracy"):
+            print(f"{k:28} {s30[k]:.3f}")
 
 
 if __name__ == "__main__":

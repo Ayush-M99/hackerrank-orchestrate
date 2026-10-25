@@ -75,6 +75,7 @@ class Assessment:
     verification: str = ""
     evidence_id: str = ""  # evidence for the current state
     inferred: bool = False  # state inferred (no direct observation of the resource)
+    retention: str = ""     # supplied retention end, when the evidence states one
 
 
 RETENTION_FIELDS = ("retention_until", "retained_until", "retain_until")
@@ -113,6 +114,7 @@ def assess(resource_id: str, system_id: str, latest: Observation, history: list[
             return None  # retention period over: the RETAIN rule's condition no longer holds
         # A record policy requires keeping must still be available.
         a.compliant = exists
+        a.retention = until
         a.verification = "VERIFY_RECORD_PRESENT"
     elif action == "DISABLE":
         a.compliant = latest.enabled is False or not exists
