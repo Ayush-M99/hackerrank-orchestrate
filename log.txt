@@ -418,3 +418,22 @@ repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
 worktree=main
 parent_agent=none
 
+## [2026-10-25T09:56:13Z] Exact NVIDIA models needed and why
+
+User Prompt (verbatim, secrets redacted):
+i can get all nvidia keys to all models, which models of the nvidia-build-models do u need specify properly and their reasons
+
+Agent Response Summary:
+Clarified that build.nvidia.com normally issues one account key valid for all models. Specified must-have models with roles: nvidia/nemotron-3-super-120b-a12b (tool-calling agent for flagged cases), nvidia/nemotron-3.5-lightning-30b-a3b (multilingual intent), nvidia/nemotron-3.5-super-vl-120b-a12b (screenshot vision cross-check), nvidia/nemotron-parse-2.0 (document layout parsing); and optional fallbacks/comparison rows: openai/gpt-oss-20b, moonshotai/kimi-k2.6, meta/llama-3.2-90b-vision-instruct, nvidia/nemotron-parse. Selection will be by smoke test plus measured sample score, recorded in the evaluation report.
+
+Actions:
+* no code changes; appended this log entry
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
+worktree=main
+parent_agent=none
+
