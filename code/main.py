@@ -28,8 +28,8 @@ USAGE_PATH = CACHE_DIR / "usage.json"
 
 def run(requests_file: str, out_path: Path, dataset_dir: Path, verbose: bool = False) -> list:
     start = time.perf_counter()
-    engine = AuditEngine(dataset_dir, verbose=verbose)
     requests = sorted(load_requests(requests_file, dataset_dir), key=lambda r: case_sort_key(r["case_id"]))
+    engine = AuditEngine(dataset_dir, verbose=verbose, requests=requests)
     results = [engine.audit(r) for r in requests]
     with open(out_path, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)

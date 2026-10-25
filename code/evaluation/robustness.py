@@ -10,6 +10,8 @@ Probes
 4. earlier_cutoff       moving audit_at back 3 days: no crash, no evidence cited after the new cutoff
 5. no_screenshots       removing all screenshots: how many answers depend on image evidence
 6. intent_paraphrases   unseen multilingual deletion / non-deletion phrasings
+7. unseen_request_file  the same requests supplied in a differently named file reproduce the answers
+8. scale_10x            10x replicated requests: throughput per request
 """
 from __future__ import annotations
 
@@ -169,6 +171,36 @@ def probe_intent() -> str:
     return f"{'PASS' if not wrong else 'WARN'} accuracy={acc:.2f} on {len(PARAPHRASES)} unseen phrasings{detail}"
 
 
+def probe_unseen_file(base: dict) -> str:
+    with tempfile.TemporaryDirectory() as tmp:
+        ds = copy_dataset(Path(tmp))
+        rows = load_requests("deletion_requests.csv", ds)
+        header = list(rows[0].keys())
+        rewrite_csv(ds / "deletion_requests.csv", lambda r: [])
+        with open(ds / "hidden.csv", "w", newline="", encoding="utf-8") as fh:
+            w = csv.DictWriter(fh, fieldnames=header)
+            w.writeheader()
+            w.writerows(rows)
+        hidden = load_requests("hidden.csv", ds)
+        engine = AuditEngine(ds, requests=hidden)
+        got = {r["case_id"]: (lambda x: (x.status, x.steps_json()))(engine.audit(r)) for r in hidden}
+    s, st = diff_count(base, got)
+    return "PASS" if (s, st) == (0, 0) else f"FAIL status_changed={s} steps_changed={st}"
+
+
+def probe_scale() -> str:
+    import time
+    rows = load_requests("deletion_requests.csv", DATASET_DIR)
+    big = [dict(r, case_id=f"{r['case_id']}_x{k}") for k in range(10) for r in rows]
+    t0 = time.perf_counter()
+    engine = AuditEngine(DATASET_DIR)
+    t1 = time.perf_counter()
+    for r in big:
+        engine.audit(r)
+    t2 = time.perf_counter()
+    return f"INFO engine build {t1 - t0:.2f}s; {len(big)} audits in {t2 - t1:.2f}s ({1000 * (t2 - t1) / len(big):.2f} ms/request)"
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--quick", action="store_true")
@@ -177,7 +209,8 @@ def main() -> None:
     probes = [("determinism", lambda: probe_determinism(base)), ("intent_paraphrases", probe_intent)]
     if not args.quick:
         probes += [("row_order", lambda: probe_row_order(base)), ("email_noise", lambda: probe_email_noise(base)),
-                   ("earlier_cutoff", probe_earlier_cutoff), ("no_screenshots", lambda: probe_no_screenshots(base))]
+                   ("earlier_cutoff", probe_earlier_cutoff), ("no_screenshots", lambda: probe_no_screenshots(base)),
+                   ("unseen_request_file", lambda: probe_unseen_file(base)), ("scale_10x", probe_scale)]
     for name, fn in probes:
         print(f"{name:20} {fn()}", flush=True)
 

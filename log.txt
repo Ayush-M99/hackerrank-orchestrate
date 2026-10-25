@@ -237,3 +237,24 @@ repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
 worktree=main
 parent_agent=none
 
+## [2026-10-25T09:12:03Z] Address Codex review, leaderboard, Nemotron Parse question, scale
+
+User Prompt (verbatim, secrets redacted):
+codex-6 luna gave this: (pasted review of the other solution: pypdf fallback; risks: PNGs ignored without vision cache, no-evidence COMPLETE, REDACTED profile COMPLETE, multilingual intent defaults to deletion, ambiguous email picks first, validator gaps) people are getting scores like the ones in 1st image after the test cases (leaderboard screenshot: transcript /10, AI judge /30, output CSV /30, code zip /30) i was also hoping to check what to do with an api, i researched and found nemotron-3.5-parse (model card pasted) can it help us improve our model or is rapidocr or whichever open source ocr u installed is better, also i think we should assume there will be large contexts and large number of hidden test cases for people to get such results, cause lets be honest everyone used claude to do this and this is what they got break this whole prompt into steps and answer and review each aspect separately
+
+Agent Response Summary:
+Mapped each Codex-review risk to this solution (all handled or measured absent). Read the leaderboard rubric: top output-CSV scores are ~29/30, so remaining headroom is mostly code zip, interview and transcript. Assessed Nemotron 3.5 Parse versus RapidOCR: OCR accuracy is not a bottleneck on these 11 screenshots, and Nemotron adds GPU/API dependency, so it is not recommended for score. For scale, added an inverted identifier index (5.8 s to 1.2 s, byte-identical output; 0.6 ms/request at 10x) and made workflow matching register whatever requests are audited (unseen request files reproduce the submission exactly); added both as robustness probes.
+
+Actions:
+* edited code/audit/engine.py, code/main.py, code/evaluation/robustness.py, reports, README
+* ran robustness suite, fresh-OCR full run (byte-identical output), validator
+* rebuilt code.zip and agent-trace.zip; committed and pushed
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
+worktree=main
+parent_agent=none
+

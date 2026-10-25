@@ -35,7 +35,10 @@ class CaseResult:
 
 
 class AuditEngine:
-    def __init__(self, dataset_dir=DATASET_DIR, verbose: bool = False):
+    def __init__(self, dataset_dir=DATASET_DIR, verbose: bool = False, requests: list | None = None):
+        """`requests`: the rows about to be audited. They join the dataset's own request files as
+        workflow-matching constraints, so requests supplied in any file get the same treatment."""
+        self.extra_requests = requests or []
         self.rules = load_rules(dataset_dir)
         self.identities = IdentityIndex(dataset_dir)
         self.activities = ActivityIndex(load_activities(dataset_dir))
@@ -51,6 +54,14 @@ class AuditEngine:
             self.by_resource[o.resource_id].append(o)
         for lst in self.by_resource.values():
             lst.sort(key=self._order_key)
+        # Inverted index: identifier -> observations carrying it (contained or lookup), so a
+        # request only touches observations that can possibly link to its subject.
+        self.by_identifier: dict[tuple, list[Observation]] = defaultdict(list)
+        for o in self.observations:
+            ids = o.links()
+            for kind, values in (("e", ids.emails), ("h", ids.hashes), ("p", ids.phones), ("u", ids.user_refs)):
+                for v in values:
+                    self.by_identifier[(kind, v)].append(o)
         # Resources known from a non-screenshot source or the data catalog.
         self.corroborated = {o.resource_id for o in self.observations if o.source_kind != "image"}
         self.corroborated |= {a.resource_id for a in self.activities.catalog_links}
@@ -65,11 +76,14 @@ class AuditEngine:
         for o in self.observations:
             if o.system_id == "account_service":
                 owners[o.resource_id] |= self.identities.owners(o.links())
-        requests = []
+        rows = []
         for name in self.REQUEST_FILES:
             if (dataset_dir / name).exists():
-                requests += [r for r in load_requests(name, dataset_dir)
-                             if rule_intent(r["request_text"])[0] != "NON_DELETION"]
+                rows += load_requests(name, dataset_dir)
+        rows += self.extra_requests
+        unique = {r["case_id"]: r for r in rows}  # same case_id in several sources counts once
+        requests = [r for _, r in sorted(unique.items())
+                    if rule_intent(r["request_text"])[0] != "NON_DELETION"]
         # Episodes: a person may file several deletion requests over time.
         self.episodes: dict[str, list[tuple[str, str]]] = defaultdict(list)
         for r in requests:
@@ -129,7 +143,7 @@ class AuditEngine:
 
     def relevant_resources(self, subject: Subject, audit_at: str, since: str = "") -> set[str]:
         resources = set()
-        for o in self.observations:
+        for o in self.candidate_observations(subject):
             if since < o.available_at <= audit_at and self._links_subject(subject, o):
                 if o.source_kind == "image" and o.resource_id not in self.corroborated:
                     continue  # screenshot rows are display context unless another source confirms the resource
@@ -153,8 +167,20 @@ class AuditEngine:
                     best = (observed, available, evidence_id)
         return best[2] if best else ""
 
+    def candidate_observations(self, subject: Subject) -> list[Observation]:
+        """Observations sharing at least one identifier with the subject (deduplicated, stable order)."""
+        keys = [("e", v) for v in subject.ids.emails] + [("h", v) for v in subject.ids.hashes]
+        keys += [("p", v) for v in subject.ids.phones] + [("u", subject.user_id)]
+        seen, out = set(), []
+        for k in keys:
+            for o in self.by_identifier.get(k, ()):
+                if id(o) not in seen:
+                    seen.add(id(o))
+                    out.append(o)
+        return out
+
     def retained_resources(self, subject: Subject, since: str = "") -> set[str]:
-        return {o.resource_id for o in self.observations
+        return {o.resource_id for o in self.candidate_observations(subject)
                 if o.system_id == "security_service" and o.exists is not False and o.available_at > since
                 and self._links_subject(subject, o)}
 

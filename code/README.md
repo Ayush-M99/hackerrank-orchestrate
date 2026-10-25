@@ -9,10 +9,10 @@ network. Screenshots are read with a local OCR model; everything else is determi
 ```bash
 # from the repository root (Python 3.10+; tested on 3.13)
 pip install -r code/requirements.txt        # optional: local OCR. Without it the cached OCR in code/cache/ocr is used
-python3 code/main.py                        # -> output.csv  (~5 s; ~25 s with --fresh-ocr)
+python3 code/main.py                        # -> output.csv  (~1 s with cached OCR; ~40 s with --fresh-ocr)
 python3 code/evaluation/main.py             # metrics + diffs on the 32 labelled samples
 python3 code/evaluation/custom_cases.py     # 9 custom trap cases
-python3 code/evaluation/robustness.py       # perturbation probes (determinism, row order, email noise, cutoff, OCR ablation, intent)
+python3 code/evaluation/robustness.py       # perturbation probes (determinism, row order, email noise, cutoff, OCR ablation, intent, unseen file, 10x scale)
 cd code && python3 -m audit.validate ../output.csv   # output contract checks
 ```
 

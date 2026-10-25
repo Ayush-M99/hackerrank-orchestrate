@@ -149,6 +149,8 @@ contradictory observations. "No evidence ⇒ COMPLETE" was tested as fail-closed
 | Upper-case / pad / title-case request emails | 0 answers change |
 | Move every `audit_at` 3 days earlier | no crash; validator finds no evidence cited after the new cutoff |
 | Remove all screenshots | 8 statuses / 11 step lists change — OCR evidence is load-bearing for those cases |
+| Same requests supplied in a differently named file | reproduces the submission exactly (workflow matching registers whatever requests are audited) |
+| Scale: 10x replicated requests (5,180) | engine build ~1 s, ~0.6 ms per request (identifier index; full 518-row run ~1.2 s with OCR cache) |
 | 21 unseen multilingual deletion / non-deletion phrasings (written for this probe) | 1.00 after adding export / unsubscribe / address-update patterns (0.86 before). These phrasings were also used to extend the rules, so this is regression coverage, not proof of generalisation; free-form intents remain the main risk of a rules-only design, and an LLM fallback for texts with no rule signal is the recommended extension. |
 
 ## Where this design can still fail (and how LLM-based designs differ)
