@@ -2,12 +2,15 @@
 
 ## Our solution
 
-Deletion-audit agent in `code/` — see [`code/README.md`](./code/README.md) for setup, architecture and
-evaluation. Quick start (offline, no API key):
+Deletion-audit agent in `code/`: an evidence engine plus an LLM agent layer on NVIDIA build models
+(Nemotron-3-Ultra investigator with tool use, Nemotron-3.5-Lightning intent, gpt-oss-20b fallback).
+See [`code/README.md`](./code/README.md) for setup, architecture and evaluation. Quick start:
 
 ```bash
-pip install -r code/requirements.txt   # optional local OCR
-python3 code/main.py                   # writes output.csv
+pip install -r code/requirements.txt   # optional local OCR + pypdf
+export NVIDIA_API_KEY=nvapi-...         # optional: model answers are cached in code/cache/llm
+python3 code/main.py                   # agent run, writes output.csv (reproducible offline from cache)
+python3 code/main.py --no-llm          # engine only
 python3 code/evaluation/main.py        # sample metrics
 ```
 

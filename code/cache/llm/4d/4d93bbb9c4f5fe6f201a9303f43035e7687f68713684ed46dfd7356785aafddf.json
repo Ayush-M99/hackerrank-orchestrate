@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-fb1fae0f-b2f5-4a05-9119-2798e9201bec",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account_evidence\":[],\"verdict\":\"revise\",\"account\":\"\",\"concerns\":[\"No evidence links any candidate account (account_6996, account_8353, account_9091) to the requester's identifiers (user_292, tkowalski7077@gmail.com, 48744480636, email hash). The rules engine's pick (account_6996) is unsupported.\",\"audit_record_4387 is the only resource tied to the requester (user_refs: [user_292]) and is correctly PRESENT per evidence_75.\",\"analytics_061 shows ANONYMIZED state at audit_at per evidence_75, but no identifier links it to the requester; the rules engine assumes it belongs to the requester without proof.\",\"account_6996 has no observations at or before audit_at; its ABSENT state in step 1 is an assumption, not an observation.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2923,
+  "completion_tokens": 264,
+  "total_tokens": 3187
+ }
+}

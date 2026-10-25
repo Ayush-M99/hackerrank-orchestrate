@@ -1,0 +1,19 @@
+{
+ "model": "z-ai/glm-5.3",
+ "message": {
+  "content": "{\"results\": [{\"id\": 1, \"label\": \"NON_DELETION\", \"reason\": \"Asks to update email, keep using service\"}, {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"Asks to remove personal details from internal record\"}, {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"Follow-up audit of prior deletion requested\"}, {\"id\": 4, \"label\": \"NON_DELETION\", \"reason\": \"Requests data export, keep account intact\"}, {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"Explicitly asks account erasure including copies\"}, {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"Follow-up: finish incomplete deletion, remove search result\"}, {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"Verify prior deletion, profile fully gone\"}, {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"Permanent account closure, backups must not restore profile\"}, {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"Explicit permanent deletion request\"}, {\"id\": 10, \"label\": \"NON_DELETION\", \"reason\": \"Marketing opt-out only, explicitly not deletion\"}, {\"id\": 11, \"label\": \"NON_DELETION\", \"reason\": \"Correction of surname, no removal requested\"}, {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"Remove lingering search result copy of profile\"}]}",
+  "reasoning_content": "Let me analyze each request:\n\n[1] Change email address, wants to continue using service - correction/update, NON_DELETION.\n\n[2] Account gone, but internal deleted-account record shows personal details. Wants to keep only reference needed and remove the rest - partial deletion of specific copies, DELETION.\n\n[3] Audit the deletion as it stood when reviewed, confirmation account was fully removed - follow-up on earlier deletion, DELETION.\n\n[4] Download account info portable format, keep account - access/export, NON_DELETION.\n\n[5] Erase account, handle copies within scope - DELETION.\n\n[6] Told deletion complete but account and search result still found, investigate and finish deletion - follow-up deletion, DELETION.\n\n[7] Deleted account, verify profile gone, retained security limited to required - follow-up deletion verification, DELETION.\n\n[8] Close account permanently, backups retained but must not restore profile - DELETION (accepts legally required retention).\n\n[9] Permanently delete account - DELETION.\n\n[10] Stop promotional emails, not asking for deletion - marketing opt-out, NON_DELETION.\n\n[11] Correct misspelled surname without removing records - correction, NON_DELETION.\n\n[12] Account page gone, old profile appears in search, remove search result too - remove specific copy, DELETION.\n\nOutput JSON."
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 684,
+  "completion_tokens": 617,
+  "total_tokens": 1301,
+  "prompt_tokens_details": {
+   "cached_tokens": 640
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 287
+  }
+ }
+}

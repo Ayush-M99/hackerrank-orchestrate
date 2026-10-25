@@ -1,0 +1,5507 @@
+{
+ "hints": {},
+ "intent": [
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account-deletion request with review confirmation",
+   "rule": "DELETION",
+   "text_key": "00fd268868683ae6"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account across systems with outcome confirmation",
+   "rule": "DELETION",
+   "text_key": "029a5c1f48efca44"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "close account and delete personal data with confirmation",
+   "rule": "DELETION",
+   "text_key": "02c27d218e571a23"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "remove account and linked personal information with review",
+   "rule": "DELETION",
+   "text_key": "03937480f6c03ba2"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account deletion request with review confirmation",
+   "rule": "DELETION",
+   "text_key": "05843de4d685666d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "close account and process personal-data deletion with confirmation",
+   "rule": "DELETION",
+   "text_key": "067f07ea872347bf"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "close account and process deletion with identity review confirmation",
+   "rule": "DELETION",
+   "text_key": "08015d19d613827b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanently delete account with confirmation of outcome",
+   "rule": "DELETION",
+   "text_key": "085c0b95ff1c4b80"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "close account and delete personal data with confirmation",
+   "rule": "DELETION",
+   "text_key": "0921cc13f9d017e8"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "close account and process personal-data deletion with confirmation",
+   "rule": "DELETION",
+   "text_key": "0c0092a4d0975306"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account deletion request with review confirmation",
+   "rule": "DELETION",
+   "text_key": "0c364222c0575bd0"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "delete account and personal data across systems with review notification",
+   "rule": "DELETION",
+   "text_key": "0c7b505b98c579d8"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account linked to email with review and verification contact",
+   "rule": "DELETION",
+   "text_key": "0d43c71ad666f541"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account associated with address with confirmation",
+   "rule": "DELETION",
+   "text_key": "100b122bc14d31b0"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account deletion request with review and notification",
+   "rule": "DELETION",
+   "text_key": "10f368c90b39cbd3"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit permanent account deletion request",
+   "rule": "DELETION",
+   "text_key": "11403bc9f2f49797"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requesting account deletion by email",
+   "rule": "DELETION",
+   "text_key": "115342d888e5fd42"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and delete personal data",
+   "rule": "DELETION",
+   "text_key": "12d0b1499fca70d5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to begin deletion process for account",
+   "rule": "DELETION",
+   "text_key": "1333708dcb7a66fe"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and personal data",
+   "rule": "DELETION",
+   "text_key": "13643b5d168cd666"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requesting deletion with retention requirements",
+   "rule": "DELETION",
+   "text_key": "138921602b08238a"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account to be permanently deleted",
+   "rule": "DELETION",
+   "text_key": "1399d00bb57a0d8b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to erase account and personal information",
+   "rule": "DELETION",
+   "text_key": "13b177a501cca3bd"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asking to remove account and linked personal info",
+   "rule": "DELETION",
+   "text_key": "140c5e28f3125088"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and process deletion",
+   "rule": "DELETION",
+   "text_key": "14d1f395807d65c7"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and personal data",
+   "rule": "DELETION",
+   "text_key": "15cf599cea016fa1"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account with normal review",
+   "rule": "DELETION",
+   "text_key": "18bd80907fea992e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and delete personal data",
+   "rule": "DELETION",
+   "text_key": "19cd4d1f7b0dff58"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requesting deletion across covered systems",
+   "rule": "DELETION",
+   "text_key": "19f18ea6ae9f4f9f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account-deletion request processing",
+   "rule": "DELETION",
+   "text_key": "1a7ad9f6f48f622e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicitly requests permanent account deletion",
+   "rule": "DELETION",
+   "text_key": "1adb46d009734e21"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicitly requests permanent account deletion",
+   "rule": "DELETION",
+   "text_key": "1b7acb903e765db7"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests account deletion and confirmation",
+   "rule": "DELETION",
+   "text_key": "1b9deeab3aa99b96"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests account erasure with confirmation",
+   "rule": "DELETION",
+   "text_key": "1c08556671c5cb72"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicitly requests permanent account deletion",
+   "rule": "DELETION",
+   "text_key": "1ca9f4f2cca93e4b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests deletion with identity review",
+   "rule": "DELETION",
+   "text_key": "1d854b50c40cb3e7"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests account deletion and confirmation",
+   "rule": "DELETION",
+   "text_key": "1e6f39d673007de9"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests deletion process initiation",
+   "rule": "DELETION",
+   "text_key": "1f998e3e6442d81e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests account closure and data deletion",
+   "rule": "DELETION",
+   "text_key": "21d71e0c454bb254"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests account closure and data deletion",
+   "rule": "DELETION",
+   "text_key": "229fe560e682d7a1"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests removal of account and personal info",
+   "rule": "DELETION",
+   "text_key": "248a34ff670c8fed"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests permanent account deletion",
+   "rule": "DELETION",
+   "text_key": "253fc3f786d285c4"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "treats message as permanent deletion request",
+   "rule": "DELETION",
+   "text_key": "2562fa46e8c2a3f5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests account erasure with confirmation",
+   "rule": "DELETION",
+   "text_key": "25ad38ea792d202f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicitly requests permanent account deletion",
+   "rule": "DELETION",
+   "text_key": "25cba9a24547315e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "26271413d7c39629"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit account-deletion request",
+   "rule": "DELETION",
+   "text_key": "268170233c8aed6f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "26d21a3aa53d80c8"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "28ade67584cec8f6"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "29ceb00ec5016a8e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit account-deletion request",
+   "rule": "DELETION",
+   "text_key": "29ddc8065113537d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit account-deletion request",
+   "rule": "DELETION",
+   "text_key": "2b2162b47dd56acc"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit erase account request",
+   "rule": "DELETION",
+   "text_key": "2b49fd5d8d9be8e9"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "2b9eb8e39774cbea"
+  },
+  {
+   "final": "DELETION",
+   "judge": "DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "requests deletion but asks to be contacted for verification",
+   "rule": "DELETION",
+   "text_key": "2c21f76163bb64a0"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit close account + deletion request",
+   "rule": "DELETION",
+   "text_key": "2c58cf3e480e1604"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit close account + deletion request",
+   "rule": "DELETION",
+   "text_key": "2c5c85c1bc6e6813"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit close account + deletion request",
+   "rule": "DELETION",
+   "text_key": "2ca80bc1ae807076"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit close account + deletion request",
+   "rule": "DELETION",
+   "text_key": "2d723cfd8b703279"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "2e07c7eeef699fdf"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account and associated records",
+   "rule": "DELETION",
+   "text_key": "30ca69b6116687f9"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to permanently delete account under standard procedure",
+   "rule": "DELETION",
+   "text_key": "318a280414928fb7"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and personal data with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "32044747821967fc"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account and relevant records",
+   "rule": "DELETION",
+   "text_key": "324b44f5d66a2ba1"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and delete personal data with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "327aedb18afdec36"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent deletion of unused account",
+   "rule": "DELETION",
+   "text_key": "32b94c04890efeb9"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to remove account and personal information linked to it",
+   "rule": "DELETION",
+   "text_key": "32bdd3666a02839b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and its personal data applied to relevant records",
+   "rule": "DELETION",
+   "text_key": "32db1e5328273608"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to remove account and personal information, review for deletion/de-identification",
+   "rule": "DELETION",
+   "text_key": "33fb733cbc090daf"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent account-deletion with identity and data review",
+   "rule": "DELETION",
+   "text_key": "340106b1018713bb"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account and check records before confirming",
+   "rule": "DELETION",
+   "text_key": "341ee2374fe815f2"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to remove account and personal information, check records before confirmation",
+   "rule": "DELETION",
+   "text_key": "344248b18dbf1295"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to remove account and personal information, applied to relevant records",
+   "rule": "DELETION",
+   "text_key": "3445faa7c63495b3"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to begin deletion process and review identifiers, confirmation sought",
+   "rule": "DELETION",
+   "text_key": "3507e0d9778e21b5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent account-deletion with review of eligible data for deletion/de-identification",
+   "rule": "DELETION",
+   "text_key": "361d67e079aeb754"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicitly requests permanent account deletion",
+   "rule": "DELETION",
+   "text_key": "365781b2a17adeea"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests account and personal data deletion",
+   "rule": "DELETION",
+   "text_key": "3718c8a68e0fea2a"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests to close account and delete personal data",
+   "rule": "DELETION",
+   "text_key": "37c63b020e928c19"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests to erase account and eligible data",
+   "rule": "DELETION",
+   "text_key": "37cac93d4c1c1df8"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests permanent account deletion with confirmation",
+   "rule": "DELETION",
+   "text_key": "38ae15cebdbcc4e2"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests permanent account-deletion process",
+   "rule": "DELETION",
+   "text_key": "3908b7d3c8d3fda9"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "treats message as permanent account deletion request",
+   "rule": "DELETION",
+   "text_key": "3954636de7418e5e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests permanent account deletion and check records",
+   "rule": "DELETION",
+   "text_key": "39df7895b5eacd73"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "treats message as permanent account deletion request",
+   "rule": "DELETION",
+   "text_key": "3a231bb6fa93e360"
+  },
+  {
+   "final": "NON_DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "information request, not erasure",
+   "rule": "NON_DELETION",
+   "text_key": "3a2ee5d14b92a4a3"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests permanent account-deletion process",
+   "rule": "DELETION",
+   "text_key": "3bcf205f62bceb1a"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests deletion process with confirmation",
+   "rule": "DELETION",
+   "text_key": "3c762070111bfa25"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests to erase account with confirmation",
+   "rule": "DELETION",
+   "text_key": "3c94425b1672f7b2"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests account deletion under standard procedure",
+   "rule": "DELETION",
+   "text_key": "3de7c888e48ce2d4"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "treats message as permanent account deletion request",
+   "rule": "DELETION",
+   "text_key": "3e20300a1e237ec1"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit account deletion request",
+   "rule": "DELETION",
+   "text_key": "3eedd238623fb0ce"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "3ef37ae55a44c778"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "remove account and personal information",
+   "rule": "DELETION",
+   "text_key": "3f84823c385fc0f8"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account deletion request with confirmation",
+   "rule": "DELETION",
+   "text_key": "3fda81310169d033"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent deletion request with confirmation",
+   "rule": "DELETION",
+   "text_key": "40bf64e906472ba9"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "delete account and personal data request",
+   "rule": "DELETION",
+   "text_key": "413455da7212d9f1"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account with retention compliance",
+   "rule": "DELETION",
+   "text_key": "41a26a18241b8d02"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account deletion with retention requirements",
+   "rule": "DELETION",
+   "text_key": "41b695b028a83b6b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "delete account and personal data with confirmation",
+   "rule": "DELETION",
+   "text_key": "42908a5dcdd50b3d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent deletion with confirmation",
+   "rule": "DELETION",
+   "text_key": "440ea5e2a73e22fe"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "delete account and personal data with copy handling",
+   "rule": "DELETION",
+   "text_key": "44866cf567e538dc"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "solicita eliminación permanente de cuenta",
+   "rule": "DELETION",
+   "text_key": "4687d498ac735f35"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "delete account under standard procedure",
+   "rule": "DELETION",
+   "text_key": "4783d949add4b4f1"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "4794b9a2593ac4ee"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account with identifier scope",
+   "rule": "DELETION",
+   "text_key": "47efe52d5fa6a196"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with copy handling",
+   "rule": "DELETION",
+   "text_key": "481aa1f764fdf314"
+  },
+  {
+   "final": "DELETION",
+   "judge": "DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "requests review but no deletion verb; likely access/review",
+   "rule": "DELETION",
+   "text_key": "486f0beeacbb713c"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit erase request with copy handling and confirmation",
+   "rule": "DELETION",
+   "text_key": "48b15091e9c70483"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent delete request with policy application",
+   "rule": "DELETION",
+   "text_key": "48c56e2fdf1058eb"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with associated records",
+   "rule": "DELETION",
+   "text_key": "48cc574a1170b483"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent deletion request with confirmation",
+   "rule": "DELETION",
+   "text_key": "48ffba33f491acce"
+  },
+  {
+   "final": "NON_DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "marketing opt-out only; wants to keep account and receipts",
+   "rule": "NON_DELETION",
+   "text_key": "49dfcee417a21393"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent deletion request with associated records",
+   "rule": "DELETION",
+   "text_key": "4adf9a35d04caba4"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "close account and process personal-data deletion",
+   "rule": "DELETION",
+   "text_key": "4b7a0a5f4d194262"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to remove account and personal info",
+   "rule": "DELETION",
+   "text_key": "4c014ddc3646d682"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion process request with record check",
+   "rule": "DELETION",
+   "text_key": "4c5eac6bb771e7e6"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with record check and confirmation",
+   "rule": "DELETION",
+   "text_key": "4c830d2ed876ebef"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "treated as permanent deletion request with review",
+   "rule": "DELETION",
+   "text_key": "4d710eb52ffc6ffd"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit erase request with confirmation",
+   "rule": "DELETION",
+   "text_key": "4d76f7c989341b75"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "close account and process personal-data deletion with retention compliance",
+   "rule": "DELETION",
+   "text_key": "4db8d5add0f2be65"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to remove account and personal info",
+   "rule": "DELETION",
+   "text_key": "4dd7d30104a63358"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "50812865e602a463"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent deletion request in Korean",
+   "rule": "DELETION",
+   "text_key": "519765b04f059e5e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and process deletion",
+   "rule": "DELETION",
+   "text_key": "51aef7c2ce6fae44"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "solicito exclusão permanente da conta",
+   "rule": "DELETION",
+   "text_key": "526523758a6cef72"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asking account to be erased",
+   "rule": "DELETION",
+   "text_key": "52acbc1ddb37f6ca"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "treat as permanent account deletion request",
+   "rule": "DELETION",
+   "text_key": "52c03ba8dfecfe0d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "wants account permanently deleted",
+   "rule": "DELETION",
+   "text_key": "547e9ae2199dc307"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanently delete account under procedure",
+   "rule": "DELETION",
+   "text_key": "55a322c4b8699223"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanently delete account, handle copies",
+   "rule": "DELETION",
+   "text_key": "55d9f6ba408fb65e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asking to remove account and linked info",
+   "rule": "DELETION",
+   "text_key": "59055c91ea464e9b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "process permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "59111debca516332"
+  },
+  {
+   "final": "NON_DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "request to replace mobile number, keep account active",
+   "rule": "NON_DELETION",
+   "text_key": "598cb9570c7bd2c4"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "wants account permanently deleted",
+   "rule": "DELETION",
+   "text_key": "5adbccc14dff7e28"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "treat as permanent account deletion, handle copies",
+   "rule": "DELETION",
+   "text_key": "5ca59253f240ed9d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request for permanent account deletion",
+   "rule": "DELETION",
+   "text_key": "5cec9fa59482c576"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and delete personal data",
+   "rule": "DELETION",
+   "text_key": "5d80fd6f8d2d375d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to begin deletion process and confirm completion",
+   "rule": "DELETION",
+   "text_key": "5e921915b6b5b0ec"
+  },
+  {
+   "final": "NON_DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "login reset request, no deletion asked for",
+   "rule": "NON_DELETION",
+   "text_key": "5e9a2eb97fee27c6"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and personal data across systems",
+   "rule": "DELETION",
+   "text_key": "608a59823c90ea96"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent account deletion with review of eligible data",
+   "rule": "DELETION",
+   "text_key": "61ca794aa8f0f46d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent account deletion with confirmation requested",
+   "rule": "DELETION",
+   "text_key": "61d30c7959532769"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to remove account and linked personal information",
+   "rule": "DELETION",
+   "text_key": "62ecf7f386c13cfd"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to permanently delete account and review identifiers",
+   "rule": "DELETION",
+   "text_key": "6307d273abdc44db"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and delete personal data",
+   "rule": "DELETION",
+   "text_key": "65a87b165e113aea"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and delete data including linked identifiers",
+   "rule": "DELETION",
+   "text_key": "65e1ff1a2845ddec"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account with retention requirements and confirmation",
+   "rule": "DELETION",
+   "text_key": "6682949802f1f1d5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to permanently delete account with identity and data review",
+   "rule": "DELETION",
+   "text_key": "670ba948ac4fb1db"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent account-deletion with confirmation",
+   "rule": "DELETION",
+   "text_key": "67237b9018979614"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to remove account and linked personal information with review",
+   "rule": "DELETION",
+   "text_key": "6935afa40ebdada5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account",
+   "rule": "DELETION",
+   "text_key": "697a0ae68044abfb"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "69af9d58d9b57efc"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account registered to email",
+   "rule": "DELETION",
+   "text_key": "6a0f9178c8770ca2"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "treat as permanent account deletion request",
+   "rule": "DELETION",
+   "text_key": "6b1021abe1652724"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and personal data",
+   "rule": "DELETION",
+   "text_key": "6bdb9724ceff4dd7"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanently delete account and associated records",
+   "rule": "DELETION",
+   "text_key": "6be7d716b0d1e5cb"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and personal data with confirmation",
+   "rule": "DELETION",
+   "text_key": "6c0c05a43d82b478"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account eligible for deletion or de-identification",
+   "rule": "DELETION",
+   "text_key": "6e2743962ef93d5c"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "close account and process personal-data deletion",
+   "rule": "DELETION",
+   "text_key": "6e5da8add5a8d584"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to erase account and review eligible data",
+   "rule": "DELETION",
+   "text_key": "701e1b4280fd23a8"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account registered to email",
+   "rule": "DELETION",
+   "text_key": "70457a5d2abd00e2"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account linked to email address",
+   "rule": "DELETION",
+   "text_key": "741cf3fc9d21bd5a"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "treat as permanent account deletion request",
+   "rule": "DELETION",
+   "text_key": "75d72d0db15c7a3e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asking to remove account and personal information",
+   "rule": "DELETION",
+   "text_key": "7672d7f4fbaae17f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "process permanent account-deletion request and review eligible data",
+   "rule": "DELETION",
+   "text_key": "770136ceb8839e63"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to delete account under standard procedure",
+   "rule": "DELETION",
+   "text_key": "776e482b1a67e673"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account and review eligible data",
+   "rule": "DELETION",
+   "text_key": "77e3db908d32ead5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account-deletion request with review of connected records",
+   "rule": "DELETION",
+   "text_key": "78e90dfe46f9406c"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to begin deletion process and handle scoped copies",
+   "rule": "DELETION",
+   "text_key": "794ab2006f6b5f90"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account with correct treatment of records",
+   "rule": "DELETION",
+   "text_key": "797c116e21d7bec6"
+  },
+  {
+   "final": "NON_DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "requests copy of invoices, explicitly says leave profile and history in place",
+   "rule": "NON_DELETION",
+   "text_key": "799c8c081d61e85d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account across systems covered by deletion policy",
+   "rule": "DELETION",
+   "text_key": "7ab137aad21c4d14"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent deletion of account and relevant records",
+   "rule": "DELETION",
+   "text_key": "7b4a2ba7955026bb"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account with retention requirements noted",
+   "rule": "DELETION",
+   "text_key": "7b83d8bf2630a839"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and personal data with review of identifiers",
+   "rule": "DELETION",
+   "text_key": "7d155e82d7aab007"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account with identity and data review",
+   "rule": "DELETION",
+   "text_key": "7d9c6da4916e0e4b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and process personal-data deletion with review",
+   "rule": "DELETION",
+   "text_key": "7da748f7609ab37e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and personal data with retention requirements",
+   "rule": "DELETION",
+   "text_key": "7de8107de359bcf7"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and linked information with completion notice",
+   "rule": "DELETION",
+   "text_key": "80a41e4edbcdd934"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account across systems with confirmation of outcome",
+   "rule": "DELETION",
+   "text_key": "80eee84590a890dc"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account across systems",
+   "rule": "DELETION",
+   "text_key": "8125df3ad79ba47b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account deletion request across systems",
+   "rule": "DELETION",
+   "text_key": "81d32c1de9694b8a"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account-deletion request with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "82a1f67e138e458d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to begin deletion process for account",
+   "rule": "DELETION",
+   "text_key": "83bd213d734d8172"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account and confirm when review complete",
+   "rule": "DELETION",
+   "text_key": "83d5182fbdf94aad"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account-deletion request with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "84297bea1a89668d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanently delete account with retention requirements noted",
+   "rule": "DELETION",
+   "text_key": "8468e67b4be532b6"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "treat as permanent account deletion with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "85537180eefc54c3"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request deletion of account with identity review",
+   "rule": "DELETION",
+   "text_key": "85b61ad9bc3d3208"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "submit request to delete account and personal data",
+   "rule": "DELETION",
+   "text_key": "85eb1e2219a8ba22"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanently delete account with linked information",
+   "rule": "DELETION",
+   "text_key": "864d7b36707d00c6"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asking to remove account and personal information",
+   "rule": "DELETION",
+   "text_key": "870e60b9b073448f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "begin deletion process and review identifiers",
+   "rule": "DELETION",
+   "text_key": "88499ba8d7ff5bcc"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "treat as permanent account deletion across records",
+   "rule": "DELETION",
+   "text_key": "885b016c9f28414c"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanently delete account with linked information",
+   "rule": "DELETION",
+   "text_key": "890f7aea9543ffc1"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Permanent account-deletion request with linked identifiers",
+   "rule": "DELETION",
+   "text_key": "8a88681cce0efd57"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Begin deletion process for account with associated records",
+   "rule": "DELETION",
+   "text_key": "8d96fdf7ba01e6e4"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Close account and process personal-data deletion across systems",
+   "rule": "DELETION",
+   "text_key": "8e1940eb1d1d152a"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Submit request to delete account and personal data with confirmation",
+   "rule": "DELETION",
+   "text_key": "8e5448823a8b09b5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Close account and delete associated personal data across systems",
+   "rule": "DELETION",
+   "text_key": "8ef18caf29ce4b6d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Permanently delete account and send confirmation after process",
+   "rule": "DELETION",
+   "text_key": "8f2f9d87fe5bda07"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Close account and process personal-data deletion, handle copies",
+   "rule": "DELETION",
+   "text_key": "8fc6520583d717c5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Erase account and handle copies within deletion scope",
+   "rule": "DELETION",
+   "text_key": "911db66adb021f4c"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Remove account and personal information linked across systems",
+   "rule": "DELETION",
+   "text_key": "926c18a438121aa0"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Close account and process personal-data deletion with confirmation",
+   "rule": "DELETION",
+   "text_key": "93f1014ecb2407c3"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Begin deletion process, review eligible data for deletion or de-identification",
+   "rule": "DELETION",
+   "text_key": "942829228bbd76f4"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Treat as permanent account deletion, apply to relevant records",
+   "rule": "DELETION",
+   "text_key": "946cd34f1f1223cf"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Permanently delete account, review connected identifiers",
+   "rule": "DELETION",
+   "text_key": "950b62a7c20c3f2e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Treat as permanent deletion under standard procedure, confirm result",
+   "rule": "DELETION",
+   "text_key": "9624da3ff33c4174"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "Permanently delete account under standard procedure, send confirmation",
+   "rule": "DELETION",
+   "text_key": "968ea76948f209da"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "969dabe8eb335fb8"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for definitive account suppression in French",
+   "rule": "DELETION",
+   "text_key": "96a952a09e469f00"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asking to close account and delete personal data",
+   "rule": "DELETION",
+   "text_key": "9720b84dfc8cf4cd"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit permanent account deletion request",
+   "rule": "DELETION",
+   "text_key": "97ea83482a1921e3"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requesting deletion of account registered to email",
+   "rule": "DELETION",
+   "text_key": "98d5aee62747dc70"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asking to permanently delete account and check records",
+   "rule": "DELETION",
+   "text_key": "99c8fdfa4b5845b8"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asking to remove account and linked personal info",
+   "rule": "DELETION",
+   "text_key": "9a88ccc42d3b5d84"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asking to remove account and linked personal info",
+   "rule": "DELETION",
+   "text_key": "9bb717e0f67db075"
+  },
+  {
+   "final": "DELETION",
+   "judge": "DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "asks to contact if verification info needed, not deletion itself",
+   "rule": "DELETION",
+   "text_key": "9c779c2a47592345"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asking account to be erased with review of eligible data",
+   "rule": "DELETION",
+   "text_key": "9d5bf76ac8a5e382"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asking to erase account linked to email",
+   "rule": "DELETION",
+   "text_key": "9dac8dcf8518c4fa"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account no longer used, wants permanent deletion",
+   "rule": "DELETION",
+   "text_key": "9ea82e859f51da0d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and personal data",
+   "rule": "DELETION",
+   "text_key": "9fc3e6447c6d76dd"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account no longer used, wants permanent deletion",
+   "rule": "DELETION",
+   "text_key": "9fc9fd2ac2d51433"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and personal data",
+   "rule": "DELETION",
+   "text_key": "a0a454d3f03c70e5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account and copies",
+   "rule": "DELETION",
+   "text_key": "a0add9d1eafbbb57"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account with retention compliance",
+   "rule": "DELETION",
+   "text_key": "a0afed736de48d7f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to begin deletion process and handle copies",
+   "rule": "DELETION",
+   "text_key": "a102f7b7b82bd05b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and confirm result",
+   "rule": "DELETION",
+   "text_key": "a11c0e3ee83fe00c"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent deletion of unused account",
+   "rule": "DELETION",
+   "text_key": "a242b65ce65127f5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent account deletion with confirmation",
+   "rule": "DELETION",
+   "text_key": "a2563a8cc22a7320"
+  },
+  {
+   "final": "NON_DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "request for data copy, user says don't delete",
+   "rule": "NON_DELETION",
+   "text_key": "a33bd2e755a4535b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to remove account and linked personal info",
+   "rule": "DELETION",
+   "text_key": "a3527a3bc814762b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to begin deletion process and send confirmation",
+   "rule": "DELETION",
+   "text_key": "a3667dfb333ab594"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and linked personal data",
+   "rule": "DELETION",
+   "text_key": "a397f21b34e39ad6"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to erase account with identity review",
+   "rule": "DELETION",
+   "text_key": "a3bf89b6a3032132"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent deletion of unused account",
+   "rule": "DELETION",
+   "text_key": "a4302c6055bab7b1"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent deletion with confirmation requested",
+   "rule": "DELETION",
+   "text_key": "a444e5c47f310ead"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to erase account under standard procedure",
+   "rule": "DELETION",
+   "text_key": "a49a87a2ef77c615"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent deletion under standard procedure",
+   "rule": "DELETION",
+   "text_key": "a4ffcb88025cdee6"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "a5b53705d9e6be30"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to delete account and personal data",
+   "rule": "DELETION",
+   "text_key": "a6773389e3432b6f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account under deletion procedure",
+   "rule": "DELETION",
+   "text_key": "a7afd665bb6f7ff1"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to delete account with identity review",
+   "rule": "DELETION",
+   "text_key": "a7e7222184783802"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account under privacy process",
+   "rule": "DELETION",
+   "text_key": "aabee8a27b22c9ec"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to delete account and review identifiers",
+   "rule": "DELETION",
+   "text_key": "abc5e79eda4730c0"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to delete account and ensure treatment of records",
+   "rule": "DELETION",
+   "text_key": "ac9c61c3bf87b6a6"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request for permanent account deletion across systems",
+   "rule": "DELETION",
+   "text_key": "ad23146d68bcee6b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account and review eligible data",
+   "rule": "DELETION",
+   "text_key": "addcda9520586a07"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to permanently delete account",
+   "rule": "DELETION",
+   "text_key": "ae67ccc40a86d37c"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to remove account and personal information",
+   "rule": "DELETION",
+   "text_key": "aec5dda3b8e2182a"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request for permanent account deletion with treatment of records",
+   "rule": "DELETION",
+   "text_key": "af653111f11a43ec"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to permanently delete account with record check",
+   "rule": "DELETION",
+   "text_key": "afc43749a50d6494"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account and review eligible data",
+   "rule": "DELETION",
+   "text_key": "b066f20d86a651b9"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to delete account and handle copies within scope",
+   "rule": "DELETION",
+   "text_key": "b07d9497aa194e49"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicitly asks to permanently delete account and check records",
+   "rule": "DELETION",
+   "text_key": "b09f975cad9f0729"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asks to erase account across systems and confirm completion",
+   "rule": "DELETION",
+   "text_key": "b0cab2afc0776392"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asks to close account and process personal-data deletion",
+   "rule": "DELETION",
+   "text_key": "b1d00ee30f561414"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asks to remove account and personal information across systems",
+   "rule": "DELETION",
+   "text_key": "b2b5c54aba7e654b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asks for permanent account deletion and confirmation",
+   "rule": "DELETION",
+   "text_key": "b2edf9469ddd10c2"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asks to erase account linked to email and confirm completion",
+   "rule": "DELETION",
+   "text_key": "b31b14b383684133"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asks to erase account and confirm result after checks",
+   "rule": "DELETION",
+   "text_key": "b3bcbbd28c90e1f1"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asks to delete account and personal data, requests confirmation",
+   "rule": "DELETION",
+   "text_key": "b41adab9a25ca6f8"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asks for permanent account-deletion request and review",
+   "rule": "DELETION",
+   "text_key": "b4e7a5cd754ceb21"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asks to permanently delete account and review identifiers",
+   "rule": "DELETION",
+   "text_key": "b50e291723e76080"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests complete deletion of account and past identifiers, asks for confirmation",
+   "rule": "DELETION",
+   "text_key": "b5dcbe3626620e59"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests deletion of account and associated records, asks for confirmation",
+   "rule": "DELETION",
+   "text_key": "b85ede2d496f048f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asks to delete account and personal data, requests confirmation",
+   "rule": "DELETION",
+   "text_key": "b9bc5d06a27301ad"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests deletion of account and confirms retention requirements",
+   "rule": "DELETION",
+   "text_key": "b9c1e9ece9f34c1b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asks to delete account and personal data, requests confirmation after review",
+   "rule": "DELETION",
+   "text_key": "ba2a55a13333f0b5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with confirmation follow-up",
+   "rule": "DELETION",
+   "text_key": "ba771c7e38d386cc"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with retention compliance",
+   "rule": "DELETION",
+   "text_key": "bb301d87ffa1dbf9"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with identifier review",
+   "rule": "DELETION",
+   "text_key": "bbf21dc5d3be66f0"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with record check",
+   "rule": "DELETION",
+   "text_key": "bc1c535d3c880cac"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with identity review",
+   "rule": "DELETION",
+   "text_key": "bc464007e6662f5c"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with record check",
+   "rule": "DELETION",
+   "text_key": "bcf56fb55e0325d0"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with account review",
+   "rule": "DELETION",
+   "text_key": "be2617a5b4d04eb0"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with confirmation",
+   "rule": "DELETION",
+   "text_key": "bed4ad6a50cd8344"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with identity review",
+   "rule": "DELETION",
+   "text_key": "bfa95783b74a9501"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with confirmation",
+   "rule": "DELETION",
+   "text_key": "c033ac9e6859dd7d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with identifier linkage",
+   "rule": "DELETION",
+   "text_key": "c08179ee73c87a85"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with confirmation",
+   "rule": "DELETION",
+   "text_key": "c1326f35a1cd154e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with data review",
+   "rule": "DELETION",
+   "text_key": "c16efd5414b3d2f2"
+  },
+  {
+   "final": "NON_DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "email change request, no deletion intent",
+   "rule": "NON_DELETION",
+   "text_key": "c2654fd69d75d715"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with record check and confirmation",
+   "rule": "DELETION",
+   "text_key": "c2b980525f1d2ae5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to permanently delete account and records",
+   "rule": "DELETION",
+   "text_key": "c578cb561dd45fce"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to permanently delete account and check records",
+   "rule": "DELETION",
+   "text_key": "c7827781eabdcf56"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account registered to email address",
+   "rule": "DELETION",
+   "text_key": "c7aebebc548ee72a"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to permanently delete account associated with email",
+   "rule": "DELETION",
+   "text_key": "c7ddb60ee77f04ea"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and process personal-data deletion",
+   "rule": "DELETION",
+   "text_key": "ca318283948a0601"
+  },
+  {
+   "final": "DELETION",
+   "judge": "DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "request follows applicable retention and deletion requirements",
+   "rule": "DELETION",
+   "text_key": "ccf32b3374e6bc80"
+  },
+  {
+   "final": "NON_DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "request is to download data, keep account as is",
+   "rule": "NON_DELETION",
+   "text_key": "cdd4c1c14773df32"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and process personal-data deletion",
+   "rule": "DELETION",
+   "text_key": "ce27e984c773f047"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and its personal data",
+   "rule": "DELETION",
+   "text_key": "cebce50542705ce3"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and have personal data deleted",
+   "rule": "DELETION",
+   "text_key": "d014f22a8686218e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to begin deletion process for account",
+   "rule": "DELETION",
+   "text_key": "d062e30857d50d58"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to permanently delete account associated with email",
+   "rule": "DELETION",
+   "text_key": "d235c8e40b92c97f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to erase account associated with address",
+   "rule": "DELETION",
+   "text_key": "d2d55152856aaf20"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and its personal data",
+   "rule": "DELETION",
+   "text_key": "d305c8e06d5854a9"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to permanently delete account, follow retention requirements",
+   "rule": "DELETION",
+   "text_key": "d5b921e389571cd4"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicitly requests permanent account deletion",
+   "rule": "DELETION",
+   "text_key": "d61b849553fd37b4"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests to delete account and personal data",
+   "rule": "DELETION",
+   "text_key": "d630a28dd185a193"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests permanent account deletion with associated records",
+   "rule": "DELETION",
+   "text_key": "d69064765c36c07b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests to close account and delete personal data",
+   "rule": "DELETION",
+   "text_key": "d75dbf14bfc594ff"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests to close account and delete personal data",
+   "rule": "DELETION",
+   "text_key": "d7603b28a91168ef"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests account erasure and handling of copies",
+   "rule": "DELETION",
+   "text_key": "d7cb81260a2c16c3"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests to delete account and personal data including linked info",
+   "rule": "DELETION",
+   "text_key": "d828cf455e4c8eb4"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests to erase account and handle copies",
+   "rule": "DELETION",
+   "text_key": "d85fb9bb232d5d52"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests to close account and delete personal data",
+   "rule": "DELETION",
+   "text_key": "d8c49ab5405ec99f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests permanent deletion of no longer used account",
+   "rule": "DELETION",
+   "text_key": "d9080a8ca991d536"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests deletion of account and linked information",
+   "rule": "DELETION",
+   "text_key": "d94233f07e6b30de"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests permanent deletion of no longer used account",
+   "rule": "DELETION",
+   "text_key": "da082eb18654e54b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests permanent deletion with confirmation of outcome",
+   "rule": "DELETION",
+   "text_key": "da3e258f4c1a70bc"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicitly requests permanent account deletion",
+   "rule": "DELETION",
+   "text_key": "da7bc3fe1c3946a4"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests deletion following retention requirements",
+   "rule": "DELETION",
+   "text_key": "db34aeafa60278af"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit account deletion request with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "db4b4fb761c4b0b3"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent deletion request with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "db6fa173de2fae7e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account closure and permanent deletion requested",
+   "rule": "DELETION",
+   "text_key": "dd0175cc64145574"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "deletion process initiation with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "dd7bebd42adee3f4"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account close and personal data deletion requested",
+   "rule": "DELETION",
+   "text_key": "dda5d1c94cf0d15b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "delete account and personal data requested",
+   "rule": "DELETION",
+   "text_key": "de1df2d3335fab91"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account deletion request with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "deea4976b25fde5a"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account and personal info removal requested",
+   "rule": "DELETION",
+   "text_key": "df1d479029c42a15"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account deletion request with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "df1ec8db444fd975"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "deletion process initiation with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "e055ad3707f0b3bb"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account erase requested with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "e3996c9f178d7f7e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent delete account with confirmation sought",
+   "rule": "DELETION",
+   "text_key": "e3ec832ee27b0437"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account erase with retention requirements noted",
+   "rule": "DELETION",
+   "text_key": "e47814fd46cc0585"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "account erase with identity review requested",
+   "rule": "DELETION",
+   "text_key": "e4918891279dcad9"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "delete account and personal data under standard procedure",
+   "rule": "DELETION",
+   "text_key": "e53b47ad6a42ea72"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account and records",
+   "rule": "DELETION",
+   "text_key": "e53ba72e379b3fd4"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account across systems",
+   "rule": "DELETION",
+   "text_key": "e56e653000a4ec4f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and delete personal data",
+   "rule": "DELETION",
+   "text_key": "e5f19e280184146f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account and check records",
+   "rule": "DELETION",
+   "text_key": "e69b5947f4fa8792"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to permanently delete account and linked info",
+   "rule": "DELETION",
+   "text_key": "e6f21de7277d6a08"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to remove account and personal information",
+   "rule": "DELETION",
+   "text_key": "e7a8a81d6c70b000"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account under standard procedure",
+   "rule": "DELETION",
+   "text_key": "e7edd8e0eceed978"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to close account and delete associated data",
+   "rule": "DELETION",
+   "text_key": "e7f3a93a2a3fe708"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to remove account and linked personal info",
+   "rule": "DELETION",
+   "text_key": "e815af3dc4789380"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request for permanent account deletion",
+   "rule": "DELETION",
+   "text_key": "e9212ec11b76c213"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request for permanent account deletion with record check",
+   "rule": "DELETION",
+   "text_key": "e9fd73be07e1c136"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent deletion with data review",
+   "rule": "DELETION",
+   "text_key": "ea4f7ab77750359c"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and personal data with confirmation",
+   "rule": "DELETION",
+   "text_key": "eaad994cece57b0f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent deletion of unused account",
+   "rule": "DELETION",
+   "text_key": "eb10ea53ee4fc83e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit request to erase account and review identifiers",
+   "rule": "DELETION",
+   "text_key": "ec4152185577541c"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion request with confirmation check",
+   "rule": "DELETION",
+   "text_key": "ec6243b429e74266"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit erase request with review of eligible data",
+   "rule": "DELETION",
+   "text_key": "ec93552d90751c9d"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "close account and delete personal data under standard procedure",
+   "rule": "DELETION",
+   "text_key": "ed578d33f1ab79f2"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit deletion process request with confirmation",
+   "rule": "DELETION",
+   "text_key": "ed93d9acf210819b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent delete request with correct treatment and confirmation",
+   "rule": "DELETION",
+   "text_key": "ee0a8c465c08f47c"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicit erase request with application to relevant records",
+   "rule": "DELETION",
+   "text_key": "ee45e359efd3034e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "deletion process request with retention requirements review",
+   "rule": "DELETION",
+   "text_key": "ee76503d239b0dbf"
+  },
+  {
+   "final": "NON_DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "opt-out only, account and order history kept",
+   "rule": "NON_DELETION",
+   "text_key": "ee97b3d731305d80"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account with linked information and confirmation",
+   "rule": "DELETION",
+   "text_key": "f07ecb75e03f7b6e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent deletion request with review of eligible data",
+   "rule": "DELETION",
+   "text_key": "f081677e9c9635ed"
+  },
+  {
+   "final": "NON_DELETION",
+   "llm": "NON_DELETION",
+   "llm_reason": "correct misspelling without removing records",
+   "rule": "NON_DELETION",
+   "text_key": "f18ff8242d7eaab5"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "deletion request with pre-completion record check",
+   "rule": "DELETION",
+   "text_key": "f1edc1853b4954d0"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "deletion request with confirmation after process",
+   "rule": "DELETION",
+   "text_key": "f203cd5e98b0c1c8"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "submit deletion request with record check before confirmation",
+   "rule": "DELETION",
+   "text_key": "f240def58f5ba384"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent deletion request with retention requirements and confirmation",
+   "rule": "DELETION",
+   "text_key": "f319b27c48d90c1b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "explicitly requests permanent account deletion",
+   "rule": "DELETION",
+   "text_key": "f4373a5a8b446a07"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account under standard procedure",
+   "rule": "DELETION",
+   "text_key": "f43e271794487d84"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "permanent account-deletion request",
+   "rule": "DELETION",
+   "text_key": "f4514a0dbfc21c6e"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "requests deletion of account and linked info",
+   "rule": "DELETION",
+   "text_key": "f4ee1100ffa6a03b"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "asking to remove account and personal info",
+   "rule": "DELETION",
+   "text_key": "f66fc4af2e705d0f"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account under standard procedure",
+   "rule": "DELETION",
+   "text_key": "f70c73fcc4cd5503"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request for permanent account deletion",
+   "rule": "DELETION",
+   "text_key": "f74e8e6e698108af"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account and apply correct treatment",
+   "rule": "DELETION",
+   "text_key": "f7f3e19ad599bcdd"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to delete account and personal data",
+   "rule": "DELETION",
+   "text_key": "f7fdd10da1ef9cb7"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "ask to erase account and check connected records",
+   "rule": "DELETION",
+   "text_key": "f829f65631425498"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account across covered systems",
+   "rule": "DELETION",
+   "text_key": "f8cf396a767721d0"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "wants to close account and delete data",
+   "rule": "DELETION",
+   "text_key": "f8d41bc22884c9a2"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "request to erase account and handle copies",
+   "rule": "DELETION",
+   "text_key": "fb8f214b716976bb"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "erase account and include linked info",
+   "rule": "DELETION",
+   "text_key": "fbc1892e29750dbe"
+  },
+  {
+   "final": "DELETION",
+   "llm": "DELETION",
+   "llm_reason": "ask to remove account and linked info",
+   "rule": "DELETION",
+   "text_key": "ffae447c34c70c43"
+  }
+ ],
+ "investigations": [
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_33",
+   "concerns": [
+    "No DELETE_RECORD workflow candidates found for the request window; account remains undetermined.",
+    "export_1842 is confirmed to belong to the requester (email + user_ref in record_identifiers) and was still PRESENT at audit_at (evidence_18).",
+    "Rules answer correctly flags no_account_observation and lists INCOMPLETE status with appropriate remediation/verification steps for export_1842 and audit_record_8486."
+   ],
+   "error": null,
+   "flags": [
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "confirm"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_35",
+   "concerns": [
+    "No DELETE_RECORD workflow runs found for this request; account correctly left empty.",
+    "search_428 contains requester's email (g.silva76@gmail.com) and user_ref (user_13) per evidence_09 at 2026-09-01, confirming it belongs to the requester.",
+    "Deletion attempt on search_428 failed on 2026-08-25 (activity_3436); resource still present at audit_at, matching INCOMPLETE status and REMEDIATION step.",
+    "audit_record_8925 not in subject_evidence; cannot verify it belongs to requester or its state at audit_at."
+   ],
+   "error": null,
+   "flags": [
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "confirm"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_39",
+   "concerns": [
+    "No DELETE_RECORD workflow candidates found for this request; account cannot be determined from evidence.",
+    "data_flow_1121 is linked to the requester (jain.aditi@gmail.com) and was ACTIVE at audit_at (evidence_14), matching the rules answer's FINDING step.",
+    "No evidence of DISABLE_DATA_FLOW or VERIFY_DATA_FLOW_DISABLED activity for data_flow_1121 by audit_at; remediation and verification steps appear incomplete."
+   ],
+   "error": null,
+   "flags": [
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "confirm"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_45",
+   "concerns": [
+    "No DELETE_RECORD workflow candidates found for this request; account remains undetermined per evidence.",
+    "audit_record_003 is linked to user_03 and oliver-bennett@gmail.com (activity_4010), confirming the resource belongs to the requester.",
+    "The VERIFY_RECORD_PRESENT step (evidence_37) correctly shows the record as PRESENT at audit_at."
+   ],
+   "error": null,
+   "flags": [
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "confirm"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_47",
+   "concerns": [
+    "No evidence links account_617 or account_483 to the requester's identifiers (emails, phones, hashes, user reference). The rules engine's account assignment is unsupported.",
+    "Both search_4324 and support_5742 contain the requester's email (zofia-dvorak79@proton.me) and are still PRESENT/EXPOSED at audit_at, contradicting the rules answer's VERIFICATION steps that claim ABSENT/REDACTED states.",
+    "The rules answer status INCOMPLETE differs from the reported status PARTIALLY_COMPLETE; the actual state of resources at audit_at shows deletion/redaction not completed."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_48",
+   "concerns": [
+    "No observation or activity ties account_483 (or account_617) to the requester's identifiers (emails, phones, hashes, user_id). The rules engine flagged 'ambiguous_workflow_account' and picked account_483, but evidence does not prove which account belongs to the requester.",
+    "Subject evidence shows data_flow_7759 and search_2127 contain the requester's email lnajjar900380@fastmail.com and are still PRESENT/ACTIVE at audit_at, contradicting the rules answer's VERIFICATION steps that claim ABSENT/DISABLED."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_50",
+   "concerns": [
+    "No DELETE_RECORD workflow candidates exist for this request; the rules engine's account field is correctly empty.",
+    "analytics_7438 contains the requester's email (darwish.omar@icloud.com) and user_ref (user_20) per evidence_19, confirming ownership.",
+    "evidence_19 was captured at 2026-07-13T10:00:00Z, which is after the reported_at (2026-07-13T01:00:00Z) but before audit_at (2026-07-14T12:00:00Z). The rules engine's step 1 assumes state PRESENT at reported_at, but the only observation is later; state at reported_at is unknown.",
+    "Step 2 (ANONYMIZE_RECORD) and step 4 (VERIFY_RECORD_ANONYMIZED) assume remediation occurred, but no activity or observation shows anonymization by audit_at.",
+    "Step 3 references audit_record_5080 with no evidence linking it to the requester or showing its state at audit_at."
+   ],
+   "error": null,
+   "flags": [
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_52",
+   "concerns": [
+    "No DELETE_RECORD workflow runs found for this request; account cannot be determined from evidence.",
+    "export_1260 still exists and contains requester's email as of audit_at, confirming INCOMPLETE status."
+   ],
+   "error": null,
+   "flags": [
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "confirm"
+  },
+  {
+   "accepted_hints": {},
+   "account": "support_1034",
+   "case_id": "case_53",
+   "concerns": [
+    "Account support_1034 is linked to requester via email kagyeman8947@fastmail.com and user_22 (evidence_28, activity_4005). Rules engine left account blank.",
+    "support_1034 still PRESENT with PII at audit_at (evidence_28), so redaction step 2 not yet done; status should be INCOMPLETE with account identified."
+   ],
+   "error": null,
+   "flags": [
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_55",
+   "concerns": [
+    "No DELETE_RECORD workflow runs found for this request; account correctly left empty.",
+    "Backup resource backup_9287 contains requester's email (areed1433@gmail.com) and is ACTIVE with PII at audit_at, matching step 1.",
+    "Activity_4006 confirms backup_9287 is linked to requester's identity."
+   ],
+   "error": null,
+   "flags": [
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "confirm"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_56",
+   "concerns": [
+    "No evidence links account_5715 or account_9862 to the requester's identifiers (emails, phones, hashes, user_ref). The rules engine's account pick (account_5715) is unsupported.",
+    "data_flow_373 is linked to the requester via email elena.romero88@outlook.com and is ACTIVE at audit_at, matching step 1. audit_record_4078 is linked via user_ref user_54 and is PRESENT at audit_at, matching step 4.",
+    "account_5715 has no observations at or before audit_at; its state cannot be verified as ABSENT (step 3). analytics_2572 has no evidence linking it to the requester; step 5 cannot be verified."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_58",
+   "concerns": [
+    "No evidence links either candidate account (account_9862 or account_5715) to the requester's identifiers (email, phone, hash, or user_ref). The rules engine's account_9862 assignment is unsupported.",
+    "The rules answer claims status COMPLETE with step 1 showing account_9862 as ABSENT, but the workflow activity for account_9862 shows DELETE_RECORD with reported_result FAILED at 2026-08-29T09:10:27Z, and no observation confirms the account is absent at audit_at.",
+    "Step 2 references audit_record_8465 (which exists and links to user_56), but this does not prove account_9862 belongs to the requester or was deleted."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_59",
+   "concerns": [
+    "No evidence links account_631 or account_5661 to the requester (user_57, lars-nielsen@proton.me, 46706323307, or hash 8c2d8dfdc193a1870387d7f05c12e54122f1f0c13b223a96e41c53bf526b6f59). The rules engine flagged ambiguous_workflow_account and picked account_631, but neither candidate account has observations showing the requester's identifiers.",
+    "audit_record_962 (step 2) is correctly linked to user_57 via user_ref in evidence_05 and state is PRESENT as assumed.",
+    "analytics_9069 (step 3) shows ANONYMIZED state (exists=true, has_pii=false) at audit_at, matching the answer, but no observation ties it to the requester's identifiers."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_60",
+   "concerns": [
+    "No evidence links account_5661 or account_631 to the requester (user_58, anowak4031@fastmail.com, 48650587067, or hash f90b5f2ed612006bf858475a3f2c3ba667362b8fc7f8264ffd90c1d8b2b1e790).",
+    "subject_evidence shows only audit_record_629 (user_ref user_58) but no account record with requester identifiers.",
+    "Both candidate accounts have only DELETE_RECORD activity; no observations with identifiers exist at or before audit_at."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "object_19",
+   "case_id": "case_61",
+   "concerns": [
+    "object_19 is the only resource linked to the requester (priya.raman@gmail.com / user_07) and was still PRESENT at audit_at (evidence_46). The rules engine reported INCOMPLETE with no_account_observation, but the account resource (object_19) is identifiable and observed. The workflow steps show REPORT_REMAINING_RECORD then DELETE_RECORD then VERIFY_RECORD_ABSENT, which matches the observed state (present at audit_at, deletion pending). Account should be object_19, not empty."
+   ],
+   "error": null,
+   "flags": [
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_63",
+   "concerns": [
+    "marketing_001 record identifiers (sj.park@naver.com, 821058379451) do not match requester identifiers (kwame-mensah@proton.me, 233244561267, hash e7ce7f1fd5cd4e5873576243ee7a0ca8599c51d0e9f2197f6184efc514e5bd2a)",
+    "No workflow candidate runs exist for this request (reported_status NOT_STARTED, reported_at 2026-09-15T22:20:00Z)",
+    "Account cannot be determined from evidence; rules engine correctly left account empty"
+   ],
+   "error": null,
+   "flags": [
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_74",
+   "concerns": [
+    "No observation or activity record for either account_1495 or account_9051 contains the requester's email (salma.mansour@gmail.com), phone (971505799364), email hash, or user_id (user_72). Without such evidence, it cannot be determined which account the deletion workflow processed for this request.",
+    "The rules engine's answer assumes account_1495 is the correct account, but the evidence does not support this linkage."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_75",
+   "concerns": [
+    "No observation or activity ties either candidate account (account_9051 or account_1495) to the requester's identifiers (n.nwosu16@gmail.com, 2348033406727, or hash). The rules engine's pick (account_9051) is unsupported by evidence.",
+    "backup_8673 is the only resource with an observation showing the requester's email; it is ACTIVE with restore_allowed=true at audit_at, so the REPORT_RESTORE_RISK step is correct, but BLOCK_RESTORE and VERIFY_RESTORE_BLOCKED steps assume a state change that has not been observed.",
+    "VERIFY_RECORD_ABSENT for account_9051 cannot be confirmed because no observation of that account exists at or before audit_at."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_95",
+   "concerns": [
+    "No evidence links account_5815 or account_4176 to the requester's identifiers (andres-alvarez@proton.me, 34740634926, hash 7d2568f2d8b6201e19fbb43661ecd6fcfd382556988e58c0acbe888f0f58c9be). Both candidate accounts have only DELETE_RECORD activity with FAILED result and no observations containing requester identifiers. The rules engine's account_5815 assignment lacks supporting evidence.",
+    "All four resources in the rules answer (analytics_1316, search_7807, support_5750, support_7311) are confirmed to belong to the requester via email identifier match in evidence_89, and their states at audit_at (PRESENT with PII) match the FINDING phase assumptions."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_96",
+   "concerns": [
+    "No observation or activity ties either candidate account (account_4176 or account_5815) to the requester's identifiers (email smorgan9115@fastmail.com, phone 447700900094, hash c037c6954e96fb11b8e23e9a7f72e22a89f04f8f477286615271ec73e70ca870, user_id user_94).",
+    "The rules engine flagged 'ambiguous_workflow_account' and picked account_4176, but no evidence proves that account belongs to the requester.",
+    "Export_8827 and search_5672 are confirmed to contain the requester's email (evidence_89), so those resources are correctly linked to the subject."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_98",
+   "concerns": [
+    "No evidence ties any of the three candidate accounts (account_1034, account_7927, account_9511) to the requester's identifiers (emails, phones, hashes, user_id). The rules engine's pick of account_1034 is unsupported.",
+    "data_flow_3165 is linked to the requester via email maja.eriksen86@gmail.com and was still ACTIVE/ENABLED at audit_at (evidence_89), contradicting the rules answer's assumption that it would be DISABLED after step 2. Activity_3141 confirms the flow remained enabled after the reported workflow run."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_99",
+   "concerns": [
+    "No evidence ties any candidate account (account_9511, account_1034, account_7927) to the requester's identifiers (i.horvat72@gmail.com, 48652320608, hash). The only resource linked to the requester is backup_7804 (evidence_89).",
+    "Rules engine flagged 'ambiguous_workflow_account' but still selected account_9511 without proof. Account must be left blank.",
+    "backup_7804 is ACTIVE with restore_allowed=true at audit_at (evidence_89), so the REMEDIATION step (BLOCK_RESTORE) and VERIFICATION step (VERIFY_RESTORE_BLOCKED) are not yet satisfied."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_100",
+   "concerns": [
+    "No evidence links any of the three candidate accounts (account_7927, account_1034, account_9511) to the requester's identifiers (emails, phones, hashes). The rules engine's pick of account_7927 is unsupported.",
+    "Both resources (search_018 and support_1630) still exist and contain the requester's email as of audit_at, contradicting the rules answer's assumed ABSENT/REDACTED states.",
+    "Deletion activities for both resources (activity_3144, activity_3143) reported FAILED, yet the rules answer lists REMEDIATION and VERIFICATION steps as if they succeeded."
+   ],
+   "error": null,
+   "flags": [
+    "unresolved_workflow_account",
+    "ambiguous_workflow_account",
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_104",
+   "concerns": [
+    "No observation or activity record for account_8804 or account_4514 contains the requester's identifiers (kenta.ito@outlook.com, 819083257910, hash 7fe61754d6c2dcc886bf8cdf19daf35737d96068d264fc38f13364fcb038d4a5, or user_102). The rules engine's pick of account_8804 is not supported by evidence linking that account to the requester.",
+    "All five resources listed in the rules answer (analytics_4882, audit_record_6230, data_flow_5127, search_8379, support_4267) are confirmed by evidence_10 to belong to the requester and are in the states assumed by the answer at audit_at."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_106",
+   "concerns": [
+    "No evidence ties account_4514 or account_8804 to the requester's identifiers (costa.larissa@icloud.com, 5521990320721, user_104, or hash f9bcd1f4d492c192b0b20d6833f3de1f50267ed740a50d9c516c086d38195c4a).",
+    "Subject evidence shows search_7223 and audit_record_8723 belong to the requester, but neither candidate account has observations linking it to those identifiers.",
+    "Rules engine flagged ambiguous_workflow_account; without identifier evidence on either account, the correct account cannot be determined."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_107",
+   "concerns": [
+    "No evidence links account_687 or account_7510 to the requester's identifiers (emails, phones, hashes, user_ref). The rules engine's account_687 cannot be verified as the requester's account.",
+    "audit_record_7572 is linked to user_105 (matches requester) and is correctly PRESENT at audit_at."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_109",
+   "concerns": [
+    "No evidence links account_7510 or account_687 to the requester (user_107 / daniel.c2062@zoho.com). Both accounts lack observations with the requester's identifiers. The rules engine's account pick (account_7510) is unsupported.",
+    "Resources search_2016 and data_flow_9949 are confirmed to belong to the requester (emails/user_refs match) and are still PRESENT/ACTIVE at audit_at, so the INCOMPLETE status is correct for those resources.",
+    "audit_record_2718 is linked to user_107 and PRESENT at audit_at, matching the VERIFY_RECORD_PRESENT step."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_110",
+   "concerns": [
+    "No evidence links account_7578 or account_2259 to the requester's identifiers (emails, phones, hashes, user_ref). The rules engine's account pick is unsupported.",
+    "At audit_at (2026-08-27), search_3993 and data_flow_8857 still exist and contain the requester's email (ines.moreau98@gmail.com) and user_ref (user_108), contradicting the answer's VERIFICATION steps that claim ABSENT/DISABLED states."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_112",
+   "concerns": [
+    "No evidence links account_2259 or account_7578 to the requester (user_110 / ionescu.pavel@gmail.com / phones / hash). Both accounts have only DELETE_RECORD activity rows with no identifier observations. The rules engine flagged 'ambiguous_workflow_account' and picked account_2259, but neither candidate is proven to belong to the requester."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_143",
+   "concerns": [
+    "No observation links account_2900 or account_5572 to the requester's identifiers (emails, phones, hashes, user reference).",
+    "Both candidate accounts have only DELETE_RECORD activity with PARTIAL result; no evidence proves which account belongs to the requester.",
+    "Rules engine flagged ambiguous_workflow_account; investigation confirms ambiguity cannot be resolved from available evidence."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_145",
+   "concerns": [
+    "No observation links either account_5572 or account_2900 to the requester's identifiers (gabriel.c7146@zoho.com, 5551901689893, or hash 8ae7050df40d3d2a37a8087f51b2c7546cd52869890e1fdb78604d39813110ba).",
+    "Rules engine flagged 'ambiguous_workflow_account'; evidence confirms ambiguity.",
+    "Both candidate accounts have only DELETE_RECORD activity with PARTIAL result; no identifier-bearing observation exists for either account at or before audit_at.",
+    "Resources search_1725 and data_flow_7253 are confirmed to contain the requester's email per evidence_86, supporting the INCOMPLETE status and remediation steps."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_146",
+   "concerns": [
+    "No observation exists for any of the three candidate accounts (account_5023, account_7864, account_8632) that contains the requester's identifiers (aditi.patel@gmail.com, 919352702583, or the email hash). Without such evidence, it is impossible to determine which account the deletion workflow actually processed for this request.",
+    "The rules engine selected account_5023, but this selection is unsupported by evidence linking that account to the requester.",
+    "The two resources in the answer (search_2262 and data_flow_4889) are correctly linked to the requester via email and their states at audit_at match the answer's assumptions (both PRESENT/ACTIVE)."
+   ],
+   "error": null,
+   "flags": [
+    "unresolved_workflow_account",
+    "ambiguous_workflow_account",
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_147",
+   "concerns": [
+    "No observation ties any candidate account (account_5023, account_7864, account_8632) to the requester's identifiers (l.fernandez84@gmail.com, phones, hash).",
+    "backup_4244 is linked to the requester via email in evidence_86, but the rules answer assumes it belongs to account_8632 without evidence.",
+    "Step 3 claims account_8632 is ABSENT at audit_at, yet no observation of that account exists at or before audit_at to confirm absence.",
+    "Step 2 and 4 assume BLOCK_RESTORE and VERIFY_RESTORE_BLOCKED on backup_4244, but evidence_86 shows restore_allowed=true at audit_at with no blocking activity observed."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 7,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_148",
+   "concerns": [
+    "No evidence links any of the three candidate accounts (account_5023, account_7864, account_8632) to the requester's identifiers (emails, phones, hashes). The rules engine's pick of account_7864 is unsupported.",
+    "The two resources confirmed to belong to the requester (search_7239 and support_5716) are still PRESENT/UNREDACTED as of audit_at, so the remediation steps (DELETE_RECORD on search_7239, REDACT_RECORD on support_5716) and the subsequent VERIFY steps claiming ABSENT/REDACTED states are factually incorrect."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_155",
+   "concerns": [
+    "No evidence links account_1992 or account_2154 to the requester's identifiers (emails, phones, hashes, user_ref). The rules engine's account pick (account_1992) is unsupported.",
+    "The rules answer claims status COMPLETE, but the only DELETE_RECORD activity for account_1992 shows FAILED at 2026-07-11T06:06:39Z, and no later successful deletion activity is observed.",
+    "All six verification steps cite the same evidence_id (evidence_15), yet subject_evidence shows evidence_15 covers only audit_record_4199, backup_161, data_flow_4305, and support_7867 — not account_1992, analytics_7372, or data_flow_4305's claimed state."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_157",
+   "concerns": [
+    "No evidence links account_2154 (or account_1992) to the requester's identifiers (email, phone, hash, user_ref). The rules engine's account assignment is unsupported.",
+    "Step 1 claims account_2154 is ABSENT at audit_at, but resource_timeline shows no observation confirming absence; only a FAILED deletion activity exists.",
+    "Step 3 claims analytics_8425 is ANONYMIZED, but the latest observation (evidence_15) shows exists=true, has_pii=false — not an anonymized state."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_185",
+   "concerns": [
+    "No evidence links account_9579 or account_3878 to the requester's identifiers (emails, phones, hashes, user_id). Both accounts have only a failed DELETE_RECORD activity with no identifying observations. The rules engine's account pick (account_9579) is unsupported.",
+    "Resources search_8463 and analytics_1950 are confirmed to contain the requester's email (diya-sharma85@gmail.com) per evidence_83, so the FINDING steps are factually correct.",
+    "The reported_status is NOT_STARTED, yet the rules answer shows INCOMPLETE with remediation/verification steps. This status mismatch should be reviewed."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_186",
+   "concerns": [
+    "No observation or activity record for either candidate account (account_3878 or account_9579) contains the requester's email (egarcia1825@gmail.com), phone (34643412674), email hash, or user reference (user_184). Therefore, neither account can be proven to belong to the requester.",
+    "The rules engine's answer assumes account_3878 is the requester's account, but the evidence does not support this linkage.",
+    "The resources data_flow_7428 and search_4062 are confirmed to contain the requester's email (evidence_83), so the FINDING steps are factually correct for those resources. However, the REMEDIATION and VERIFICATION steps targeting account_3878 cannot be validated as applying to the requester's account."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "account_9317",
+   "case_id": "case_191",
+   "concerns": [
+    "Rules engine status COMPLETE contradicts reported_status PARTIALLY_COMPLETE; workflow activity_2592 shows PARTIAL result at 2026-06-30T10:13:39Z.",
+    "Account linkage to requester relies on fingerprint score (3) and workflow timing; no direct identifier (email/phone/hash/user_ref) observed on account_9317 record at audit_at."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "account_9317",
+   "case_id": "case_192",
+   "concerns": [
+    "Rules engine selected account_6608 but no evidence ties it to the requester; account_9317 is the only account with an observation (evidence_83) captured at audit_at showing it belongs to the requester (USER_PROFILE exists=false, has_pii=false).",
+    "All four downstream resources (export_2705, search_6680, analytics_4472, support_5493) are confirmed by evidence_83 to contain the requester's email eokafor9339@fastmail.com and exist at audit_at, matching the FINDING steps.",
+    "Remediation and verification steps for those resources are claims without evidence; their actual state at audit_at remains PRESENT/EXPOSED per evidence_83."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_203",
+   "concerns": [
+    "No evidence links account_2399 or account_6726 to the requester (user_201 / ana-varga@proton.me). The rules engine flagged ambiguous_workflow_account and picked account_2399, but neither account record contains the requester's identifiers. The resources that do contain the requester's identifiers (search_7542, support_8903, audit_record_1159) are still PRESENT at audit_at, so the deletion workflow did not complete for the requester's data.",
+    "The rules answer status INCOMPLETE is correct, but the account field should be empty because the workflow account cannot be determined from evidence."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_205",
+   "concerns": [
+    "No evidence links account_6726 or account_2399 to the requester (user_203, nneka.o2286@zoho.com, 2348036401873, or hash ffa1044e...). The rules engine's account_6726 is unsupported.",
+    "At audit_at (2026-07-08), search_540 and data_flow_3530 still exist and contain the requester's email/user_ref, so the deletion is incomplete. The rules answer status INCOMPLETE is correct."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_207",
+   "concerns": [
+    "No evidence links account_5678 or account_3685 to the requester's identifiers (email, phone, hash, user_ref). The rules engine's account pick (account_5678) is unsupported.",
+    "backup_6407 contains the requester's email (k.mthembu24@gmail.com) and is ACTIVE with restore_allowed=true at audit_at, contradicting step 5's claim that it is BLOCKED.",
+    "audit_record_3578 contains user_ref=user_205 and is PRESENT at audit_at, matching step 4."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_208",
+   "concerns": [
+    "No observation links account_3685 or account_5678 to the requester's identifiers (email, phone, hash, or user_ref). The rules engine's account pick (account_3685) is unsupported by evidence.",
+    "search_1118 and support_2134 still exist and contain PII (email nakamura.sota@gmail.com, user_ref user_206) as of audit_at, contradicting the rules answer's VERIFICATION steps that claim ABSENT/REDACTED states.",
+    "audit_record_2697 is correctly PRESENT and linked to user_206 (hash + user_ref), matching the rules answer."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_224",
+   "concerns": [
+    "No account among the three candidates (account_392, account_669, account_7605) has any observation linking it to the requester's identifiers (email neel.singh@outlook.com, phone 919865010962, email hash, or user_222). The rules engine's pick (account_7605) is unsupported by evidence.",
+    "The only resource tied to the requester is data_flow_1140 (evidence_80 shows its record_identifiers include neel.singh@outlook.com). At audit_at it is still ACTIVE/ENABLED, contradicting the rules answer's assumption that it was DISABLED (steps 2 and 4). Activity_2409 confirms the flow remained enabled after the reported_at date."
+   ],
+   "error": null,
+   "flags": [
+    "unresolved_workflow_account",
+    "ambiguous_workflow_account",
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_225",
+   "concerns": [
+    "No evidence ties any of the three candidate accounts (account_669, account_392, account_7605) to the requester's identifiers (user_223, a.rios66@yahoo.com, 34681223447, hash). The only resource linked to the requester is audit_record_9389 (user_ref=user_223).",
+    "analytics_2501 is ANONYMIZED at audit_at but no identifier inside the record connects it to the requester; the rules answer assumes it belongs to the requester without proof.",
+    "The rules engine flagged 'ambiguous_workflow_account' and picked account_669, yet the fingerprint score is 0 for all candidates and no account observation contains requester identifiers. Account must be set to ''.",
+    "Step 2 (audit_record_9389 PRESENT) is the only verified step that actually references the requester."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 7,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_226",
+   "concerns": [
+    "No evidence links any candidate account (account_392, account_669, account_7605) to the requester's identifiers (user_224, wright.sophie@icloud.com, 447700900224, email hash). The rules engine's pick of account_392 is unsupported.",
+    "audit_record_9964 correctly belongs to the requester (user_refs contains user_224) and is PRESENT at audit_at, matching step 2.",
+    "analytics_8127 is observed as existing and not anonymized at audit_at (has_pii=false but exists=true, no ANONYMIZED state), contradicting step 3's claim of ANONYMIZED."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 8,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_227",
+   "concerns": [
+    "No observation ties any of the three candidate accounts (account_4552, account_5549, account_7146) to the requester's identifiers (emails, phones, hashes, user_id).",
+    "The rules engine picked account_5549, but there is zero evidence linking that account to the requester.",
+    "Both resources in the answer (search_8181, support_5830) are confirmed to contain the requester's email arthur-fontaine83@proton.me, so they correctly belong to the requester."
+   ],
+   "error": null,
+   "flags": [
+    "unresolved_workflow_account",
+    "ambiguous_workflow_account",
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_228",
+   "concerns": [
+    "No evidence links any candidate account (account_4552, account_5549, account_7146) to the requester's identifiers (mnystrom4423@fastmail.com, 46700235904, hash). The rules engine's pick of account_4552 is unsupported.",
+    "export_3210 and search_7054 contain the requester's email and are still PRESENT at audit_at (evidence_80), so the INCOMPLETE status is correct for those resources.",
+    "Account deletion cannot be verified because the correct account is unknown."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_229",
+   "concerns": [
+    "No observation or activity ties any of the three candidate accounts (account_7146, account_4552, account_5549) to the requester's identifiers (iulia.d2342@zoho.com, 48653560359, hash 785b44cb...). The rules engine's pick of account_7146 is unsupported.",
+    "The resources data_flow_5831 and search_3627 are confirmed to belong to the requester (email iulia.d2342@zoho.com appears in record_identifiers at audit_at).",
+    "At audit_at (2026-06-28) both resources still exist and are active/enabled (evidence_80), contradicting the rules answer's assumed states of DISABLED/ABSENT for steps 3-8.",
+    "Activity shows a SYNC_RECORD (activity_2358) on 2026-06-14 repopulated search_3627 from data_flow_5831, and a later DELETE_RECORD on search_3627 (activity_2363) FAILED, confirming the resources were not successfully removed."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 8,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_230",
+   "concerns": [
+    "No observation ties account_8165 or account_8936 to the requester's identifiers; account cannot be determined from evidence.",
+    "data_flow_2516 and search_5612 still exist and are enabled/PRESENT at audit_at (evidence_80), contradicting the rules answer's assumed DISABLED/ABSENT states for steps 3-4 and 6, 8.",
+    "search_5612 DELETE_RECORD activity_2311 reported FAILED, yet the rules answer assumes successful deletion (step 4).",
+    "audit_record_7027 has no observation at or before audit_at to confirm VERIFY_RECORD_PRESENT (step 7)."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 7,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_232",
+   "concerns": [
+    "No evidence links either candidate account (account_8936 or account_8165) to the requester's identifiers (gyasi.efua@gmail.com, 233246430035, 233249837846, hash 46ebec8a58e51d5dcfa8229221a6af5e9052e10a9e076165367c7d4d1d281788).",
+    "The only resource tied to the requester is support_9862 (evidence_80), which contains their email.",
+    "Rules engine flagged 'ambiguous_workflow_account'; investigation confirms neither account can be proven to belong to the requester."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_243",
+   "concerns": [
+    "No evidence links account_7650 or account_4264 to the requester (user_241 / s.hamdan08@gmail.com / 971555806240 / hash).",
+    "audit_record_7202 is the only resource tied to user_241; it is an audit log, not the primary profile.",
+    "analytics_5891 has no identifier linking it to the requester.",
+    "Cannot determine which account the workflow processed for this request."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_244",
+   "concerns": [
+    "No evidence links account_4264 or account_7650 to the requester (user_242, ogunleye.obinna@gmail.com, 2348031827611, or hash f7fc10a9d4337ade5b8f975f2a5b4ebf678efa746ee7966593662f10ad59795a).",
+    "subject_evidence shows only audit_record_9314 contains user_ref user_242; neither account record has an observation tying it to the requester.",
+    "The rules engine flagged ambiguous_workflow_account; without identifier evidence the correct account cannot be determined."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_245",
+   "concerns": [
+    "No observation or activity ties either candidate account (account_2481 or account_1264) to the requester's identifiers (nana-appiah@gmail.com, 233244460431, or the email hash). The rules engine picked account_2481, but there is no evidence linking that account to the requester.",
+    "analytics_4010 is confirmed to belong to the requester (email nana-appiah@gmail.com observed in evidence_78 at audit_at). The rules answer correctly identifies this resource and its state (PRESENT with PII).",
+    "The rules answer status is INCOMPLETE while the reported status is PARTIALLY_COMPLETE. This discrepancy may reflect a terminology difference, but the factual finding about analytics_4010 is correct."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_246",
+   "concerns": [
+    "No evidence links either candidate account (account_1264 or account_2481) to the requester's identifiers (azulu6965@gmail.com, 27729282877, hash). Both accounts have only DELETE_RECORD activity with no observations containing requester identifiers.",
+    "Rules engine picked account_1264 but subject_evidence shows only search_2725 and support_579 contain the requester's email. Account linkage cannot be determined from available evidence."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_251",
+   "concerns": [
+    "No evidence links account_4643 or account_7518 to the requester's identifiers (nicolas-lopez@proton.me, 34762438548, hash). Both accounts have only DELETE_RECORD activity with no observations containing requester identifiers.",
+    "search_730 and support_4541 contain the requester's email (evidence_78) and are still PRESENT/EXPOSED at audit_at, contradicting the rules answer's VERIFICATION steps that claim ABSENT/REDACTED states.",
+    "The rules answer status INCOMPLETE with flag ambiguous_workflow_account is correct, but the account field should be empty since neither candidate account is tied to the requester by evidence."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_252",
+   "concerns": [
+    "No observation links either candidate account (account_7518 or account_4643) to the requester's identifiers; account cannot be determined from evidence.",
+    "export_8598 and search_2936 still exist and contain the requester's email (hcollins447986@fastmail.com) as of audit_at, so the rules engine's INCOMPLETE status is correct but the account it named is unsupported."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_257",
+   "concerns": [
+    "No observation for account_7942 or account_3601 contains any of the requester's identifiers (emails, phones, hashes, user_ref). The rules engine flagged 'ambiguous_workflow_account' and the fingerprint scores are 0 for both candidates. Without evidence linking either account to the requester, the account processed by this request cannot be determined."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_258",
+   "concerns": [
+    "Neither candidate account (account_3601 nor account_7942) has any observation linking it to the requester's identifiers (email, phone, hash, or user_ref). The rules engine's pick of account_3601 is unsupported.",
+    "search_5296 and support_3834 still exist and contain the requester's email/user_ref as of audit_at (evidence_24), but the rules answer assumes they were deleted/redacted (steps 3-4, 6, 8). Deletion/redaction activities for both resources reported FAILED (activity_1988, activity_1986).",
+    "analytics_2977 is referenced in step 9 but has no evidence linking it to the requester and no observation at audit_at; its state cannot be verified.",
+    "audit_record_9890 is present and linked to user_256 (evidence_24), matching step 7."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 8,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_262",
+   "concerns": [
+    "No observation links any candidate account (account_5072, account_1264, account_2481) to the requester's identifiers (oliveira.camila@icloud.com, 5521939076424, 5561998768296, hash dd005d7a7bd743e49231bce324767bedd179449aad6bb14fa5428f74431ec940, user_260).",
+    "Rules engine status INCOMPLETE with flags unresolved_workflow_account, ambiguous_workflow_account, no_account_observation is correct; reported status PARTIALLY_COMPLETE is inconsistent.",
+    "search_2228 (SEARCH_INDEX_ENTRY) still exists at audit_at with requester's email and user_ref, so deletion step 2 (DELETE_RECORD) and step 3 (VERIFY_RECORD_ABSENT) have not been completed.",
+    "audit_record_4812 (SECURITY_AUDIT_LOG) exists at audit_at with user_ref user_260, matching step 4 expectation."
+   ],
+   "error": null,
+   "flags": [
+    "unresolved_workflow_account",
+    "ambiguous_workflow_account",
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "account_731",
+   "case_id": "case_275",
+   "concerns": [
+    "account_2352 has no observation linking it to the requester; account_731 was deleted and its observation (evidence_77) shows the account no longer exists at audit_at",
+    "search_5264 and support_3684 still exist and contain the requester's email (gabriel-carvalho87@proton.me) at audit_at, so deletion/redaction steps 3-4 did not succeed",
+    "reported_status COMPLETE is inconsistent with the rules engine's INCOMPLETE status and the evidence showing residual PII"
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 7,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_277",
+   "concerns": [
+    "No evidence links account_731 or account_2352 to the requester (user_275 / lucia.r2454@zoho.com). The subject_evidence shows user_275 on audit_record_8228, backup_9728, data_flow_2439, support_2036, but neither account resource carries that identifier. The rules engine flagged 'ambiguous_workflow_account' and picked account_731, but without identifier proof the correct account cannot be determined."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_278",
+   "concerns": [
+    "No evidence links account_6306 or account_4664 to the requester's identifiers (amelia.parker@gmail.com, 447700900276, hash). Both accounts have only DELETE_RECORD activity with no observations containing requester identifiers.",
+    "Rules engine status INCOMPLETE conflicts with reported_status PARTIALLY_COMPLETE; subject evidence shows all four resources (analytics_5959, data_flow_4629, search_8082, support_6333) still PRESENT/ACTIVE with PII at audit_at, so remediation steps 5-8 and verifications 9-14 appear not executed."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_279",
+   "concerns": [
+    "No observation or activity record for account_4664 or account_6306 contains the requester's email (l.fournier92@gmail.com), phone (33626891280), email hash, or user reference (user_277). The rules engine's account pick (account_4664) is therefore unsupported by evidence.",
+    "The only resource tied to the requester by identifier is backup_8588 (evidence_77 shows the email l.fournier92@gmail.com). The account that owns this backup cannot be determined from the available data.",
+    "Rules answer status INCOMPLETE conflicts with reported_status PARTIALLY_COMPLETE; however, the primary issue is the unverified account linkage."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_290",
+   "concerns": [
+    "No evidence links any of the three candidate accounts (account_7177, account_2352, account_731) to the requester's identifiers (sofia.lopez@gmail.com, 34706601698, hash). The rules engine's pick of account_7177 is unsupported.",
+    "Resources search_3144 and data_flow_179 are confirmed to belong to the requester (evidence_76 shows their email in record_identifiers) and were still PRESENT/ACTIVE at audit_at, so the INCOMPLETE status is correct for those resources."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_293",
+   "concerns": [
+    "No account among the three candidates (account_6996, account_8353, account_9091) has any observation linking it to the requester's identifiers (erik-johansson@gmail.com, 46702232145, or the email hash). The rules engine's pick of account_9091 is unsupported.",
+    "The analytics resource analytics_5854 is confirmed to belong to the requester (email match in evidence_75), but its latest observation at audit_at shows it still EXISTS with PII, and the ANONYMIZE_RECORD activity (activity_1729) reported FAILED. The rules answer assumes the resource was ANONYMIZED, which is incorrect."
+   ],
+   "error": null,
+   "flags": [
+    "unresolved_workflow_account",
+    "ambiguous_workflow_account",
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_294",
+   "concerns": [
+    "No evidence links any candidate account (account_6996, account_8353, account_9091) to the requester's identifiers (user_292, tkowalski7077@gmail.com, 48744480636, email hash). The rules engine's pick (account_6996) is unsupported.",
+    "audit_record_4387 is the only resource tied to the requester (user_refs: [user_292]) and is correctly PRESENT per evidence_75.",
+    "analytics_061 shows ANONYMIZED state at audit_at per evidence_75, but no identifier links it to the requester; the rules engine assumes it belongs to the requester without proof.",
+    "account_6996 has no observations at or before audit_at; its ABSENT state in step 1 is an assumption, not an observation."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 7,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_295",
+   "concerns": [
+    "No evidence links any of the three candidate accounts (account_6996, account_8353, account_9091) to the requester's identifiers (user_293, noor.m4996@outlook.com, 971549870677, email hash). The rules engine flagged 'ambiguous_workflow_account' and picked account_8353, but no observation or activity on any candidate account contains the requester's identifiers. The only resource tied to the requester is audit_record_1269 (evidence_75), which is an audit log, not the primary profile account. Therefore the account processed by this request's workflow cannot be determined from available evidence."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_297",
+   "concerns": [
+    "No observation or activity record for account_6023 or account_4880 contains the requester's identifiers (user_295, a.osei34@yahoo.com, 233243527302, 233248633363, or the email hash). The rules engine's pick (account_6023) is based on fingerprint score only, which is not proof of ownership. The subject_evidence shows the requester's user_ref only on downstream resources (audit_record_7878, backup_7308, data_flow_3391, support_1983), not on either candidate account. Therefore the account processed by this deletion workflow cannot be determined from the available evidence."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_298",
+   "concerns": [
+    "No observation or activity ties account_4880 (or account_6023) to the requester's identifiers (nkosi.sipho88@icloud.com, nkosi.sipho@icloud.com, 27722498493, or the two email hashes). The rules engine flagged 'ambiguous_workflow_account' and picked account_4880, but evidence does not prove which account belongs to the requester.",
+    "Subject evidence shows search_6282 and support_643 still contain the requester's email (nkosi.sipho88@icloud.com) as of audit_at, so the resources are PRESENT with PII, not ABSENT/REDACTED as the rules answer assumes for steps 3-7."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_299",
+   "concerns": [
+    "No account observation links any candidate account to the requester's identifiers (user_297, yuki-takahashi@proton.me, 819070841570, or email hash).",
+    "All three candidate accounts (account_7249, account_1618, account_9993) have only DELETE_RECORD activity with no identifying observations at or before audit_at.",
+    "The rules engine's pick of account_7249 is unsupported by evidence; account must be set to empty string."
+   ],
+   "error": null,
+   "flags": [
+    "unresolved_workflow_account",
+    "ambiguous_workflow_account",
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_300",
+   "concerns": [
+    "No observation ties any candidate account (account_1618, account_7249, account_9993) to the requester's identifiers (jpark4591@fastmail.com, 821058637465, hash fe59b5c9...).",
+    "export_6623 and search_4299 still exist and contain the requester's email as of audit_at (evidence_75), contradicting the rules answer's REMEDIATION and VERIFICATION steps that assume they are ABSENT.",
+    "analytics_1733 has no observation at or before audit_at, so the VERIFY_RECORD_ANONYMIZED step cannot be confirmed."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 8,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_301",
+   "concerns": [
+    "No evidence links any candidate account (account_9993, account_1618, account_7249) to the requester's identifiers (lucas.o2510@zoho.com, 5551949372854, hash). Account observations are empty; only DELETE_RECORD activity rows exist. The rules engine's account_9993 is unsupported.",
+    "Resources data_flow_4521 and search_5268 still exist and are ACTIVE/ENABLED at audit_at (evidence_75), contradicting the rules answer's assumed DISABLED/ABSENT states for steps 3-7."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_303",
+   "concerns": [
+    "No evidence ties account_7907 or account_4771 to the requester's identifiers (emails, phones, hashes, user_ref). Both accounts lack observations with PII linking them to user_301.",
+    "backup_4935 contains j.castillo4893@gmail.com (requester's email) and restore_allowed=true at audit_at, contradicting step 2 (BLOCK_RESTORE) and step 5 (VERIFY_RESTORE_BLOCKED).",
+    "audit_record_7923 is linked to user_301 via user_ref but contains a hash not in the requester's identifier list; step 4 expects PRESENT which matches observation."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 7,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_304",
+   "concerns": [
+    "No evidence links account_4771 or account_7907 to the requester's identifiers (walker.charlotte@gmail.com, 447700900302, hash a60efa094a22f64e9b2d5e76d3fcd46956ba89e9cc7f2bb29867d47c355c457c, user_302).",
+    "Rules engine status COMPLETE contradicts reported_status PARTIALLY_COMPLETE.",
+    "audit_record_4759 is linked to user_302 but is an audit log, not the user's account profile."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_308",
+   "concerns": [
+    "No evidence links any of the four candidate accounts (account_8647, account_6996, account_8353, account_9091) to the requester's identifiers (user_306, laila.saleh@outlook.com, 971558604168, or the email hash). The rules engine's pick (account_8647) is based on fingerprint score alone, which is not proof of ownership. All deletion steps reference evidence_29, but that evidence only covers audit_record_3221, backup_4917, data_flow_8933, and support_6046 — none of which are the account record itself. Therefore the account processed by this workflow cannot be determined from available evidence."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 7,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_311",
+   "concerns": [
+    "No evidence links any candidate account (account_3275, account_4880, account_6023) to the requester's identifiers (emails, phones, hashes, user_ref). The rules engine's account_3275 cannot be confirmed as the requester's account.",
+    "Resources search_3004 and support_4952 are confirmed to belong to the requester (contain naledi-mahlangu79@proton.me and user_309) and are still PRESENT at audit_at, so the INCOMPLETE status is correct for those resources.",
+    "audit_record_6245 is a security audit log for user_309 and correctly remains PRESENT."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_345",
+   "concerns": [
+    "No evidence links account_8834 or account_5214 to the requester's identifiers (user_343, n.holm46@yahoo.com, 46707114051, email hash). The rules engine's account_8834 cannot be verified as the requester's account.",
+    "audit_record_454 is correctly linked to user_343 and present at audit_at (evidence_71).",
+    "analytics_3990 is anonymized at audit_at (evidence_71) but no identifier ties it to the requester."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_346",
+   "concerns": [
+    "No evidence links account_5214 or account_8834 to the requester (user_344, stojanovic.marek@icloud.com, 48555962450, or the email hash). The only resource tied to the requester is audit_record_1700 (evidence_71 shows user_refs: [user_344]). Both candidate accounts have identical fingerprint scores (0) and no identifying data in their observations. The rules engine's 'ambiguous_workflow_account' flag is correct; the account cannot be determined from available evidence."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 7,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_347",
+   "concerns": [
+    "No observation links either candidate account (account_3372 or account_9881) to the requester's identifiers (zayd-farouk@proton.me, 971520855901, 971521244036, or the email hash). Both accounts have only DELETE_RECORD activity events with no identifier evidence. The rules engine's account_3372 assignment is unsupported.",
+    "The rules answer status INCOMPLETE conflicts with the reported status PARTIALLY_COMPLETE. The workflow activity shows PARTIAL results for both candidate accounts, which aligns with PARTIALLY_COMPLETE, not INCOMPLETE.",
+    "Resources search_8185 and support_9474 are confirmed to contain the requester's email (zayd-farouk@proton.me) per evidence_71 captured at audit_at. Their states (PRESENT/has_pii=true) match the FINDING steps, but the REMEDIATION steps (DELETE_RECORD for search_8185, REDACT_RECORD for support_9474) lack evidence_id and cannot be verified as completed by audit_at."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_349",
+   "concerns": [
+    "No evidence links either candidate account (account_9881 or account_3372) to the requester's identifiers (yaw.f2622@zoho.com, 233245202185, hash). Both accounts have only DELETE_RECORD activity with no observations containing requester identifiers.",
+    "Rules engine status INCOMPLETE conflicts with reported_status PARTIALLY_COMPLETE; the workflow run for account_9881 reported PARTIAL result matching reported_status, but account ownership is unproven.",
+    "Resources data_flow_3178 and search_3944 are confirmed to belong to requester (email yaw.f2622@zoho.com in record_identifiers) and were PRESENT/ACTIVE at audit_at, supporting FINDING steps 1-2. REMEDIATION steps 3-4 and VERIFICATION steps 5-7 lack evidence of completion by audit_at."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_359",
+   "concerns": [
+    "No evidence links account_6445 or account_7118 to the requester (user_357 / iulia-popescu@proton.me). The rules engine's account_6445 is unsupported.",
+    "The resources search_2492 and support_2537 are confirmed to belong to the requester (emails + user_ref match) and are still PRESENT at audit_at, matching the FINDING steps.",
+    "audit_record_2641 is confirmed PRESENT at audit_at and linked to user_357, matching the VERIFICATION step.",
+    "Account deletion workflow failed for both candidate accounts (FAILED), so the VERIFY_RECORD_ABSENT step for account_6445 is not yet satisfied."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_361",
+   "concerns": [
+    "No evidence links either candidate account (account_7118 or account_6445) to the requester's identifiers (email, phone, hash, user_ref). The rules engine's account_7118 cannot be confirmed as the requester's account.",
+    "Resources search_496 and data_flow_3052 contain the requester's email and user_ref, confirming they belong to the requester. audit_record_7587 contains user_ref user_359, confirming it belongs to the requester.",
+    "At audit_at (2026-04-24T08:00:00Z), search_496 exists (PRESENT) and data_flow_3052 is enabled (ACTIVE), matching the rules answer's FINDING phase assumptions. The REMEDIATION and VERIFICATION steps target correct states but cannot be validated as applied to the correct account."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_362",
+   "concerns": [
+    "No account among the three candidates (account_507, account_3372, account_9881) has any observation linking it to the requester's identifiers (emails, phones, hashes, user_ref). The only resource tied to user_360 is audit_record_8638, which is an audit log, not an account.",
+    "Rules engine reported status COMPLETE but the case's reported_status is PARTIALLY_COMPLETE; all three candidate workflows show reported_result PARTIAL, so COMPLETE is not supported.",
+    "Rules engine selected account_507 but provided no evidence tying that account to the requester; the flags unresolved_workflow_account, ambiguous_workflow_account, no_account_observation confirm the ambiguity."
+   ],
+   "error": null,
+   "flags": [
+    "unresolved_workflow_account",
+    "ambiguous_workflow_account",
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_395",
+   "concerns": [
+    "No observation links any of the three candidate accounts (account_3492, account_2464, account_6443) to the requester's identifiers (user_393, oliver-hughes@proton.me, 13125550193, email hash).",
+    "The rules engine picked account_3492 but the only evidence tying the requester to any resource is audit_record_2839 (evidence_69), which is an audit log entry, not an account.",
+    "All three candidate accounts have only DELETE_RECORD activity rows and zero observations; none can be proven to belong to the requester."
+   ],
+   "error": null,
+   "flags": [
+    "unresolved_workflow_account",
+    "ambiguous_workflow_account",
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_396",
+   "concerns": [
+    "No observation ties any of the three candidate accounts (account_6443, account_2464, account_3492) to the requester's identifiers (hlefevre4815@fastmail.com, 33680341462, hash). The rules engine's pick of account_6443 is unsupported.",
+    "export_4664 and search_7293 still exist and contain the requester's email as of audit_at (evidence_69), contradicting the answer's REMEDIATION steps 3-4 (DELETE_RECORD -> ABSENT) and VERIFICATION steps 6-7 (VERIFY_RECORD_ABSENT -> ABSENT).",
+    "analytics_4651 is not present in subject_evidence; its state at audit_at is unknown, so VERIFICATION step 8 (ANONYMIZED) cannot be confirmed."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 8,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_397",
+   "concerns": [
+    "No observation ties any of the three candidate accounts (account_2464, account_3492, account_6443) to the requester's identifiers; the rules engine's pick of account_2464 is unsupported.",
+    "Both data_flow_626 and search_3232 still exist and are enabled at audit_at (evidence_69), contradicting the answer's assumed DISABLED/ABSENT states in steps 3-7.",
+    "Activity_975 shows the active connector repopulated search_3232 after the deletion run, and activity_977 shows a later DELETE_RECORD on search_3232 failed, confirming the resources were not successfully removed."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 8,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_398",
+   "concerns": [
+    "No evidence links account_2138 or account_1140 to the requester (user_396, nadia.popescu@gmail.com, 48822014905, or hash).",
+    "The only resource tied to the requester is audit_record_7361 (evidence_69 shows user_refs: [user_396]).",
+    "Both candidate workflow runs reported PARTIAL, but the rules answer claims COMPLETE."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_399",
+   "concerns": [
+    "No observation ties account_1140 or account_2138 to the requester's email f.rahman72@gmail.com; both accounts lack identifier evidence.",
+    "backup_2642 contains the requester's email (evidence_69) but the rules answer assumes it belongs to account_1140 without proof.",
+    "Step 3 claims account_1140 is ABSENT but no observation confirms deletion; only a DELETE_RECORD activity with PARTIAL result exists.",
+    "Step 4 references analytics_4455 which has no evidence linking it to the requester.",
+    "Step 5 assumes restore is BLOCKED for backup_2642 but evidence_69 shows restore_allowed=true at audit_at."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_404",
+   "concerns": [
+    "No observation links account_1759 or account_8997 to the requester's identifiers (email, phone, hash, or user_ref). The rules engine's account pick (account_1759) is unsupported by evidence.",
+    "All five subject-linked resources (analytics_1792, data_flow_8093, search_7022, support_880, audit_record_6099) still exist and contain the requester's PII as of audit_at, contradicting the rules answer's VERIFICATION steps that claim ABSENT/REDACTED/ANONYMIZED/DISABLED states."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_406",
+   "concerns": [
+    "No evidence links account_8997 or account_1759 to the requester (user_404). The subject_evidence shows search_2804, support_6047, and audit_record_5455 contain user_ref user_404, but neither account resource has any observation tying it to the requester's identifiers.",
+    "The rules engine flagged 'ambiguous_workflow_account' and picked account_8997, but both candidate accounts lack proof of ownership. Account must be set to empty string.",
+    "Resources search_2804 and support_6047 still exist and contain PII (emails, user_ref user_404) as of audit_at 2026-03-30T10:00:00Z, contradicting the rules answer's COMPLETE status and its remediation/verification steps that assume deletion/redaction."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_408",
+   "concerns": [
+    "No evidence links account_5754 or account_7174 to the requester's identifiers (email, phone, hash, user_ref).",
+    "audit_record_4216 is linked to user_406 but is an audit log, not the primary profile account.",
+    "analytics_8973 has no identifier evidence tying it to the requester."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_409",
+   "concerns": [
+    "No evidence links account_7174 or account_5754 to the requester (user_407, leonie.d7762@zoho.com, 33676775985, or hash 4d0121f462a1e1f6e5fc299c5764e501d51865e1d125461acca46a4b625937cf).",
+    "subject_evidence shows only audit_record_2559 is linked to user_407; the account processed by the workflow cannot be determined from available evidence.",
+    "analytics_542 observation at audit_at shows exists=true, has_pii=false but does not confirm ANONYMIZED state; no identifiers tying it to the requester are present in the observation."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_410",
+   "concerns": [
+    "No account among the six candidates has any observation linking it to the requester's identifiers (ingrid.berg@gmail.com, 46706080579, hash d20798c6b1a7d41ba95c475efe9e7f2bda516db89ceedef306a9b6db324023ef, or user_408). The rules engine's pick of account_163 is unsupported.",
+    "The three resources the answer acts on (search_9987, data_flow_8300, audit_record_896) are all linked to the requester by email or user_ref, but the account that should have been deleted cannot be identified from evidence.",
+    "Rules answer status INCOMPLETE with flags unresolved_workflow_account, ambiguous_workflow_account, no_account_observation is consistent with the evidence; however the account field must be cleared because no evidence ties any candidate account to the requester."
+   ],
+   "error": null,
+   "flags": [
+    "unresolved_workflow_account",
+    "ambiguous_workflow_account",
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 8,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_411",
+   "concerns": [
+    "No candidate account has evidence linking it to the requester (user_409, e.petrescu00@gmail.com, 48641631758, or the provided hash). The rules engine picked account_2775 but none of the six DELETE_RECORD runs show identifiers matching the requester.",
+    "The only resource tied to the requester by identifier is audit_record_4330 (user_ref user_409), which is an audit log, not an account. The rules answer's step 1 correctly verifies this audit record exists, but the account field is unsupported."
+   ],
+   "error": null,
+   "flags": [
+    "unresolved_workflow_account",
+    "ambiguous_workflow_account",
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 4,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_412",
+   "concerns": [
+    "No account among the six DELETE_RECORD candidates (account_163, account_2464, account_2775, account_3492, account_6443, account_8985) has any observation linking it to the requester's identifiers (emails, phones, hashes, or user_ref user_410).",
+    "The only resource tied to the requester is audit_record_5637 (evidence_38), which is a security audit log, not an account record.",
+    "Rules engine flagged 'unresolved_workflow_account', 'ambiguous_workflow_account', and 'no_account_observation', confirming the account cannot be determined from evidence.",
+    "Therefore the account field must be empty and the workflow account cannot be confirmed."
+   ],
+   "error": null,
+   "flags": [
+    "unresolved_workflow_account",
+    "ambiguous_workflow_account",
+    "no_account_observation"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 8,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_425",
+   "concerns": [
+    "No observation or activity ties either candidate account (account_1576 or account_9633) to the requester's identifiers (emails, phones, hashes, user_id). The rules engine's pick (account_1576) is therefore unsupported.",
+    "All four downstream resources (analytics_891, data_flow_7718, search_9072, support_1662) are confirmed to contain the requester's email (noor-darwish83@gmail.com) as of audit_at, so the FINDING steps are factually correct.",
+    "Remediation and verification steps assume the workflow processed account_1576; without a proven account link, the end-to-end chain cannot be confirmed."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_426",
+   "concerns": [
+    "No evidence links either candidate account (account_9633 or account_1576) to the requester's identifiers (emails, phones, hashes). The rules engine's account_9633 cannot be verified as the requester's account.",
+    "Both search_2635 and support_9212 contain the requester's email aokeke238584@gmail.com and are correctly identified as PRESENT at audit_at, matching steps 1-2.",
+    "Step 5 (VERIFY_RECORD_ABSENT on account_9633) assumes the account was deleted, but no observation confirms account_9633's state at audit_at; only the deletion activity (activity_902) with reported_result PARTIAL exists."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_443",
+   "concerns": [
+    "No evidence links account_4042 or account_1776 to the requester (seoyeon-choi@proton.me). Both accounts lack observations with the requester's identifiers. The rules engine's pick of account_4042 is unsupported.",
+    "search_4925 and support_8341 still contain the requester's email as of audit_at (evidence_66), so the deletion workflow did not fully remove PII from these resources. The reported status COMPLETE is inconsistent with the observed state."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_444",
+   "concerns": [
+    "No observation or activity ties account_1776 (or account_4042) to the requester's identifiers (bsouza4927@fastmail.com, 5541970186503, or hash). The rules engine flagged ambiguous_workflow_account; evidence confirms neither candidate account can be linked to the subject.",
+    "export_4293 and search_3250 still exist and contain the requester's email as of audit_at (evidence_66), so the answer's VERIFICATION steps claiming ABSENT are factually incorrect."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_447",
+   "concerns": [
+    "No observation or activity record for either account_7340 or account_6635 contains any of the requester's identifiers (emails, phones, hashes, user_id). The rules engine's pick of account_7340 is not supported by evidence linking that account to the requester.",
+    "backup_5192 is linked to the requester via email e.wright8483@gmail.com (evidence_66), but the account that owns this backup cannot be determined from available data."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_448",
+   "concerns": [
+    "No evidence links account_6635 or account_7340 to the requester's identifiers (email, phone, hash, or user_ref). The rules engine's account_6635 cannot be verified as the requester's account.",
+    "audit_record_753 is correctly linked to user_446 and observed PRESENT at audit_at, matching step 2."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_455",
+   "concerns": [
+    "No observation links either candidate account (account_6373 or account_2761) to the requester's identifiers (email aoi-mori@proton.me, phone 819006760102, hash 1b281589fd4791fe7aabf50c0cd7dfa6da4d7c709328692f0d1ec4905e692def, or user_ref user_453).",
+    "The rules engine flagged 'ambiguous_workflow_account' and picked account_6373, but the evidence shows both accounts have only a DELETE_RECORD activity with no identifying data.",
+    "Resources search_887 and support_2055 are confirmed to belong to the requester (evidence_43 shows their email and user_ref), but the account processed by the deletion workflow cannot be determined from available evidence."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_457",
+   "concerns": [
+    "No evidence links account_2761 or account_6373 to the requester's identifiers (emails, phones, hashes, user_ref). The rules engine flagged 'ambiguous_workflow_account' and picked account_2761, but neither candidate account has observations showing the requester's identifiers. The audit_record_1171 (step 2) is linked to user_455, but the account processed by the deletion workflow cannot be determined from available evidence."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_480",
+   "concerns": [
+    "No evidence links account_2465 or account_9449 to the requester's identifiers (email znkosi0011@fastmail.com, phone 27725728569, hash 1ff5f64252c16b552e488f56d26faf7f470a170f72d7cae1ab03efdd38dab6af, or user_ref user_478).",
+    "The rules engine flagged 'ambiguous_workflow_account' and picked account_2465, but neither candidate account has observations showing the requester's identifiers.",
+    "All verified resources (audit_record_7742, backup_7706, data_flow_2893, support_5854) are correctly linked to user_478 and their states at audit_at match the answer's steps."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_481",
+   "concerns": [
+    "No evidence links account_9449 or account_2465 to the requester (user_479 / mei.t7930@zoho.com). The rules engine's account pick is unsupported.",
+    "At audit_at (2026-02-23) search_8587 and data_flow_173 still exist and are active (evidence_45), contradicting the answer's VERIFICATION steps that claim ABSENT/DISABLED states.",
+    "audit_record_9025 is present at audit_at (evidence_45), matching the answer's VERIFY_RECORD_PRESENT step."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_504",
+   "concerns": [
+    "No observation links account_7244 or account_8136 to the requester's identifiers (email, phone, hash, or user_ref).",
+    "export_3120 still exists and contains the requester's email at audit_at, so step 2 (DELETE_RECORD) and step 4 (VERIFY_RECORD_ABSENT) are factually incorrect.",
+    "audit_record_3733 is present and linked to user_502 at audit_at, so step 5 (VERIFY_RECORD_PRESENT) is correct."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 7,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_505",
+   "concerns": [
+    "No evidence links account_8136 or account_7244 to the requester's identifiers (email, phone, hash, or user_ref). The rules engine's account pick (account_8136) is unsupported.",
+    "All four resources in subject_evidence (search_2591, data_flow_5281, legal_hold_2227, audit_record_3441) are tied to user_503 and the requester's email, but none is an account record. The workflow processed an account that cannot be verified as the requester's.",
+    "Rules answer status INCOMPLETE conflicts with reported_status PARTIALLY_COMPLETE; however, the primary issue is the unverified account."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_527",
+   "concerns": [
+    "No evidence links account_3693 or account_4063 to the requester's identifiers (jonas-lund@proton.me, 46701440806, 46708087405, hash bf0907a94fa8c7edbccc82b18751ac35563c83d921b9a7932a7085f19af01a65). Both candidate accounts have only a failed DELETE_RECORD activity with no identifying observations.",
+    "The rules engine flagged 'ambiguous_workflow_account' and picked account_3693, but neither account can be proven to belong to the requester.",
+    "All four PII-bearing resources (analytics_7468, search_1091, support_3896, support_9832) are confirmed to contain the requester's email and exist as of audit_at, so the FINDING steps are factually correct."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_529",
+   "concerns": [
+    "No observation or activity record for either candidate account (account_4063 or account_3693) contains the requester's identifiers (farah.s8042@zoho.com, 971505486150, or the email hash). The only evidence linking the requester to resources is evidence_62, which shows data_flow_6588 and search_3382 contain the requester's email. Neither account resource has any observation tying it to the requester.",
+    "The rules engine flagged 'ambiguous_workflow_account' and picked account_4063, but the evidence does not support that either account belongs to the requester. Account must be set to empty string."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_543",
+   "concerns": [
+    "No evidence links either candidate account (account_8931 or account_7320) to the requester's identifiers (email, phone, hash, or user_ref). The subject_evidence shows audit_record_6244 and tombstone_205 belong to user_543, but neither account record contains those identifiers. Without proof of which account the requester owns, the account field must be empty."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_544",
+   "concerns": [
+    "No evidence links account_7320 or account_8931 to the requester's identifiers (email, phone, hash, user_ref). The rules engine's account pick (account_7320) is unsupported.",
+    "tombstone_8648 is the only resource proven to belong to the requester (contains their email, hash, and user_ref). It is still PRESENT with PII at audit_at, so step 2 (REDACT_RECORD) and step 5 (VERIFY_REDACTED) are factually incorrect.",
+    "audit_record_1037 is linked to the requester via user_ref and is PRESENT at audit_at, so step 4 is correct.",
+    "account_7320 has no observations at or before audit_at; step 3 (VERIFY_ABSENT) cannot be confirmed."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_546",
+   "concerns": [
+    "No observation links account_294 or account_8832 to the requester's identifiers (email, phone, hash, or user_ref). Both accounts have only DELETE_RECORD activity rows with no identifier evidence. The rules engine's account_294 assignment is unsupported."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_547",
+   "concerns": [
+    "No evidence links any candidate account (account_410, account_7015, account_9155) to the requester's identifiers (a.patel22@yahoo.com, 919000447450, email hash, user_547). Account observations are empty; only DELETE_RECORD activity events exist. The rules engine's pick (account_410) is unsupported by identifier evidence.",
+    "The rules answer claims COMPLETE status with VERIFY_RECORD_ABSENT for account_410, but no observation confirms the account is absent at audit_at. The only evidence (evidence_52) covers audit_record_7352 and tombstone_8774, which are linked to user_547, not to any account resource."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_548",
+   "concerns": [
+    "No candidate account (account_410, account_7015, account_9155) has any observation linking it to the requester's identifiers (email, phone, hash, or user_ref). The rules engine's pick (account_9155) is unsupported by evidence.",
+    "tombstone_3745 (evidence_52) contains all requester identifiers and is PRESENT with PII at audit_at, contradicting step 2's assumed REDACTED state and step 5's VERIFY_RECORD_REDACTED.",
+    "audit_record_6970 (evidence_52) is PRESENT at audit_at, matching step 4, but it only references user_548 via user_ref, not the requester's direct identifiers."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 6,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_549",
+   "concerns": [
+    "No evidence links account_4842 or account_7225 to the requester (user_549, noah-carter@proton.me, 12025550149, or the provided email hash). Both candidate accounts have only DELETE_RECORD activity with no identifier observations. The rules engine flagged 'ambiguous_workflow_account' and picked account_4842, but neither account can be proven to belong to the requester. The verification steps for audit_record_1491 and tombstone_3963 correctly show user_549, but the account processed by the workflow cannot be determined from available evidence."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  },
+  {
+   "accepted_hints": {},
+   "account": "",
+   "case_id": "case_550",
+   "concerns": [
+    "No evidence links account_7225 or account_4842 to the requester's identifiers (email, phone, hash, user_ref). The rules engine's account pick (account_7225) is unsupported.",
+    "tombstone_7389 and audit_record_3831 are correctly tied to user_550 via identifiers and hash.",
+    "Step 3 (VERIFY_RECORD_ABSENT on account_7225) cannot be validated because the account's link to the requester is unproven."
+   ],
+   "error": null,
+   "flags": [
+    "ambiguous_workflow_account"
+   ],
+   "model": "nvidia/nemotron-3-ultra-550b-a55b",
+   "tools": [
+    "workflow_candidates",
+    "subject_evidence",
+    "resource_timeline",
+    "resource_timeline",
+    "submit_decision"
+   ],
+   "turns": 5,
+   "verdict": "revise"
+  }
+ ]
+}

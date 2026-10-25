@@ -1,0 +1,14 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "message": {
+  "content": "{\"results\":[{\"id\":1,\"label\":\"DELETION\",\"reason\":\"Account and all personal data requested for removal\"},{\"id\":2,\"label\":\"DELETION\",\"reason\":\"Account and identity document to be erased\"},{\"id\":3,\"label\":\"DELETION\",\"reason\":\"Full account closure and integration shutdown requested\"},{\"id\":4,\"label\":\"DELETION\",\"reason\":\"Remove records under both emails and disable integrations\"},{\"id\":5,\"label\":\"DELETION\",\"reason\":\"Verify no data tied to old email remains\"},{\"id\":6,\"label\":\"DELETION\",\"reason\":\"Permanent deletion of all linked information requested\"},{\"id\":7,\"label\":\"NON_DELETION\",\"reason\":\"Only data inquiry, no erasure requested\"},{\"id\":8,\"label\":\"DELETION\",\"reason\":\"Check and complete deletion after error\"},{\"id\":9,\"label\":\"DELETION\",\"reason\":\"Remove remaining profile copies after confirmation\"},{\"id\":10,\"label\":\"DELETION\",\"reason\":\"Inspect and confirm removal of account and analytics\"},{\"id\":11,\"label\":\"NON_DELETION\",\"reason\":\"Opt‑out of marketing only, account kept\"},{\"id\":12,\"label\":\"DELETION\",\"reason\":\"Delete name and contact details, keep reference if needed\"},{\"id\":13,\"label\":\"NON_DELETION\",\"reason\":\"Update phone number, account remains\"},{\"id\":14,\"label\":\"NON_DELETION\",\"reason\":\"Password reset, no deletion\"},{\"id\":15,\"label\":\"DELETION\",\"reason\":\"Remove account and all linked identifiers\"}]}",
+  "reasoning_content": "We need to label each. Let's go.\n\n1: deletion. 2: deletion. 3: deletion. 4: deletion. 5: deletion. 6: deletion. 7: NON_DELETION. 8: deletion. 9: deletion. 10: deletion. 11: NON_DELETION. 12: deletion. 13: NON_DELETION. 14: NON_DELETION. 15: deletion.\n\nProvide reasons short."
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 856,
+  "total_tokens": 1278,
+  "completion_tokens": 422,
+  "prompt_tokens_details": null
+ }
+}

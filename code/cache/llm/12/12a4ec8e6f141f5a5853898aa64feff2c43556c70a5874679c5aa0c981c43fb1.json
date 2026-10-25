@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n\n",
+  "tool_calls": [
+   {
+    "id": "call-d1b824bf-76d4-4f43-8938-d9e12e5240fc",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account\":\"\",\"account_evidence\":[],\"verdict\":\"revise\",\"concerns\":[\"No evidence links any of the three candidate accounts (account_7177, account_2352, account_731) to the requester's identifiers (sofia.lopez@gmail.com, 34706601698, hash). The rules engine's pick of account_7177 is unsupported.\",\"Resources search_3144 and data_flow_179 are confirmed to belong to the requester (evidence_76 shows their email in record_identifiers) and were still PRESENT/ACTIVE at audit_at, so the INCOMPLETE status is correct for those resources.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 3054,
+  "completion_tokens": 200,
+  "total_tokens": 3254
+ }
+}

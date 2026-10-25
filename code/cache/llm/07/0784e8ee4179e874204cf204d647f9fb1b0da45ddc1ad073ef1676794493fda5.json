@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\"results\": [{\"id\": 1, \"label\": \"DELETION\", \"reason\": \"Full account deletion requested with archive and search results\"}, {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"Account and identity document deletion requested\"}, {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"Complete account closure to stop data flows\"}, {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"Remove records under both emails and switch off integrations\"}, {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"Check for remnants tied to old email address\"}, {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"Permanent deletion including linked identifiers\"}, {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"Check for remaining data and complete prior deletion\"}, {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"Remove remaining profile copy after prior deletion confirmed\"}, {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"Inspect systems and confirm removal of account and analytics\"}, {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"Remove name and contact details, keep internal reference\"}, {\"id\": 11, \"label\": \"DELETION\", \"reason\": \"Remove account and personal information linked to identifiers\"}, {\"id\": 12, \"label\": \"NON_DELETION\", \"reason\": \"Verification request only, no erasure asked for\"}, {\"id\": 13, \"label\": \"DELETION\", \"reason\": \"Check latest state and confirm profile is gone\"}, {\"id\": 14, \"label\": \"DELETION\", \"reason\": \"Handle traces and disable synchronization\"}, {\"id\": 15, \"label\": \"NON_DELETION\", \"reason\": \"Remove profile but keep conversation for other customer\"}]}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 871,
+  "completion_tokens": 419,
+  "total_tokens": 1290,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

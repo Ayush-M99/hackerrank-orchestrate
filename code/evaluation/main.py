@@ -2,6 +2,7 @@
 
     python3 code/evaluation/main.py                       # run engine on samples, score, print diffs
     python3 code/evaluation/main.py --quiet               # summary only
+    python3 code/evaluation/main.py --agent               # same, with the LLM agent layer
     python3 code/evaluation/main.py --pred P.csv --gold G.csv
 
 Metrics
@@ -101,12 +102,13 @@ def main() -> None:
     ap.add_argument("--pred")
     ap.add_argument("--gold", default=str(DATASET_DIR / "sample_output.csv"))
     ap.add_argument("--quiet", action="store_true")
+    ap.add_argument("--agent", action="store_true", help="run the LLM agent layer on the samples")
     args = ap.parse_args()
     pred_path = args.pred
     if not pred_path:
         import main as cli  # code/main.py
         pred_path = str(CODE_DIR / "cache" / "sample_predictions.csv")
-        cli.run("sample_deletion_requests.csv", Path(pred_path), DATASET_DIR)
+        cli.run("sample_deletion_requests.csv", Path(pred_path), DATASET_DIR, use_llm=args.agent)
     gold = read(Path(args.gold))
     print_report(score(read(Path(pred_path)), gold), show_diffs=not args.quiet)
     excluded = {"case_18", "case_20"}  # organizer: these two samples can be ignored (records in no file)

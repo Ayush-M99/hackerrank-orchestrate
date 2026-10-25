@@ -1,0 +1,12 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "{\"results\": [{\"id\": 1, \"label\": \"DELETION\", \"reason\": \"Delete account, archive, search results\"}, {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"Delete account and identity document\"}, {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"Close account completely, stop data sharing\"}, {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"Remove records under both emails, disable integrations\"}, {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"Verify deletion of old email data\"}, {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"Permanent deletion including all identifiers\"}, {\"id\": 7, \"label\": \"NON_DELETION\", \"reason\": \"Information request, explicitly not erasure\"}, {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"Check remaining data, complete deletion\"}, {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"Remove remaining profile copies after deletion\"}, {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"Inspect systems, verify account and analytics removal\"}, {\"id\": 11, \"label\": \"NON_DELETION\", \"reason\": \"Marketing opt-out only, keep account active\"}, {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"Remove name and contact details, keep reference\"}, {\"id\": 13, \"label\": \"NON_DELETION\", \"reason\": \"Update mobile number, keep account active\"}, {\"id\": 14, \"label\": \"NON_DELETION\", \"reason\": \"Login reset help, explicitly not close account\"}, {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"Remove account and linked personal information\"}]}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 829,
+  "completion_tokens": 408,
+  "total_tokens": 1237
+ }
+}

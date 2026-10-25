@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\"results\": [{\"id\": 1, \"label\": \"DELETION\", \"reason\": \"explicit permanent account-deletion request\"}, {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"explicit account-deletion request\"}, {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"explicit permanent account-deletion request\"}, {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"explicit permanent account-deletion request\"}, {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"explicit permanent account-deletion request\"}, {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"explicit account-deletion request\"}, {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"explicit account-deletion request\"}, {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"explicit erase account request\"}, {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"explicit permanent account-deletion request\"}, {\"id\": 10, \"label\": \"NON_DELETION\", \"reason\": \"requests deletion but asks to be contacted for verification\"}, {\"id\": 11, \"label\": \"DELETION\", \"reason\": \"explicit close account + deletion request\"}, {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"explicit close account + deletion request\"}, {\"id\": 13, \"label\": \"DELETION\", \"reason\": \"explicit close account + deletion request\"}, {\"id\": 14, \"label\": \"DELETION\", \"reason\": \"explicit close account + deletion request\"}, {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"explicit permanent account-deletion request\"}]}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 915,
+  "completion_tokens": 401,
+  "total_tokens": 1316,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

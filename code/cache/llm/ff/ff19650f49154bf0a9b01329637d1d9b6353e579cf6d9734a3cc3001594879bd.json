@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n\n",
+  "tool_calls": [
+   {
+    "id": "call-96f89fec-cf0f-47d7-8d02-75d45972358d",
+    "type": "function",
+    "function": {
+     "name": "resource_timeline",
+     "arguments": "{\"resource_id\":\"audit_record_003\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 1566,
+  "completion_tokens": 34,
+  "total_tokens": 1600
+ }
+}

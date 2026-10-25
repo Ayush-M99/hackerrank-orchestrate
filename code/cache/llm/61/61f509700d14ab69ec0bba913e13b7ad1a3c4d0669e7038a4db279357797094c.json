@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\"results\": [{\"id\": 1, \"label\": \"NON_DELETION\", \"reason\": \"request to change email, not erase data\"}, {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"remove personal details from deleted-account record\"}, {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"audit prior deletion confirmation\"}, {\"id\": 4, \"label\": \"NON_DELETION\", \"reason\": \"request download export, keep account\"}, {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"erase account and copies within scope\"}, {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"investigate and finish deletion\"}, {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"verify profile gone, limit retained data\"}, {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"close account permanently, restrict backups\"}, {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"permanently delete account, confirm review\"}, {\"id\": 10, \"label\": \"NON_DELETION\", \"reason\": \"marketing opt-out only, keep account\"}, {\"id\": 11, \"label\": \"NON_DELETION\", \"reason\": \"correct misspelling, no erasure\"}, {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"remove search result in addition to gone page\"}]}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 702,
+  "completion_tokens": 326,
+  "total_tokens": 1028,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

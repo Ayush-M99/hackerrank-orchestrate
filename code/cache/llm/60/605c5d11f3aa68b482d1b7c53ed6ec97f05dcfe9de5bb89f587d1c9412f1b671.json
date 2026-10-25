@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-cc756415-09cd-48d2-ac3a-a778a2ff3bdf",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account\":\"\",\"account_evidence\":[],\"verdict\":\"revise\",\"concerns\":[\"No observation for account_7942 or account_3601 contains any of the requester's identifiers (emails, phones, hashes, user_ref). The rules engine flagged 'ambiguous_workflow_account' and the fingerprint scores are 0 for both candidates. Without evidence linking either account to the requester, the account processed by this request cannot be determined.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2376,
+  "completion_tokens": 138,
+  "total_tokens": 2514
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-6858f236-27c8-4ea6-b808-d43d06194d62",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account_evidence\":[],\"account\":\"\",\"concerns\":[\"No evidence links account_5678 or account_3685 to the requester's identifiers (email, phone, hash, user_ref). The rules engine's account pick (account_5678) is unsupported.\",\"backup_6407 contains the requester's email (k.mthembu24@gmail.com) and is ACTIVE with restore_allowed=true at audit_at, contradicting step 5's claim that it is BLOCKED.\",\"audit_record_3578 contains user_ref=user_205 and is PRESENT at audit_at, matching step 4.\"],\"verdict\":\"revise\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2713,
+  "completion_tokens": 191,
+  "total_tokens": 2904
+ }
+}

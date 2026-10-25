@@ -1,0 +1,19 @@
+{
+ "model": "minimaxai/minimax-m3.1-flash",
+ "message": {
+  "content": "{\"results\":[{\"id\":1,\"label\":\"NON_DELETION\",\"reason\":\"Updating email while continuing service; no erasure requested.\"},{\"id\":2,\"label\":\"DELETION\",\"reason\":\"Requests removal of remaining personal details from retained record.\"},{\"id\":3,\"label\":\"DELETION\",\"reason\":\"Audits and confirms prior account deletion.\"},{\"id\":4,\"label\":\"NON_DELETION\",\"reason\":\"Requests data download while explicitly retaining account.\"},{\"id\":5,\"label\":\"DELETION\",\"reason\":\"Requests account erasure and removal of covered copies.\"},{\"id\":6,\"label\":\"DELETION\",\"reason\":\"Requests investigation and completion of prior deletion.\"},{\"id\":7,\"label\":\"DELETION\",\"reason\":\"Requests verification of prior deletion and limited retention.\"},{\"id\":8,\"label\":\"DELETION\",\"reason\":\"Requests permanent account closure with restricted backup retention.\"},{\"id\":9,\"label\":\"DELETION\",\"reason\":\"Requests permanent account deletion and confirmation of review.\"},{\"id\":10,\"label\":\"NON_DELETION\",\"reason\":\"Marketing opt-out only; explicitly retains account and history.\"},{\"id\":11,\"label\":\"NON_DELETION\",\"reason\":\"Requests surname correction without removing records.\"},{\"id\":12,\"label\":\"DELETION\",\"reason\":\"Requests removal of remaining personal data from search results.\"}]}",
+  "reasoning_content": "We need answer JSON only, classify 12. Need ensure reasons max 12 words. Let's inspect.\n\n1 change email continue using = NON_DELETION.\n2 account gone but internal deleted-account record personal details, keep only reference needed retained records remove rest = deletion specific copies = DELETION.\n3 audit deletion confirmation fully removed = DELETION.\n4 download info keep account = NON_DELETION.\n5 erase account copies = DELETION.\n6 told deletion complete but account/search result found investigate finish = DELETION.\n7 deleted account verify profile gone retained security limited = DELETION.\n8 close permanently retain backups required but not restore profile = DELETION.\n9 permanently delete account, treatment records, confirm review = DELETION.\n10 stop promo, keep account/order history explicitly not deletion = NON_DELETION.\n11 correct surname without removing records = NON_DELETION.\n12 account page gone old profile search remove search result = DELETION.\n\nNeed JSON valid. Reasons &lt;=12 words. Could use:\n1 \"Updating email while continuing service; no erasure requested.\" 8\n2 \"Requests removal of remaining personal details from retained record.\" 9\n3 \"Audits and confirms prior account deletion.\" 6\n4 \"Requests data download while explicitly retaining account.\" 7\n5 \"Requests account erasure and removal of covered copies.\" 9\n6 \"Requests investigation and completion of prior deletion.\" 7\n7 \"Requests verification of prior deletion and limited retention.\" 8\n8 \"Requests permanent account closure with restricted backup retention.\" 8\n9 \"Requests permanent account deletion and confirmation of review.\" 9\n10 \"Marketing opt-out only; explicitly retains account and history.\" 8\n11 \"Requests surname correction without removing records.\" 6\n12 \"Requests removal of remaining personal data from search results.\" 9\n\nNeed only JSON."
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 835,
+  "completion_tokens": 667,
+  "total_tokens": 1502,
+  "prompt_tokens_details": {
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 382
+  }
+ }
+}

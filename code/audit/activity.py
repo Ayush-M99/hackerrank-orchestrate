@@ -93,6 +93,7 @@ class WorkflowMatcher:
             self.candidates[r["case_id"]] = compatible or {a.resource_id for a in free}
         self.run_time = run_time
         self._propagate()
+        self.initial = {c: set(v) for c, v in self.candidates.items()}  # before any tie-breaking
         self.ambiguous = {c for c, cands in self.candidates.items() if len(cands) > 1}
         self.tie_breaks: dict[str, dict] = {}
 

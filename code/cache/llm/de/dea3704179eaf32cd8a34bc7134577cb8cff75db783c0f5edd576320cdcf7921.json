@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-0f2030d3-d94a-4aa8-aa0f-e8d115222022",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account\":\"\",\"account_evidence\":[],\"verdict\":\"revise\",\"concerns\":[\"No observation links account_2900 or account_5572 to the requester's identifiers (emails, phones, hashes, user reference).\",\"Both candidate accounts have only DELETE_RECORD activity with PARTIAL result; no evidence proves which account belongs to the requester.\",\"Rules engine flagged ambiguous_workflow_account; investigation confirms ambiguity cannot be resolved from available evidence.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2847,
+  "completion_tokens": 141,
+  "total_tokens": 2988
+ }
+}

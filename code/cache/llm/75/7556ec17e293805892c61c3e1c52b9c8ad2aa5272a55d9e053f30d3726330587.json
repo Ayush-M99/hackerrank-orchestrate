@@ -1,0 +1,12 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "{\"results\": [{\"id\": 1, \"label\": \"DELETION\", \"reason\": \"Requests account deletion and linked data removal\"}, {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"Requests deletion process for account\"}, {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"Requests account removal and personal information deletion\"}, {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"Requests account closure and personal data deletion\"}]}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 497,
+  "completion_tokens": 108,
+  "total_tokens": 605
+ }
+}

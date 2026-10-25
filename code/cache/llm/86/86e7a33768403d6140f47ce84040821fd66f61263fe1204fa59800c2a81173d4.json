@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\n  \"results\": [\n    {\"id\": 1, \"label\": \"DELETION\", \"reason\": \"explicit permanent account deletion request\"},\n    {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"requesting account deletion by email\"},\n    {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"request to close account and delete personal data\"},\n    {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"request to begin deletion process for account\"},\n    {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"request to delete account and personal data\"},\n    {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"requesting deletion with retention requirements\"},\n    {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"account to be permanently deleted\"},\n    {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"request to erase account and personal information\"},\n    {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"asking to remove account and linked personal info\"},\n    {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"request to close account and process deletion\"},\n    {\"id\": 11, \"label\": \"DELETION\", \"reason\": \"request to delete account and personal data\"},\n    {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"request to delete account with normal review\"},\n    {\"id\": 13, \"label\": \"DELETION\", \"reason\": \"request to close account and delete personal data\"},\n    {\"id\": 14, \"label\": \"DELETION\", \"reason\": \"requesting deletion across covered systems\"},\n    {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"permanent account-deletion request processing\"}\n  ]\n}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 939,
+  "completion_tokens": 419,
+  "total_tokens": 1358,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

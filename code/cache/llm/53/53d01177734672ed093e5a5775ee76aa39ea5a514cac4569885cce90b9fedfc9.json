@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-e78a986c-7715-4c8e-a363-07c94235edd0",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"concerns\":[\"No evidence links account_5661 or account_631 to the requester (user_58, anowak4031@fastmail.com, 48650587067, or hash f90b5f2ed612006bf858475a3f2c3ba667362b8fc7f8264ffd90c1d8b2b1e790).\",\"subject_evidence shows only audit_record_629 (user_ref user_58) but no account record with requester identifiers.\",\"Both candidate accounts have only DELETE_RECORD activity; no observations with identifiers exist at or before audit_at.\"],\"verdict\":\"revise\",\"account\":\"\",\"account_evidence\":[]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2338,
+  "completion_tokens": 225,
+  "total_tokens": 2563
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n\n",
+  "tool_calls": [
+   {
+    "id": "call-976d5719-1e50-49ad-8f48-f064bb36218b",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account\":\"\",\"concerns\":[\"No observation links any of the three candidate accounts (account_3492, account_2464, account_6443) to the requester's identifiers (user_393, oliver-hughes@proton.me, 13125550193, email hash).\",\"The rules engine picked account_3492 but the only evidence tying the requester to any resource is audit_record_2839 (evidence_69), which is an audit log entry, not an account.\",\"All three candidate accounts have only DELETE_RECORD activity rows and zero observations; none can be proven to belong to the requester.\"],\"verdict\":\"revise\",\"account_evidence\":[]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2534,
+  "completion_tokens": 206,
+  "total_tokens": 2740
+ }
+}

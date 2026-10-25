@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n\n",
+  "tool_calls": [
+   {
+    "id": "call-80b741e6-8570-47e0-b023-c9cf2b8d48f2",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account\":\"\",\"account_evidence\":[],\"verdict\":\"revise\",\"concerns\":[\"No evidence links account_2154 (or account_1992) to the requester's identifiers (email, phone, hash, user_ref). The rules engine's account assignment is unsupported.\",\"Step 1 claims account_2154 is ABSENT at audit_at, but resource_timeline shows no observation confirming absence; only a FAILED deletion activity exists.\",\"Step 3 claims analytics_8425 is ANONYMIZED, but the latest observation (evidence_15) shows exists=true, has_pii=false — not an anonymized state.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2803,
+  "completion_tokens": 186,
+  "total_tokens": 2989
+ }
+}

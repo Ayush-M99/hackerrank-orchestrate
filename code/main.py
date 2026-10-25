@@ -1,7 +1,12 @@
-"""Ghost Data Still Exists — deletion-audit agent (fully offline).
+"""Ghost Data Still Exists — deletion-audit agent.
+
+Rules engine + LLM agent layer (NVIDIA build hosted models). The agent labels request intent and
+investigates uncertain cases through read-only engine tools; the engine builds every step.
+LLM answers are cached in code/cache/llm, so a rerun without network reproduces the same output.
 
 Usage (from the repository root):
-    python3 code/main.py                       # audit dataset/deletion_requests.csv -> output.csv
+    python3 code/main.py                       # agent run: dataset/deletion_requests.csv -> output.csv
+    python3 code/main.py --no-llm              # rules engine only (no model calls)
     python3 code/main.py --requests sample_deletion_requests.csv --out /tmp/sample_pred.csv
     python3 code/main.py --inspect someone@example.com --at 2026-09-15T12:00:00Z
     python3 code/main.py --fresh-ocr           # ignore cached OCR and re-read every screenshot
@@ -27,11 +32,29 @@ from audit.loaders import load_requests  # noqa: E402
 USAGE_PATH = CACHE_DIR / "usage.json"
 
 
-def run(requests_file: str, out_path: Path, dataset_dir: Path, verbose: bool = False) -> list:
+AGENT_RUN_PATH = CACHE_DIR / "agent_run.json"
+
+
+def run(requests_file: str, out_path: Path, dataset_dir: Path, verbose: bool = False,
+        use_llm: bool = False, workers: int = 4) -> list:
     start = time.perf_counter()
     requests = sorted(load_requests(requests_file, dataset_dir), key=lambda r: case_sort_key(r["case_id"]))
     engine = AuditEngine(dataset_dir, verbose=verbose, requests=requests)
-    results = [engine.audit(r) for r in requests]
+    agent_info = {}
+    if use_llm:
+        from agent.llm import LEDGER, NvidiaClient, api_reachable
+        from agent.orchestrator import dump, run_agent
+        online = api_reachable()
+        if not online:
+            print("[agent] NVIDIA API not reachable: using cached model answers only", file=sys.stderr)
+        results, review = run_agent(engine, requests, NvidiaClient(offline=not online), workers=workers,
+                                    log=lambda m: print(m, file=sys.stderr))
+        agent_info = {"llm": LEDGER.as_dict(), "online": online,
+                      "routed_cases": len(review["investigations"]), "hinted_cases": len(review["hints"])}
+        if requests_file == "deletion_requests.csv":
+            dump(AGENT_RUN_PATH, review)
+    else:
+        results = [engine.audit(r) for r in requests]
     with open(out_path, "w", newline="", encoding="utf-8") as fh:
         w = csv.writer(fh)
         w.writerow(["case_id", "deletion_status", "steps_json"])
@@ -44,7 +67,12 @@ def run(requests_file: str, out_path: Path, dataset_dir: Path, verbose: bool = F
             flags[f] = flags.get(f, 0) + 1
     usage = {
         "requests_file": requests_file, "requests": len(results), "seconds_total": round(elapsed, 2),
-        "llm_api_calls": 0, "llm_input_tokens": 0, "llm_output_tokens": 0, "estimated_cost_usd": 0.0,
+        "mode": "agent" if use_llm else "rules-only",
+        "llm_api_calls": agent_info.get("llm", {}).get("total", {}).get("calls", 0),
+        "llm_input_tokens": agent_info.get("llm", {}).get("total", {}).get("input_tokens", 0),
+        "llm_output_tokens": agent_info.get("llm", {}).get("total", {}).get("output_tokens", 0),
+        "estimated_cost_usd": 0.0,  # NVIDIA build free endpoints; list-price equivalents in usage_report.md
+        "agent": agent_info,
         "ocr": {k: round(v, 2) if isinstance(v, float) else v for k, v in OCR_STATS.items()},
         "pdf": dict(PDF_STATS),
         "observations": len(engine.observations), "flags": flags,
@@ -87,6 +115,8 @@ def main() -> None:
     p.add_argument("--inspect", metavar="EMAIL")
     p.add_argument("--at", default="9999-12-31T23:59:59Z", help="audit time for --inspect")
     p.add_argument("--fresh-ocr", action="store_true", help="delete cached OCR before running")
+    p.add_argument("--no-llm", action="store_true", help="rules engine only, no model calls")
+    p.add_argument("--workers", type=int, default=4, help="parallel agent investigations")
     p.add_argument("-v", "--verbose", action="store_true")
     args = p.parse_args()
     if args.fresh_ocr and OCR_CACHE.exists():
@@ -94,7 +124,8 @@ def main() -> None:
     if args.inspect:
         inspect(args.inspect, args.at, Path(args.dataset))
         return
-    run(args.requests, Path(args.out), Path(args.dataset), args.verbose)
+    run(args.requests, Path(args.out), Path(args.dataset), args.verbose, use_llm=not args.no_llm,
+        workers=args.workers)
 
 
 if __name__ == "__main__":

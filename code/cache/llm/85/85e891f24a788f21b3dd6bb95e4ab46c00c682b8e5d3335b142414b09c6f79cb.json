@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n\n",
+  "tool_calls": [
+   {
+    "id": "call-7c3e3b07-49ed-469a-b63e-e8fe43ef3867",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account\":\"\",\"verdict\":\"revise\",\"account_evidence\":[],\"concerns\":[\"No evidence links account_7174 or account_5754 to the requester (user_407, leonie.d7762@zoho.com, 33676775985, or hash 4d0121f462a1e1f6e5fc299c5764e501d51865e1d125461acca46a4b625937cf).\",\"subject_evidence shows only audit_record_2559 is linked to user_407; the account processed by the workflow cannot be determined from available evidence.\",\"analytics_542 observation at audit_at shows exists=true, has_pii=false but does not confirm ANONYMIZED state; no identifiers tying it to the requester are present in the observation.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2889,
+  "completion_tokens": 255,
+  "total_tokens": 3144
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-c3fb8e1c-617d-491e-bc5a-c5532df5f40f",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"verdict\":\"revise\",\"concerns\":[\"No evidence links account_5754 or account_7174 to the requester's identifiers (email, phone, hash, user_ref).\",\"audit_record_4216 is linked to user_406 but is an audit log, not the primary profile account.\",\"analytics_8973 has no identifier evidence tying it to the requester.\"],\"account_evidence\":[],\"account\":\"\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2917,
+  "completion_tokens": 139,
+  "total_tokens": 3056
+ }
+}

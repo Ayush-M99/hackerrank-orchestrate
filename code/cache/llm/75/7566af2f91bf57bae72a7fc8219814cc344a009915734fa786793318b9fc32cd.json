@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n\n",
+  "tool_calls": [
+   {
+    "id": "call-b8a0bc70-1f2e-4e0c-8f3b-2e51cdb1ba44",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account\":\"account_9317\",\"account_evidence\":[\"evidence_83\",\"activity_2592\"],\"concerns\":[\"Rules engine status COMPLETE contradicts reported_status PARTIALLY_COMPLETE; workflow activity_2592 shows PARTIAL result at 2026-06-30T10:13:39Z.\",\"Account linkage to requester relies on fingerprint score (3) and workflow timing; no direct identifier (email/phone/hash/user_ref) observed on account_9317 record at audit_at.\"],\"verdict\":\"revise\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 3225,
+  "completion_tokens": 171,
+  "total_tokens": 3396
+ }
+}

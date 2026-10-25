@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n\n",
+  "tool_calls": [
+   {
+    "id": "call-166e41ae-222c-4412-9113-312c5afd51ca",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account_evidence\":[],\"account\":\"\",\"concerns\":[\"No evidence links account_5482 or account_7012 to the requester (user_28). The rules engine's account pick is unsupported.\",\"The rules answer claims status COMPLETE, but the only DELETE_RECORD activity for account_5482 (activity_3529) reported FAILED, and the account_service observation shows the account ABSENT at audit_at. This is consistent with the account never existing or already deleted, but the workflow did not succeed per its own activity.\",\"All other resources in the steps (audit_record_9265, backup_838, data_flow_2337, support_2351) are correctly tied to user_28 via record_identifiers and show the expected states at audit_at.\"],\"verdict\":\"revise\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 3210,
+  "completion_tokens": 229,
+  "total_tokens": 3439
+ }
+}

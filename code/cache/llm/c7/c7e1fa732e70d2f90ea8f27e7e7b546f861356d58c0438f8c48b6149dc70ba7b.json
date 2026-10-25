@@ -1,0 +1,14 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "message": {
+  "content": "{\"results\":[{\"id\":1,\"label\":\"NON_DELETION\",\"reason\":\"Change email, keep account\"},{\"id\":2,\"label\":\"DELETION\",\"reason\":\"Remove personal data from deleted record\"},{\"id\":3,\"label\":\"DELETION\",\"reason\":\"Audit deletion confirmation\"},{\"id\":4,\"label\":\"NON_DELETION\",\"reason\":\"Request data export, keep account\"},{\"id\":5,\"label\":\"DELETION\",\"reason\":\"Erase account and related copies\"},{\"id\":6,\"label\":\"DELETION\",\"reason\":\"Finish incomplete deletion\"},{\"id\":7,\"label\":\"DELETION\",\"reason\":\"Verify account removal\"},{\"id\":8,\"label\":\"DELETION\",\"reason\":\"Close account, restrict backups\"},{\"id\":9,\"label\":\"DELETION\",\"reason\":\"Permanently delete account\"},{\"id\":10,\"label\":\"NON_DELETION\",\"reason\":\"Stop marketing, keep account\"},{\"id\":11,\"label\":\"NON_DELETION\",\"reason\":\"Correct surname, no erasure\"},{\"id\":12,\"label\":\"DELETION\",\"reason\":\"Remove search result\"}]}",
+  "reasoning_content": "We need to label each. Let's go through.\n\n1: change email, keep account. NON_DELETION.\n\n2: internal deleted-account record still shows personal details. They want keep only reference needed, remove rest. That's deletion of personal data. So DELETION.\n\n3: audit deletion, confirm account fully removed. That's deletion audit. DELETION.\n\n4: download info, keep account. NON_DELETION.\n\n5: erase account, handle copies. DELETION.\n\n6: deletion incomplete, account and search result still found. Need finish deletion. DELETION.\n\n7: verify profile gone, retained for security limited. That's deletion audit. DELETION.\n\n8: close account permanently, backups allowed but cannot restore personal profile. That's deletion. DELETION.\n\n9: permanently delete account, confirm. DELETION.\n\n10: stop promotional emails, keep account. NON_DELETION.\n\n11: correct surname, no removal. NON_DELETION.\n\n12: account page gone, old profile appears in search. Remove search result. That's deletion. DELETION.\n\nReturn JSON."
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 737,
+  "total_tokens": 1190,
+  "completion_tokens": 453,
+  "prompt_tokens_details": null
+ }
+}

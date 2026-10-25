@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\"results\": [{\"id\": 1, \"label\": \"DELETION\", \"reason\": \"Full account deletion requested with archive and search results\"}, {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"Account and identity document deletion requested\"}, {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"Complete account closure to stop data sharing\"}, {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"Remove records under both emails and switch off integrations\"}, {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"Check for remnants under old email address\"}, {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"Permanent deletion including linked identifiers\"}, {\"id\": 7, \"label\": \"NON_DELETION\", \"reason\": \"Information request, no erasure asked\"}, {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"Check and complete pending deletion\"}, {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"Remove remaining profile copy after confirmation\"}, {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"Inspect and verify removal of account and analytics\"}, {\"id\": 11, \"label\": \"NON_DELETION\", \"reason\": \"Marketing opt-out only, keep account active\"}, {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"Remove name and contact details, keep internal reference\"}, {\"id\": 13, \"label\": \"NON_DELETION\", \"reason\": \"Update mobile number, keep account active\"}, {\"id\": 14, \"label\": \"NON_DELETION\", \"reason\": \"Login reset requested, do not close account\"}, {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"Remove account and linked personal information\"}]}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 829,
+  "completion_tokens": 413,
+  "total_tokens": 1242,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

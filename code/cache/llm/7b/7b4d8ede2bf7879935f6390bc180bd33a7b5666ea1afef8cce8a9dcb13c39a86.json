@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-1de3559a-7f98-47d4-a43d-755ecbd37bb8",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account_evidence\":[],\"concerns\":[\"No observation or activity record for either account_7340 or account_6635 contains any of the requester's identifiers (emails, phones, hashes, user_id). The rules engine's pick of account_7340 is not supported by evidence linking that account to the requester.\",\"backup_5192 is linked to the requester via email e.wright8483@gmail.com (evidence_66), but the account that owns this backup cannot be determined from available data.\"],\"verdict\":\"revise\",\"account\":\"\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2473,
+  "completion_tokens": 169,
+  "total_tokens": 2642
+ }
+}

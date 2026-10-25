@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-0bdb3416-2d0a-41bd-bbe4-f15b04bae640",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"verdict\":\"revise\",\"account_evidence\":[],\"account\":\"\",\"concerns\":[\"No observation links either candidate account (account_7518 or account_4643) to the requester's identifiers; account cannot be determined from evidence.\",\"export_8598 and search_2936 still exist and contain the requester's email (hcollins447986@fastmail.com) as of audit_at, so the rules engine's INCOMPLETE status is correct but the account it named is unsupported.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2815,
+  "completion_tokens": 158,
+  "total_tokens": 2973
+ }
+}

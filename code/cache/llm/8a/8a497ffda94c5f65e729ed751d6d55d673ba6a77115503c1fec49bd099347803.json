@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-dc3c5236-0a9a-44de-a395-58002a0ac44c",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"verdict\":\"revise\",\"account\":\"\",\"account_evidence\":[],\"concerns\":[\"No observation ties any of the three candidate accounts (account_4552, account_5549, account_7146) to the requester's identifiers (emails, phones, hashes, user_id).\",\"The rules engine picked account_5549, but there is zero evidence linking that account to the requester.\",\"Both resources in the answer (search_8181, support_5830) are confirmed to contain the requester's email arthur-fontaine83@proton.me, so they correctly belong to the requester.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 3163,
+  "completion_tokens": 184,
+  "total_tokens": 3347
+ }
+}

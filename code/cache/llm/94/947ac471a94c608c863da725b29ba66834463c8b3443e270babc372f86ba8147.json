@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-27755795-f1b6-445b-9658-606916c5ff0c",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"concerns\":[\"No evidence ties account_4514 or account_8804 to the requester's identifiers (costa.larissa@icloud.com, 5521990320721, user_104, or hash f9bcd1f4d492c192b0b20d6833f3de1f50267ed740a50d9c516c086d38195c4a).\",\"Subject evidence shows search_7223 and audit_record_8723 belong to the requester, but neither candidate account has observations linking it to those identifiers.\",\"Rules engine flagged ambiguous_workflow_account; without identifier evidence on either account, the correct account cannot be determined.\"],\"account\":\"\",\"verdict\":\"revise\",\"account_evidence\":[]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2690,
+  "completion_tokens": 238,
+  "total_tokens": 2928
+ }
+}

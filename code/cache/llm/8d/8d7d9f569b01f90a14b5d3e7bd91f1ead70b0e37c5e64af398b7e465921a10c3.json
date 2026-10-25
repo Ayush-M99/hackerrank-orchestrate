@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-91062cb8-dc41-4539-b782-bac7b6787104",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"verdict\":\"revise\",\"account\":\"\",\"account_evidence\":[],\"concerns\":[\"No observation or activity ties either candidate account (account_4176 or account_5815) to the requester's identifiers (email smorgan9115@fastmail.com, phone 447700900094, hash c037c6954e96fb11b8e23e9a7f72e22a89f04f8f477286615271ec73e70ca870, user_id user_94).\",\"The rules engine flagged 'ambiguous_workflow_account' and picked account_4176, but no evidence proves that account belongs to the requester.\",\"Export_8827 and search_5672 are confirmed to contain the requester's email (evidence_89), so those resources are correctly linked to the subject.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2759,
+  "completion_tokens": 261,
+  "total_tokens": 3020
+ }
+}

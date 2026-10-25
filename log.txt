@@ -495,3 +495,31 @@ repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
 worktree=main
 parent_agent=none
 
+
+## [2026-10-25T13:40:00Z] Build and run the LLM agent layer (NVIDIA build), reports, packaging
+
+User Prompt (verbatim, secrets redacted):
+go, finish the whole thinf
+
+Agent Response Summary:
+Built the agent layer in code/agent/:
+- an NVIDIA OpenAI-compatible client with retries, model fallback, a disk cache and a token ledger;
+- batched LLM intent labelling with a majority vote (rules + Nemotron-3.5-Lightning + an Ultra judge on disputes);
+- a Nemotron-3-Ultra tool-use investigator over read-only engine tools, routed to the 118 flagged cases;
+- an evidence gate that accepts an account revision only when cited, tool-shown evidence names both the account and the requester.
+On the samples the gated agent equals the rules score (seq 0.933 on 30), while the ungated ablation drops to 0.867, which shows the gate is needed. On the full run (657 calls, ~1.58M tokens, $0 on free endpoints) no hint passed the gate, so output.csv is byte-identical to the rules answer and reproducible offline from the committed cache. Added a vision cross-check (Super-VL vs OCR), an intent model comparison (5 models), 9 offline gate checks, a generated usage report, an updated evaluation report, the READMEs and interview notes.
+
+Actions:
+* created code/agent/{__init__,llm,intent_llm,tools,investigator,orchestrator,vision}.py and code/prompts/{intent,investigate,vision}.md
+* engine hint hooks in code/audit/engine.py (audit(req, hints)), pre-tie-break candidates in code/audit/activity.py
+* code/main.py agent mode (--no-llm, --workers); code/evaluation/{agent_eval,agent_gate_checks,vision_crosscheck,write_usage_report}.py
+* full agent run on 518 cases, plus two cached reruns (identical output); validator 0 problems; custom 10/10, adversarial 23/23, robustness PASS, gate 9/9
+* rewrote code/evaluation/usage_report.md, extended evaluation_report.md, READMEs, code/INTERVIEW_NOTES.md; rebuilt code.zip and agent-trace.zip (redacted)
+
+Context:
+tool=Claude Code
+model=claude-opus-5-5
+branch=main
+repo_root=/home/user/repo_src/hackerrank-orchestrate-october26-main
+worktree=main
+parent_agent=none

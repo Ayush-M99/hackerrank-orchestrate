@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-6624a14a-6de0-4c53-a4f8-ec4d82cf94fe",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account\":\"\",\"concerns\":[\"No evidence links account_6635 or account_7340 to the requester's identifiers (email, phone, hash, or user_ref). The rules engine's account_6635 cannot be verified as the requester's account.\",\"audit_record_753 is correctly linked to user_446 and observed PRESENT at audit_at, matching step 2.\"],\"account_evidence\":[],\"verdict\":\"revise\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2266,
+  "completion_tokens": 143,
+  "total_tokens": 2409
+ }
+}

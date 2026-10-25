@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\n  \"results\": [\n    {\"id\": 1, \"label\": \"DELETION\", \"reason\": \"explicit permanent account-deletion request\"},\n    {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"request for definitive account suppression in French\"},\n    {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"asking to close account and delete personal data\"},\n    {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"explicit permanent account deletion request\"},\n    {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"requesting deletion of account registered to email\"},\n    {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"asking to permanently delete account and check records\"},\n    {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"asking to remove account and linked personal info\"},\n    {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"asking to remove account and linked personal info\"},\n    {\"id\": 9, \"label\": \"NON_DELETION\", \"reason\": \"asks to contact if verification info needed, not deletion itself\"},\n    {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"asking account to be erased with review of eligible data\"},\n    {\"id\": 11, \"label\": \"DELETION\", \"reason\": \"asking to erase account linked to email\"},\n    {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"account no longer used, wants permanent deletion\"},\n    {\"id\": 13, \"label\": \"DELETION\", \"reason\": \"request to delete account and personal data\"},\n    {\"id\": 14, \"label\": \"DELETION\", \"reason\": \"account no longer used, wants permanent deletion\"},\n    {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"request to delete account and personal data\"}\n  ]\n}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 944,
+  "completion_tokens": 441,
+  "total_tokens": 1385,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\n  \"results\": [\n    {\"id\": 1, \"label\": \"DELETION\", \"reason\": \"Permanent account-deletion request with linked identifiers\"},\n    {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"Begin deletion process for account with associated records\"},\n    {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"Close account and process personal-data deletion across systems\"},\n    {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"Submit request to delete account and personal data with confirmation\"},\n    {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"Close account and delete associated personal data across systems\"},\n    {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"Permanently delete account and send confirmation after process\"},\n    {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"Close account and process personal-data deletion, handle copies\"},\n    {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"Erase account and handle copies within deletion scope\"},\n    {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"Remove account and personal information linked across systems\"},\n    {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"Close account and process personal-data deletion with confirmation\"},\n    {\"id\": 11, \"label\": \"DELETION\", \"reason\": \"Begin deletion process, review eligible data for deletion or de-identification\"},\n    {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"Treat as permanent account deletion, apply to relevant records\"},\n    {\"id\": 13, \"label\": \"DELETION\", \"reason\": \"Permanently delete account, review connected identifiers\"},\n    {\"id\": 14, \"label\": \"DELETION\", \"reason\": \"Treat as permanent deletion under standard procedure, confirm result\"},\n    {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"Permanently delete account under standard procedure, send confirmation\"}\n  ]\n}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 921,
+  "completion_tokens": 464,
+  "total_tokens": 1385,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

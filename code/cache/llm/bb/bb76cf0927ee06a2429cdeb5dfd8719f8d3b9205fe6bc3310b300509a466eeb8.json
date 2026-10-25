@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-c3f5423d-6e83-448e-8232-345501ce92d1",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account_evidence\":[],\"verdict\":\"revise\",\"account\":\"\",\"concerns\":[\"No evidence links any of the three candidate accounts (account_6996, account_8353, account_9091) to the requester's identifiers (user_293, noor.m4996@outlook.com, 971549870677, email hash). The rules engine flagged 'ambiguous_workflow_account' and picked account_8353, but no observation or activity on any candidate account contains the requester's identifiers. The only resource tied to the requester is audit_record_1269 (evidence_75), which is an audit log, not the primary profile account. Therefore the account processed by this request's workflow cannot be determined from available evidence.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2579,
+  "completion_tokens": 220,
+  "total_tokens": 2799
+ }
+}

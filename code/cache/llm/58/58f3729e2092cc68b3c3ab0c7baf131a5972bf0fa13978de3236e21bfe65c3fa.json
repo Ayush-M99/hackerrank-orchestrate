@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-33f6dc13-139b-4b1d-9922-64b68822d22c",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"verdict\":\"revise\",\"account\":\"\",\"concerns\":[\"No evidence links account_4264 or account_7650 to the requester (user_242, ogunleye.obinna@gmail.com, 2348031827611, or hash f7fc10a9d4337ade5b8f975f2a5b4ebf678efa746ee7966593662f10ad59795a).\",\"subject_evidence shows only audit_record_9314 contains user_ref user_242; neither account record has an observation tying it to the requester.\",\"The rules engine flagged ambiguous_workflow_account; without identifier evidence the correct account cannot be determined.\"],\"account_evidence\":[]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2615,
+  "completion_tokens": 227,
+  "total_tokens": 2842
+ }
+}

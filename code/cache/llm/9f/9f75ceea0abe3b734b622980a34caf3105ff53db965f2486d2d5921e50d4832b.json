@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\n  \"results\": [\n    {\"id\": 1, \"label\": \"DELETION\", \"reason\": \"explicitly requests permanent account deletion\"},\n    {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"requests to delete account and personal data\"},\n    {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"requests permanent account deletion with associated records\"},\n    {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"requests to close account and delete personal data\"},\n    {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"requests to close account and delete personal data\"},\n    {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"requests account erasure and handling of copies\"},\n    {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"requests to delete account and personal data including linked info\"},\n    {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"requests to erase account and handle copies\"},\n    {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"requests to close account and delete personal data\"},\n    {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"requests permanent deletion of no longer used account\"},\n    {\"id\": 11, \"label\": \"DELETION\", \"reason\": \"requests deletion of account and linked information\"},\n    {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"requests permanent deletion of no longer used account\"},\n    {\"id\": 13, \"label\": \"DELETION\", \"reason\": \"requests permanent deletion with confirmation of outcome\"},\n    {\"id\": 14, \"label\": \"DELETION\", \"reason\": \"explicitly requests permanent account deletion\"},\n    {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"requests deletion following retention requirements\"}\n  ]\n}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 921,
+  "completion_tokens": 441,
+  "total_tokens": 1362,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

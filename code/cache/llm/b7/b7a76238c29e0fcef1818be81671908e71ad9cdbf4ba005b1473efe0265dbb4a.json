@@ -1,0 +1,21 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "tool_calls": [
+   {
+    "id": "call-0867156d-2d06-442c-8ba8-a2faeee5ea13",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"verdict\": \"revise\", \"account\": \"\", \"account_evidence\": [], \"concerns\": [\"No evidence links any candidate account (account_392, account_669, account_7605) to the requester's identifiers (user_224, wright.sophie@icloud.com, 447700900224, email hash). The rules engine's pick of account_392 is unsupported.\", \"audit_record_9964 correctly belongs to the requester (user_refs contains user_224) and is PRESENT at audit_at, matching step 2.\", \"analytics_8127 is observed as existing and not anonymized at audit_at (has_pii=false but exists=true, no ANONYMIZED state), contradicting step 3's claim of ANONYMIZED.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 3513,
+  "completion_tokens": 198,
+  "total_tokens": 3711
+ }
+}

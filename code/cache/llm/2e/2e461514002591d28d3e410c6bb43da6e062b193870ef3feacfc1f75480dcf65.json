@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "message": {
+  "content": "{\"system\": \"Northstar Shop\", \"records\": [{\"resource_id\": \"export_1261\", \"emails\": [\"marcus.lee@northstar.shop\"], \"user_refs\": [], \"state\": \"Collecting\"}, {\"resource_id\": \"export_1260\", \"emails\": [\"ingrid.dahl@outlook.com\"], \"user_refs\": [], \"state\": \"Ready\"}, {\"resource_id\": \"export_1259\", \"emails\": [\"sara.kim@northstar.shop\"], \"user_refs\": [], \"state\": \"Packaging\"}, {\"resource_id\": \"export_1258\", \"emails\": [\"daniel.park@northstar.shop\"], \"user_refs\": [], \"state\": \"Ready\"}]}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2154,
+  "completion_tokens": 174,
+  "total_tokens": 2328,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

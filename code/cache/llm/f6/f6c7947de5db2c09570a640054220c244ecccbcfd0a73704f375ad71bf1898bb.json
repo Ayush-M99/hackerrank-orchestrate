@@ -1,0 +1,14 @@
+{
+ "model": "openai/gpt-oss-20b",
+ "message": {
+  "content": "{\"results\":[{\"id\":1,\"label\":\"DELETION\",\"reason\":\"Verify account removal\"},{\"id\":2,\"label\":\"DELETION\",\"reason\":\"Confirm profile gone\"},{\"id\":3,\"label\":\"DELETION\",\"reason\":\"Delete traces and disable sync\"},{\"id\":4,\"label\":\"DELETION\",\"reason\":\"Erase profile and personal details\"},{\"id\":5,\"label\":\"DELETION\",\"reason\":\"Erase account and confirm\"},{\"id\":6,\"label\":\"NON_DELETION\",\"reason\":\"Request data copy only\"},{\"id\":7,\"label\":\"DELETION\",\"reason\":\"Close account and delete details\"},{\"id\":8,\"label\":\"DELETION\",\"reason\":\"Delete account and confirm\"},{\"id\":9,\"label\":\"DELETION\",\"reason\":\"Remove records for both emails\"},{\"id\":10,\"label\":\"DELETION\",\"reason\":\"Delete export file\"},{\"id\":11,\"label\":\"NON_DELETION\",\"reason\":\"Request data copy only\"},{\"id\":12,\"label\":\"DELETION\",\"reason\":\"Delete personal data, keep stats\"},{\"id\":13,\"label\":\"DELETION\",\"reason\":\"Delete account and confirm\"},{\"id\":14,\"label\":\"DELETION\",\"reason\":\"Permanent deletion request\"},{\"id\":15,\"label\":\"DELETION\",\"reason\":\"Close account and delete data\"]}",
+  "reasoning_content": "We need label each. 1-5,7-10,12-15 are deletion. 6,11 are non. 2-5 are deletion. 8,9,13,14,15 deletion. 12 deletion. So all except 6,11. Provide reasons short."
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 916,
+  "total_tokens": 1253,
+  "completion_tokens": 337,
+  "prompt_tokens_details": null
+ }
+}

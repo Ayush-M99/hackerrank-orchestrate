@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "message": {
+  "content": "{\"system\": \"Sentinel\", \"records\": [{\"resource_id\": \"audit_record_003\", \"emails\": [], \"user_refs\": [\"user_03\"], \"state\": \"Valid\"}, {\"resource_id\": \"audit_record_002\", \"emails\": [], \"user_refs\": [\"user_03\"], \"state\": \"Valid\"}, {\"resource_id\": \"audit_record_001\", \"emails\": [], \"user_refs\": [\"user_03\"], \"state\": \"Valid\"}, {\"resource_id\": \"audit_record_006\", \"emails\": [], \"user_refs\": [\"user_03\"], \"state\": \"Valid\"}, {\"resource_id\": \"audit_record_005\", \"emails\": [], \"user_refs\": [\"user_03\"], \"state\": \"Valid\"}, {\"resource_id\": \"audit_record_004\", \"emails\": [], \"user_refs\": [\"user_03\"], \"state\": \"Valid\"}]}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2154,
+  "completion_tokens": 223,
+  "total_tokens": 2377,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

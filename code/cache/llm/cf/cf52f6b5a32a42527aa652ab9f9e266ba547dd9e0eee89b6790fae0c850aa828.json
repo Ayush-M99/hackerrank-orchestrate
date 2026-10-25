@@ -1,0 +1,12 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "{\"results\": [{\"id\": 1, \"label\": \"DELETION\", \"reason\": \"Verify account deletion and audit\"}, {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"Confirm profile gone and unidentifiable\"}, {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"Remove traces and disable sync\"}, {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"Remove profile and personal details\"}, {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"Erase account and confirm completion\"}, {\"id\": 6, \"label\": \"NON_DELETION\", \"reason\": \"Request copy of invoices only\"}, {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"Close account and remove profile\"}, {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"Permanent account deletion request\"}, {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"Remove records for both addresses\"}, {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"Delete export file after closure\"}, {\"id\": 11, \"label\": \"NON_DELETION\", \"reason\": \"Request data copy, keep account\"}, {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"Delete account, anonymize analytics\"}, {\"id\": 13, \"label\": \"DELETION\", \"reason\": \"Complete account deletion request\"}, {\"id\": 14, \"label\": \"DELETION\", \"reason\": \"Permanent account deletion request\"}, {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"Close account and delete data\"}]}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 891,
+  "completion_tokens": 381,
+  "total_tokens": 1272
+ }
+}

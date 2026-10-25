@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\n  \"results\": [\n    {\"id\": 1, \"label\": \"DELETION\", \"reason\": \"explicit deletion request with confirmation check\"},\n    {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"explicit erase request with review of eligible data\"},\n    {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"close account and delete personal data under standard procedure\"},\n    {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"explicit deletion process request with confirmation\"},\n    {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"permanent delete request with correct treatment and confirmation\"},\n    {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"explicit erase request with application to relevant records\"},\n    {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"deletion process request with retention requirements review\"},\n    {\"id\": 8, \"label\": \"NON_DELETION\", \"reason\": \"opt-out only, account and order history kept\"},\n    {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"erase account with linked information and confirmation\"},\n    {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"permanent deletion request with review of eligible data\"},\n    {\"id\": 11, \"label\": \"NON_DELETION\", \"reason\": \"correct misspelling without removing records\"},\n    {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"deletion request with pre-completion record check\"},\n    {\"id\": 13, \"label\": \"DELETION\", \"reason\": \"deletion request with confirmation after process\"},\n    {\"id\": 14, \"label\": \"DELETION\", \"reason\": \"submit deletion request with record check before confirmation\"},\n    {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"permanent deletion request with retention requirements and confirmation\"}\n  ]\n}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 894,
+  "completion_tokens": 442,
+  "total_tokens": 1336,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-0acab78f-7844-4a6d-8c51-9e94bdf67797",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"concerns\":[\"No observation links account_3685 or account_5678 to the requester's identifiers (email, phone, hash, or user_ref). The rules engine's account pick (account_3685) is unsupported by evidence.\",\"search_1118 and support_2134 still exist and contain PII (email nakamura.sota@gmail.com, user_ref user_206) as of audit_at, contradicting the rules answer's VERIFICATION steps that claim ABSENT/REDACTED states.\",\"audit_record_2697 is correctly PRESENT and linked to user_206 (hash + user_ref), matching the rules answer.\"],\"account_evidence\":[],\"verdict\":\"revise\",\"account\":\"\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 3039,
+  "completion_tokens": 209,
+  "total_tokens": 3248
+ }
+}

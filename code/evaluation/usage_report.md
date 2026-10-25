@@ -1,50 +1,71 @@
 # Usage Report — final full-dataset run
 
-Run that produced the submitted `output.csv`:
+Run that produced the submitted `output.csv` (all 518 requests):
 
 ```bash
-python3 code/main.py --fresh-ocr      # cleared the OCR cache first, so every screenshot was re-read
+python3 code/main.py            # engine + LLM agent layer (NVIDIA build)
 ```
 
-Raw counters are written by `code/main.py` to `code/cache/usage.json`.
+Counters come from `code/cache/usage.json` (written by `main.py`) and the token ledger in
+`agent/llm.py`. The figures below are from the first, uncached run, when every model call went to
+the API. Every answer is cached in `code/cache/llm/`, so a rerun makes 0 API calls (667 cache hits) and reproduces the same CSV.
 
 ## Models
 
-| Provider | Model | Role | Where it runs |
-|---|---|---|---|
-| RapidOCR (open source, PaddleOCR-derived) | `rapidocr-onnxruntime` 1.2.3 — DBNet text detection + CRNN text recognition (ONNX) | Reads the 11 console screenshots | Local CPU via onnxruntime 1.29.0 |
-| — | No LLM / hosted model | Intent, identity, state, policy and planning are deterministic code | — |
+| Provider | Model | Role |
+|---|---|---|
+| NVIDIA build (integrate.api.nvidia.com) | `nvidia/nemotron-3-ultra-550b-a55b` | Investigator agent (tool-use loop on routed cases) + intent dispute judge |
+| NVIDIA build (integrate.api.nvidia.com) | `nvidia/nemotron-3.5-lightning-30b-a3b` | Intent labels for every unique request text (batched 15/call, thinking off) |
+| NVIDIA build (integrate.api.nvidia.com) | `openai/gpt-oss-20b` | Fallback for both roles when the primary model is unavailable |
+| Local (RapidOCR 1.2.3, ONNX) | DBNet + CRNN | Reads the 11 screenshots used by the engine |
+| Local (Poppler pdftotext / pypdf) | — | Reads the 4 PDFs |
 
-The design choice was deliberate: every output field is an exact identifier or a fixed ordering
-rule, so hosted LLM calls were not needed for accuracy. The engine exposes a single seam
-(`audit/evidence/media.py::ocr_boxes` and `audit/intent.py::classify`) where a hosted
-vision/LLM model could be added later.
+## Per-model calls and tokens (final full run)
 
-## Per-model calls, tokens and cost
+| Model | API calls | Failed calls (HTTP 429 after 4 retries) | Input tokens | Output tokens | Total tokens | Model time (s) |
+|---|---|---|---|---|---|---|
+| `nvidia/nemotron-3-ultra-550b-a55b` | 632 | 3 | 1,510,294 | 37,819 | 1,548,113 | 2920.2 |
+| `nvidia/nemotron-3.5-lightning-30b-a3b` | 25 | 0 | 23,062 | 10,869 | 33,931 | 109.1 |
+| **Overall** | **657** | **3** | **1,533,356** | **48,688** | **1,582,044** | |
 
-| Model | Calls | Input tokens | Output tokens | Total tokens | Est. cost |
-|---|---|---|---|---|---|
-| pypdf / Poppler pdftotext (local) | 4 PDFs, text cached by hash | n/a | n/a | n/a | $0.00 |
-| RapidOCR (local) | 11 image inferences (935 text boxes) | n/a (images) | n/a | n/a | $0.00 (local CPU, ~22.8 s total, ~2.1 s/image) |
-| Hosted LLM | 0 | 0 | 0 | 0 | $0.00 |
-| **Overall** | **11 local inferences, 0 API calls** | **0** | **0** | **0** | **$0.00** |
-
-## Per-request figures (518 requests)
+## Per-request figures
 
 | Figure | Value |
 |---|---|
-| Hosted model calls per request | 0 |
-| Tokens per request (total / average) | 0 / 0 |
-| OCR inferences per request | 11 / 518 ≈ 0.021 (each screenshot is read once, shared by all requests) |
-| Estimated cost per request | $0.00 |
-| Wall-clock, full run with fresh OCR | 23.8 s (≈ 46 ms per request; ~23 s of it is OCR) on 4 vCPU x86_64 — OCR time varies with CPU load (20–36 s observed) |
-| Wall-clock, full run with OCR cache | ≈ 1.2 s (identifier-indexed linking; ~0.6 ms per request at 10x scale) |
+| Requests | 518 |
+| Model calls per request (average) | 1.27 |
+| Tokens total / per request (average) | 1,582,044 / 3,054 |
+| Input / output tokens per request | 2,960 / 94 |
+| Cases routed to the investigator | 118 (23%) |
+| Tokens per routed case (investigator only, approx.) | 13,120 |
+| Estimated cost total / per request | **$0.00 / $0.00**: NVIDIA build free hosted endpoints (no per-token billing on this account) |
+| Wall-clock of the cold run | 620 s (6 parallel investigations) |
+| Wall-clock of a cached rerun | 1.8 s |
+
+If these calls were billed, cost would be total tokens × the provider's per-token price; the
+token counts above are the inputs for that estimate.
+
+The 3 failed calls ended 3 investigations early (the rules answer stood for those cases). They
+were completed by the next run, which made 10 further Ultra calls (≈30k tokens). A third run made
+0 calls, and every run produced a byte-identical `output.csv`.
+
+Separate from the submission run: `evaluation/vision_crosscheck.py` made 11 calls to
+`nvidia/nemotron-3.5-super-vl-120b-a12b` (23,632 input / 1,663 output tokens), and
+`evaluation/agent_eval.py` made 15 intent-comparison calls (5 models × 3 batches) plus
+12 investigator calls on the samples. All are cached as well.
+
+## What the agent did on this run
+
+- Intent: 375 unique texts labelled by the LLM, 4 rule/LLM disputes sent to the judge, 0 cases where the vote changed the rule verdict.
+- Investigations: 118 routed cases; verdicts {'confirm': 6, 'revise': 112}; tool calls {'workflow_candidates': 118, 'subject_evidence': 118, 'resource_timeline': 287, 'submit_decision': 118}.
+- Account revisions accepted by the evidence gate: 0. The rest are kept as reviewer concerns in `code/cache/agent_run.json`.
 
 ## Efficiency notes
 
-- Evidence (94 files → ~2,950 observations) is parsed **once** per run and indexed by resource;
-  an inverted identifier index means each request only touches observations sharing one of its
-  identifiers, so cost grows with the evidence about that person, not with the dataset size.
-- OCR output is cached by image SHA-256 (`code/cache/ocr/`), making reruns bit-identical and
-  removing the OCR dependency for anyone re-running the submission.
-- No API keys, credentials or network access are required.
+- Only uncertain cases reach the expensive model; intent is batched 15 texts per call, with
+  thinking disabled on the Nemotron hybrids (≈0.3 s instead of ≈30 s per call; with the tuned
+  prompt it labels 42/42 labelled texts correctly).
+- Evidence is parsed once and indexed by identifier, so engine cost per request stays at ~1 ms.
+- Retries with backoff absorb most 429/502/503 responses from the free tier. The fallback model takes
+  over when the primary fails on a conversation's first turn.
+- No API key is stored anywhere: it is read from `NVIDIA_API_KEY` or injected by the egress proxy.

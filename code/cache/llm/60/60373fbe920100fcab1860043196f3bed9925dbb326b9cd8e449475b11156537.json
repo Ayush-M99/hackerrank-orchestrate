@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\"results\": [{\"id\": 1, \"label\": \"DELETION\", \"reason\": \"explicit account deletion request\"}, {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"permanent account-deletion request\"}, {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"remove account and personal information\"}, {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"account deletion request with confirmation\"}, {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"permanent deletion request with confirmation\"}, {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"delete account and personal data request\"}, {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"erase account with retention compliance\"}, {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"account deletion with retention requirements\"}, {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"delete account and personal data with confirmation\"}, {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"permanent deletion with confirmation\"}, {\"id\": 11, \"label\": \"DELETION\", \"reason\": \"delete account and personal data with copy handling\"}, {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"solicita eliminación permanente de cuenta\"}, {\"id\": 13, \"label\": \"DELETION\", \"reason\": \"delete account under standard procedure\"}, {\"id\": 14, \"label\": \"DELETION\", \"reason\": \"permanent account-deletion request\"}, {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"erase account with identifier scope\"}]}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 929,
+  "completion_tokens": 385,
+  "total_tokens": 1314,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

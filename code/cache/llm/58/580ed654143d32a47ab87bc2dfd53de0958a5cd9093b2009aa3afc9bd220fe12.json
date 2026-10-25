@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-7a7faf48-4eac-4ff7-aee2-66252ba38c87",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account\":\"\",\"concerns\":[\"No evidence links account_4771 or account_7907 to the requester's identifiers (walker.charlotte@gmail.com, 447700900302, hash a60efa094a22f64e9b2d5e76d3fcd46956ba89e9cc7f2bb29867d47c355c457c, user_302).\",\"Rules engine status COMPLETE contradicts reported_status PARTIALLY_COMPLETE.\",\"audit_record_4759 is linked to user_302 but is an audit log, not the user's account profile.\"],\"account_evidence\":[],\"verdict\":\"revise\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2350,
+  "completion_tokens": 218,
+  "total_tokens": 2568
+ }
+}

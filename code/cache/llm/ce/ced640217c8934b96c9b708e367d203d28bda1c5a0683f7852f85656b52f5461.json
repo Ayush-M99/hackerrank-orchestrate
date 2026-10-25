@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-129634a0-9143-4d86-8c26-bf4ed0a9a41d",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account_evidence\":[],\"concerns\":[\"No evidence links account_2138 or account_1140 to the requester (user_396, nadia.popescu@gmail.com, 48822014905, or hash).\",\"The only resource tied to the requester is audit_record_7361 (evidence_69 shows user_refs: [user_396]).\",\"Both candidate workflow runs reported PARTIAL, but the rules answer claims COMPLETE.\"],\"verdict\":\"revise\",\"account\":\"\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2288,
+  "completion_tokens": 164,
+  "total_tokens": 2452
+ }
+}

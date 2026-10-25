@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-f293dc99-bb64-4c9b-8f60-d89db97132a2",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"concerns\":[\"No observation links either candidate account (account_6373 or account_2761) to the requester's identifiers (email aoi-mori@proton.me, phone 819006760102, hash 1b281589fd4791fe7aabf50c0cd7dfa6da4d7c709328692f0d1ec4905e692def, or user_ref user_453).\",\"The rules engine flagged 'ambiguous_workflow_account' and picked account_6373, but the evidence shows both accounts have only a DELETE_RECORD activity with no identifying data.\",\"Resources search_887 and support_2055 are confirmed to belong to the requester (evidence_43 shows their email and user_ref), but the account processed by the deletion workflow cannot be determined from available evidence.\"],\"verdict\":\"revise\",\"account\":\"\",\"account_evidence\":[]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 3029,
+  "completion_tokens": 271,
+  "total_tokens": 3300
+ }
+}

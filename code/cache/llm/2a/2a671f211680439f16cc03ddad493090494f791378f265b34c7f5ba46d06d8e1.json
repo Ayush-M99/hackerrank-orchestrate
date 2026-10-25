@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-49da32a9-0cbf-4ad6-889d-4fd3a0474332",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account\":\"\",\"concerns\":[\"No evidence links account_731 or account_2352 to the requester (user_275 / lucia.r2454@zoho.com). The subject_evidence shows user_275 on audit_record_8228, backup_9728, data_flow_2439, support_2036, but neither account resource carries that identifier. The rules engine flagged 'ambiguous_workflow_account' and picked account_731, but without identifier proof the correct account cannot be determined.\"],\"verdict\":\"revise\",\"account_evidence\":[]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 3227,
+  "completion_tokens": 178,
+  "total_tokens": 3405
+ }
+}

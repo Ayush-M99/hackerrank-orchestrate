@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-164e9e76-ad99-4d65-a492-ad7d014ac63a",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"verdict\":\"revise\",\"account\":\"\",\"concerns\":[\"No evidence links any candidate account (account_410, account_7015, account_9155) to the requester's identifiers (a.patel22@yahoo.com, 919000447450, email hash, user_547). Account observations are empty; only DELETE_RECORD activity events exist. The rules engine's pick (account_410) is unsupported by identifier evidence.\",\"The rules answer claims COMPLETE status with VERIFY_RECORD_ABSENT for account_410, but no observation confirms the account is absent at audit_at. The only evidence (evidence_52) covers audit_record_7352 and tombstone_8774, which are linked to user_547, not to any account resource.\"],\"account_evidence\":[]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2870,
+  "completion_tokens": 240,
+  "total_tokens": 3110
+ }
+}

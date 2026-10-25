@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "message": {
+  "content": "{\n  \"system\": \"Nimbus Object Storage\",\n  \"records\": [\n    {\n      \"resource_id\": \"delivery_confirmation_19.pdf\",\n      \"emails\": [],\n      \"user_refs\": [],\n      \"state\": \"Standard\"\n    },\n    {\n      \"resource_id\": \"delivery_confirmation_20.pdf\",\n      \"emails\": [],\n      \"user_refs\": [],\n      \"state\": \"Standard\"\n    },\n    {\n      \"resource_id\": \"return_label_4821.pdf\",\n      \"emails\": [],\n      \"user_refs\": [],\n      \"state\": \"Standard\"\n    },\n    {\n      \"resource_id\": \"return_label_4876.pdf\",\n      \"emails\": [],\n      \"user_refs\": [],\n      \"state\": \"Standard\"\n    },\n    {\n      \"resource_id\": \"invoice_NS-10493.pdf\",\n      \"emails\": [],\n      \"user_refs\": [],\n      \"state\": \"Standard\"\n    },\n    {\n      \"resource_id\": \"parcel_damage_7713.jpg\",\n      \"emails\": [],\n      \"user_refs\": [],\n      \"state\": \"Standard\"\n    },\n    {\n      \"resource_id\": \"customer_export_2026-02-10.zip\",\n      \"emails\": [],\n      \"user_refs\": [],\n      \"state\": \"Standard\"\n    },\n    {\n      \"resource_id\": \"customer_export_2026-02-12.zip\",\n      \"emails\": [],\n      \"user_refs\": [],\n      \"state\": \"Standard\"\n    }\n  ]\n}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2211,
+  "completion_tokens": 347,
+  "total_tokens": 2558,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

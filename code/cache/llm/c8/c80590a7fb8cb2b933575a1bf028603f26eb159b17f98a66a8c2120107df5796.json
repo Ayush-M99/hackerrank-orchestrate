@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-61d0c8d2-1603-4369-8494-e1c3116a51fa",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"verdict\":\"revise\",\"account\":\"\",\"account_evidence\":[],\"concerns\":[\"No evidence links account_2761 or account_6373 to the requester's identifiers (emails, phones, hashes, user_ref). The rules engine flagged 'ambiguous_workflow_account' and picked account_2761, but neither candidate account has observations showing the requester's identifiers. The audit_record_1171 (step 2) is linked to user_455, but the account processed by the deletion workflow cannot be determined from available evidence.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2362,
+  "completion_tokens": 164,
+  "total_tokens": 2526
+ }
+}

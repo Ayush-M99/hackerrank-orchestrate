@@ -1,0 +1,68 @@
+{
+  "requests_file": "deletion_requests.csv",
+  "requests": 518,
+  "seconds_total": 619.68,
+  "mode": "agent",
+  "llm_api_calls": 657,
+  "llm_input_tokens": 1533356,
+  "llm_output_tokens": 48688,
+  "estimated_cost_usd": 0.0,
+  "agent": {
+    "llm": {
+      "per_model": {
+        "nvidia/nemotron-3-ultra-550b-a55b": {
+          "calls": 632,
+          "cache_hits": 0,
+          "errors": 3,
+          "input_tokens": 1510294,
+          "output_tokens": 37819,
+          "seconds": 2920.2
+        },
+        "nvidia/nemotron-3.5-lightning-30b-a3b": {
+          "calls": 25,
+          "cache_hits": 0,
+          "errors": 0,
+          "input_tokens": 23062,
+          "output_tokens": 10869,
+          "seconds": 109.1
+        }
+      },
+      "total": {
+        "calls": 657,
+        "cache_hits": 0,
+        "errors": 3,
+        "input_tokens": 1533356,
+        "output_tokens": 48688
+      }
+    },
+    "online": true,
+    "routed_cases": 118,
+    "hinted_cases": 0
+  },
+  "ocr": {
+    "images": 11,
+    "ocr_model_runs": 0,
+    "cache_hits": 11,
+    "boxes": 935,
+    "seconds": 0.0,
+    "unreadable": []
+  },
+  "pdf": {
+    "documents": 4,
+    "cache_hits": 4,
+    "pdftotext": 0,
+    "pypdf": 0,
+    "unreadable": []
+  },
+  "observations": 2919,
+  "flags": {
+    "no_account_observation": 22,
+    "ambiguous_workflow_account": 108,
+    "unresolved_workflow_account": 12
+  },
+  "status_counts": {
+    "COMPLETE": 150,
+    "INCOMPLETE": 358,
+    "NOT_APPLICABLE": 10
+  }
+}

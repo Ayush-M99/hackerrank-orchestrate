@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-4b1ad8fe-ee07-4c6a-a54e-fd8f27104c0c",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account_evidence\":[],\"verdict\":\"revise\",\"account\":\"\",\"concerns\":[\"No evidence links any of the three candidate accounts (account_410, account_7015, account_9155) to the requester's identifiers (thandiwe.m6866@zoho.com, 27728616082, hash). The rules engine's pick of account_7015 is unsupported.\",\"export_7364 and search_898 are confirmed to belong to the requester (email thandiwe.m6866@zoho.com present in record_identifiers) and are still PRESENT at audit_at, matching the FINDING steps.\",\"audit_record_4128 has no observations or activity up to audit_at; its state cannot be verified as PRESENT, so the VERIFICATION step 7 is unsupported.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2678,
+  "completion_tokens": 240,
+  "total_tokens": 2918
+ }
+}

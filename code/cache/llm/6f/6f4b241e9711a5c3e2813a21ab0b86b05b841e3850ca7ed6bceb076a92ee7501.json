@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\n  \"results\": [\n    {\"id\": 1, \"label\": \"DELETION\", \"reason\": \"explicitly requests permanent account deletion\"},\n    {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"erase account under standard procedure\"},\n    {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"permanent account-deletion request\"},\n    {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"requests deletion of account and linked info\"},\n    {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"asking to remove account and personal info\"},\n    {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"erase account under standard procedure\"},\n    {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"request for permanent account deletion\"},\n    {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"erase account and apply correct treatment\"},\n    {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"request to delete account and personal data\"},\n    {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"ask to erase account and check connected records\"},\n    {\"id\": 11, \"label\": \"DELETION\", \"reason\": \"erase account across covered systems\"},\n    {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"wants to close account and delete data\"},\n    {\"id\": 13, \"label\": \"DELETION\", \"reason\": \"request to erase account and handle copies\"},\n    {\"id\": 14, \"label\": \"DELETION\", \"reason\": \"erase account and include linked info\"},\n    {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"ask to remove account and linked info\"}\n  ]\n}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 906,
+  "completion_tokens": 419,
+  "total_tokens": 1325,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

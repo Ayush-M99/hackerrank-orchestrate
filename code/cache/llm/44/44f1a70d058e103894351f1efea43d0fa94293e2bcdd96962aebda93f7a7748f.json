@@ -1,0 +1,21 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "tool_calls": [
+   {
+    "id": "call-e1b93513-aa02-4108-9569-f267718d519b",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\n  \"verdict\": \"revise\",\n  \"account\": \"\",\n  \"account_evidence\": [],\n  \"concerns\": [\n    \"No account among the six candidates has any observation linking it to the requester's identifiers (ingrid.berg@gmail.com, 46706080579, hash d20798c6b1a7d41ba95c475efe9e7f2bda516db89ceedef306a9b6db324023ef, or user_408). The rules engine's pick of account_163 is unsupported.\",\n    \"The three resources the answer acts on (search_9987, data_flow_8300, audit_record_896) are all linked to the requester by email or user_ref, but the account that should have been deleted cannot be identified from evidence.\",\n    \"Rules answer status INCOMPLETE with flags unresolved_workflow_account, ambiguous_workflow_account, no_account_observation is consistent with the evidence; however the account field must be cleared because no evidence ties any candidate account to the requester.\"\n  ]\n}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 4011,
+  "completion_tokens": 260,
+  "total_tokens": 4271
+ }
+}

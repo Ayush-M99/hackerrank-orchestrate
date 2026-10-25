@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-1b924352-3299-455b-b640-a0c917bf488e",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"concerns\":[\"No evidence links account_5715 or account_9862 to the requester's identifiers (emails, phones, hashes, user_ref). The rules engine's account pick (account_5715) is unsupported.\",\"data_flow_373 is linked to the requester via email elena.romero88@outlook.com and is ACTIVE at audit_at, matching step 1. audit_record_4078 is linked via user_ref user_54 and is PRESENT at audit_at, matching step 4.\",\"account_5715 has no observations at or before audit_at; its state cannot be verified as ABSENT (step 3). analytics_2572 has no evidence linking it to the requester; step 5 cannot be verified.\"],\"verdict\":\"revise\",\"account_evidence\":[],\"account\":\"\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2821,
+  "completion_tokens": 233,
+  "total_tokens": 3054
+ }
+}

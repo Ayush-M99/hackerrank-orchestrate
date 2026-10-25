@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-3b5bad88-362d-4534-9e26-e1cc60e0109d",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"concerns\":[\"No evidence links account_631 or account_5661 to the requester (user_57, lars-nielsen@proton.me, 46706323307, or hash 8c2d8dfdc193a1870387d7f05c12e54122f1f0c13b223a96e41c53bf526b6f59). The rules engine flagged ambiguous_workflow_account and picked account_631, but neither candidate account has observations showing the requester's identifiers.\",\"audit_record_962 (step 2) is correctly linked to user_57 via user_ref in evidence_05 and state is PRESENT as assumed.\",\"analytics_9069 (step 3) shows ANONYMIZED state (exists=true, has_pii=false) at audit_at, matching the answer, but no observation ties it to the requester's identifiers.\"],\"account\":\"\",\"account_evidence\":[],\"verdict\":\"revise\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2796,
+  "completion_tokens": 289,
+  "total_tokens": 3085
+ }
+}

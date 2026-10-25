@@ -1,0 +1,19 @@
+{
+ "model": "minimaxai/minimax-m3.1-flash",
+ "message": {
+  "content": "{\"results\":[{\"id\":1,\"label\":\"DELETION\",\"reason\":\"Requests account, archive, and search-result deletion with permitted retention.\"},{\"id\":2,\"label\":\"DELETION\",\"reason\":\"Requests deletion of account and submitted identity document.\"},{\"id\":3,\"label\":\"DELETION\",\"reason\":\"Requests complete account closure and ending integration data transfers.\"},{\"id\":4,\"label\":\"DELETION\",\"reason\":\"Requests removal of records under both addresses and disabling integration.\"},{\"id\":5,\"label\":\"DELETION\",\"reason\":\"Audits prior deletion for remnants tied to the old address.\"},{\"id\":6,\"label\":\"DELETION\",\"reason\":\"Explicitly requests permanent account deletion across linked identifiers.\"},{\"id\":7,\"label\":\"NON_DELETION\",\"reason\":\"Requests information disclosure only and explicitly not erasure.\"},{\"id\":8,\"label\":\"DELETION\",\"reason\":\"Follows up failed deletion and requests checking and completion.\"},{\"id\":9,\"label\":\"DELETION\",\"reason\":\"Requests removal of remaining profile copies after deletion.\"},{\"id\":10,\"label\":\"DELETION\",\"reason\":\"Audits a failed deletion request across account and analytics systems.\"},{\"id\":11,\"label\":\"NON_DELETION\",\"reason\":\"Requests marketing removal only while retaining service communications.\"},{\"id\":12,\"label\":\"DELETION\",\"reason\":\"Requests partial deletion of name and contact details.\"},{\"id\":13,\"label\":\"NON_DELETION\",\"reason\":\"Requests mobile-number correction while keeping account active.\"},{\"id\":14,\"label\":\"NON_DELETION\",\"reason\":\"Requests login reset and explicitly forbids account closure.\"},{\"id\":15,\"label\":\"DELETION\",\"reason\":\"Requests account and linked personal-information deletion.\"}]}",
+  "reasoning_content": "We need answer JSON only, classify 15. Need ensure reasons max 12 words. Let's inspect each.\n\n1 delete account including archive and search result, security retention okay -> DELETION.\n2 delete account and identity doc -> DELETION.\n3 disconnected, integration active, close account completely and stop sending data -> deletion.\n4 remove records under both addresses and switch off integration copying back into search/analytics. This is deletion of records, even integration switch off. DELETION.\n5 changed email before deleting; check nothing tied old address left, even hidden systems. Follow-up deletion audit -> DELETION.\n6 permanent account deletion include linked identifiers -> DELETION.\n7 tell what personal info, explicitly not erase -> NON.\n8 Spanish: tried delete yesterday, error, check if data remains and complete deletion -> DELETION.\n9 deleted, confirmation, email still recognized, remove remaining copy -> DELETION.\n10 privacy page says request failed, inspect actual systems and tell whether account and identifiable analytics removed. This is audit/follow-up deletion, even asks tell whether already removed. DELETION.\n11 marketing only, still wants receipts/service -> NON.\n12 remove name/contact, internal deleted-account reference okay -> partial deletion -> DELETION.\n13 replace mobile, leave active -> NON.\n14 reset login, do not close -> NON.\n15 remove account and personal info, review identifiers, let know reviewed -> DELETION.\n\nNeed JSON valid. Reasons <=12 words. Could use concise. Ensure no names/emails. Output only JSON."
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 955,
+  "completion_tokens": 684,
+  "total_tokens": 1639,
+  "prompt_tokens_details": {
+   "cached_tokens": 896
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 315
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-97738ce0-92ac-4639-8705-55d10537c511",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"concerns\":[\"No evidence links account_2259 or account_7578 to the requester (user_110 / ionescu.pavel@gmail.com / phones / hash). Both accounts have only DELETE_RECORD activity rows with no identifier observations. The rules engine flagged 'ambiguous_workflow_account' and picked account_2259, but neither candidate is proven to belong to the requester.\"],\"account_evidence\":[],\"verdict\":\"revise\",\"account\":\"\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 3020,
+  "completion_tokens": 146,
+  "total_tokens": 3166
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "model": "minimaxai/minimax-m3.1-flash",
+ "message": {
+  "content": "{\"results\":[{\"id\":1,\"label\":\"DELETION\",\"reason\":\"Verifies prior account deletion and distinguishes unrelated records.\"},{\"id\":2,\"label\":\"DELETION\",\"reason\":\"Requests confirmation that profile and identifying records are gone.\"},{\"id\":3,\"label\":\"DELETION\",\"reason\":\"Requests removal of remaining traces and prevention of recreation.\"},{\"id\":4,\"label\":\"DELETION\",\"reason\":\"Requests profile removal and cleaning personal details from conversations.\"},{\"id\":5,\"label\":\"DELETION\",\"reason\":\"Explicitly requests account erasure and confirmation.\"},{\"id\":6,\"label\":\"NON_DELETION\",\"reason\":\"Requests invoice copies while explicitly retaining profile and history.\"},{\"id\":7,\"label\":\"DELETION\",\"reason\":\"Requests account closure and removal of attached personal details.\"},{\"id\":8,\"label\":\"DELETION\",\"reason\":\"Requests permanent account deletion and verification of identifiers.\"},{\"id\":9,\"label\":\"DELETION\",\"reason\":\"Requests removal of records linked to old and current addresses.\"},{\"id\":10,\"label\":\"DELETION\",\"reason\":\"Requests deletion of an export file after account closure.\"},{\"id\":11,\"label\":\"NON_DELETION\",\"reason\":\"Requests information copy and explicitly refuses deletion or changes.\"},{\"id\":12,\"label\":\"DELETION\",\"reason\":\"Requests account deletion while permitting anonymous statistics.\"},{\"id\":13,\"label\":\"DELETION\",\"reason\":\"Requests complete account deletion and verification of identifiers.\"},{\"id\":14,\"label\":\"DELETION\",\"reason\":\"Explicitly requests permanent account deletion and completion confirmation.\"},{\"id\":15,\"label\":\"DELETION\",\"reason\":\"Requests account closure and associated personal-data deletion.\"}]}",
+  "reasoning_content": "We need answer JSON only, classify each. Need carefully reason max 12 words reasons. All except 6 and 11 likely deletion. Need inspect 1: verify account deleted, audit prior deletion, explicitly deletion. DELETION. 2 check latest state confirm profile gone remaining records cannot identify me. deletion. 3 traces search support analytics handle disable sync recreate. deletion. 4 remove profile and personal details from earlier support conversations, conversation may stay due another customer. deletion partial. 5 erase account. deletion. 6 copy invoices leave profile and purchase history in place. non deletion. 7 close remove. deletion. 8 French permanent deletion. deletion. 9 remove records old/current addresses. deletion. 10 closed account but old download data link works delete export. deletion. 11 copy info, don't delete/change. non. 12 deleting account, keep anonymous stats but nothing analytics point back. deletion. 13 Japanese complete deletion. deletion. 14 explicit permanent account deletion. deletion. 15 close account process personal-data deletion. deletion.\n\nNeed JSON valid, reasons &lt;=12 words. Could use concise. Ensure no names/emails. Let's count reasons perhaps all under 12. Need only JSON."
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 976,
+  "completion_tokens": 613,
+  "total_tokens": 1589,
+  "prompt_tokens_details": {
+   "cached_tokens": 896
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 252
+  }
+ }
+}

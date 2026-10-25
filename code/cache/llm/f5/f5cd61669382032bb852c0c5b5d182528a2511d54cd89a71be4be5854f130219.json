@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-f1fa7adc-e872-4a41-a4ec-7f476baa9ef4",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"verdict\":\"revise\",\"account_evidence\":[],\"concerns\":[\"No evidence links account_7225 or account_4842 to the requester's identifiers (email, phone, hash, user_ref). The rules engine's account pick (account_7225) is unsupported.\",\"tombstone_7389 and audit_record_3831 are correctly tied to user_550 via identifiers and hash.\",\"Step 3 (VERIFY_RECORD_ABSENT on account_7225) cannot be validated because the account's link to the requester is unproven.\"],\"account\":\"\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2779,
+  "completion_tokens": 179,
+  "total_tokens": 2958
+ }
+}

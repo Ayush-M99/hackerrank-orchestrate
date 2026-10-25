@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\n  \"results\": [\n    {\"id\": 1, \"label\": \"DELETION\", \"reason\": \"explicit request to erase account and personal data\"},\n    {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"request to close account and remove profile and personal details\"},\n    {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"request for definitive suppression of account and identifiers per privacy procedure\"},\n    {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"request to remove records linked to old and current email addresses\"},\n    {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"request to delete old export file that still works\"},\n    {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"request to delete account while allowing anonymous statistics, no analytics linking back to user\"},\n    {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"request for complete deletion of account and identification information per privacy procedures\"},\n    {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"request for permanent account deletion with record check and confirmation\"},\n    {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"request to close account and process personal-data deletion with record check\"},\n    {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"request to remove personal details from internal deleted-account record, keep only reference needed\"},\n    {\"id\": 11, \"label\": \"NON_DELETION\", \"reason\": \"asking to audit existing deletion, not requesting erasure\"},\n    {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"request to erase account and handle copies within scope\"},\n    {\"id\": 13, \"label\": \"DELETION\", \"reason\": \"request to investigate and finish deletion after being told it was complete\"},\n    {\"id\": 14, \"label\": \"NON_DELETION\", \"reason\": \"asking to verify existing deletion, not requesting new erasure\"},\n    {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"request to close account permanently with restricted backups\"}\n  ]\n}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 891,
+  "completion_tokens": 485,
+  "total_tokens": 1376,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

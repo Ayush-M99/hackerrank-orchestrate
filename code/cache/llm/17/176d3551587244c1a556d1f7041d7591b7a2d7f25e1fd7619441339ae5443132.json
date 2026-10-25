@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-9c1dfacd-9786-4c4b-8b4a-3e48adba7361",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account_evidence\":[],\"account\":\"\",\"concerns\":[\"No evidence links account_8136 or account_7244 to the requester's identifiers (email, phone, hash, or user_ref). The rules engine's account pick (account_8136) is unsupported.\",\"All four resources in subject_evidence (search_2591, data_flow_5281, legal_hold_2227, audit_record_3441) are tied to user_503 and the requester's email, but none is an account record. The workflow processed an account that cannot be verified as the requester's.\",\"Rules answer status INCOMPLETE conflicts with reported_status PARTIALLY_COMPLETE; however, the primary issue is the unverified account.\"],\"verdict\":\"revise\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 3264,
+  "completion_tokens": 219,
+  "total_tokens": 3483
+ }
+}

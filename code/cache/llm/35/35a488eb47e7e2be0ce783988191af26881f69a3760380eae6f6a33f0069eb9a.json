@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n\n",
+  "tool_calls": [
+   {
+    "id": "call-22290e4c-1bd8-4df8-ade7-fd47f0b31882",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account_evidence\":[],\"verdict\":\"revise\",\"account\":\"\",\"concerns\":[\"No evidence links either candidate account (account_8931 or account_7320) to the requester's identifiers (email, phone, hash, or user_ref). The subject_evidence shows audit_record_6244 and tombstone_205 belong to user_543, but neither account record contains those identifiers. Without proof of which account the requester owns, the account field must be empty.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2578,
+  "completion_tokens": 150,
+  "total_tokens": 2728
+ }
+}

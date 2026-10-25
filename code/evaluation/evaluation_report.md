@@ -7,6 +7,9 @@ python3 code/evaluation/main.py          # 32 labelled samples: metrics + per-ca
 python3 code/evaluation/custom_cases.py  # 10 custom trap cases built by us
 python3 code/evaluation/robustness.py    # perturbation / robustness probes on the real dataset
 python3 code/evaluation/adversarial_checks.py  # 23 targeted checks for externally reported failure modes and organizer rulings
+python3 code/evaluation/agent_eval.py    # rules vs agent vs ungated ablation + intent model comparison
+python3 code/evaluation/agent_gate_checks.py  # 9 offline checks of the agent's evidence gate and fallbacks
+python3 code/evaluation/vision_crosscheck.py  # local OCR vs hosted VLM on all screenshots
 python3 -m audit.validate ../output.csv  # (from code/) contract checks on the 518-row submission
 ```
 
@@ -20,7 +23,7 @@ python3 -m audit.validate ../output.csv  # (from code/) contract checks on the 5
 | Field-level accuracy | per field, position-aligned with the gold array (gold length as denominator) |
 | Sequence accuracy | the whole `steps_json` array identical to gold (every field, same order) **and** status correct |
 
-## Final results (32 labelled samples, rules + local OCR, no LLM)
+## Final results (32 labelled samples; identical for `--no-llm` and the gated agent run)
 
 | Metric | Score |
 |---|---|
@@ -44,6 +47,74 @@ no evidence captured after `audit_at`, empty `evidence_id` on future steps, ever
 resource verified). Status mix: 358 INCOMPLETE, 150 COMPLETE, 10 NOT_APPLICABLE — the 10
 non-deletion requests match the 10 independent `CLASSIFY_REQUEST … non-deletion` events in
 `system_activity.csv`.
+
+## Agent layer: rules vs agent (NVIDIA build models)
+
+The engine flags the cases where it had to choose. Each flagged case is investigated by
+`nvidia/nemotron-3-ultra-550b-a55b` in a tool-use loop over read-only engine tools. Every request
+text also gets an LLM intent label (see `code/README.md`). Commands:
+`python3 code/evaluation/agent_eval.py` and `python3 code/evaluation/agent_gate_checks.py`.
+
+**Samples (32 labelled; "30" excludes the organizer-ignored cases 18 and 20)**
+
+| variant | status32 | F1 32 | seq32 | status30 | F1 30 | seq30 | evidence30 |
+|---|---|---|---|---|---|---|---|
+| rules engine only (`--no-llm`) | 1.000 | 0.987 | 0.875 | 1.000 | 0.991 | 0.933 | 1.000 |
+| **agent, gated (submitted)** | 1.000 | 0.987 | 0.875 | 1.000 | 0.991 | 0.933 | 1.000 |
+| agent, ungated (ablation) | 1.000 | 0.976 | 0.812 | 1.000 | 0.979 | **0.867** | 1.000 |
+
+Two findings shaped the design.
+
+**1. The gate is necessary.** Applied blindly, the investigator's account proposals cost 2 exact
+sequences on the samples: case_28 drops its correct account, and case_29 swaps to the wrong one. The
+model is rightly cautious, but "no evidence proves which run was this person's" is not the same fact
+as "there was no account". So an account revision is accepted only when the agent cites an observation
+or activity it was shown that names both the account and the requester.
+`agent_gate_checks.py` holds 9 offline checks of this gate and of the fallbacks.
+
+**2. The LLM intent labeller needs a vote.**
+- Literal labelling: with thinking disabled and a literal prompt, Lightning labelled 13/32 deletion
+  samples as NON_DELETION ("asks to verify deletion, not request it").
+- After prompt tuning: 42/42 in one comparison run, but 4 disputes remained in the agent runs.
+- Final verdict: the majority of rules, Lightning and an Ultra judge. Every dispute resolved correctly.
+
+**Intent model comparison** (42 labelled texts: 32 deletion samples plus the 10 explicit non-deletion
+requests, which are also confirmed by `CLASSIFY_REQUEST … non-deletion` activity):
+
+| model | correct | answered | calls | input tok | output tok |
+|---|---|---|---|---|---|
+| nvidia/nemotron-3.5-lightning-30b-a3b (chosen: fastest) | 42/42 | 42 | 3 | 2,422 | 1,173 |
+| nvidia/nemotron-3-ultra-550b-a55b (judge) | 42/42 | 42 | 3 | 2,422 | 1,099 |
+| z-ai/glm-5.3 | 42/42 | 42 | 3 | 2,361 | 2,903 |
+| minimaxai/minimax-m3.1-flash | 42/42 | 42 | 3 | 2,766 | 1,964 |
+| openai/gpt-oss-20b | 27/42 | 27 | 3 | 2,509 | 1,212 (one batch returned unparseable JSON) |
+
+Not usable on this account: Nemotron-3-Super and Kimi-K2.6 (404), and Parse-2.0 (400 server
+configuration). Smoke tests are recorded in `model_selection.md`.
+
+**Full dataset (518 requests)**
+- Intent: 375 unique texts in 25 batched calls; 4 disputes went to the judge, which agreed with the
+  rules each time.
+- Investigations: 118 routed cases (23%), on average 5.3 tool calls per case. Verdicts were 6 confirm
+  and 112 revise. Almost all revisions were "account cannot be determined from evidence"; 5 named an
+  account, 4 of them different from the engine's pick, and none cited evidence that passed the gate.
+- Result: the agent's hints changed **0 rows**, so the submitted `output.csv` is byte-identical to the
+  rules answer.
+- What the agent did add is a per-case review trail (`code/cache/agent_run.json`):
+  - 91 concerns flag an account choice made by run-time fingerprint rather than by identifiers;
+  - 35 concerns independently confirm resource ownership;
+  - 18 concerns question a resource state.
+- A spot check shows such concerns can also be wrong. For case_53 the agent said "status should be
+  INCOMPLETE", but the output already is INCOMPLETE. This is why concerns stay advisory.
+
+**Screenshots: OCR vs hosted VLM** (`vision_crosscheck.md`, `nemotron-3.5-super-vl`). Resource ids
+agree 20/23 and emails 15/16. All disagreements were checked, and none favours the VLM:
+- The VLM put the user reference in place of a catalog-linked resource id (3 screens).
+- It dropped one character of the look-alike decoy `g.silva76.jr@`. Fuzzy reading like this is exactly
+  what would break decoy detection.
+- It missed `object_19` entirely.
+
+We therefore keep the local OCR reader in the decision path and use the VLM as a second reader.
 
 ## How each improvement moved the samples
 

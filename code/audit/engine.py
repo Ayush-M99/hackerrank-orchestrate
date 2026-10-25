@@ -115,6 +115,7 @@ class AuditEngine:
             actions = [a for rid in owned_by_case.get(case_id, ()) for a in acts_by_resource.get(rid, [])]
             return phase_score(actions, run_time.get(account, ""), phases) if run_time.get(account) else 0
 
+        self.run_score = score  # exposed to the agent's workflow_candidates tool
         matcher.break_ties(score)
         case_runs = {r["case_id"]: (run_time.get(matcher.account_for(r["case_id"]), ""), r["reported_at"])
                      for r in requests}
@@ -196,9 +197,13 @@ class AuditEngine:
                 and self._links_subject(subject, o)}
 
     # ---- per-case --------------------------------------------------------------
-    def audit(self, req: dict) -> CaseResult:
+    def audit(self, req: dict, hints: dict | None = None) -> CaseResult:
+        """`hints` are verified facts from the agent layer: `intent` (authorized, reason) replaces the
+        rule verdict; `account` replaces the workflow pick, and only when it is one of the runs the
+        matcher found compatible with this request."""
+        hints = hints or {}
         case_id, audit_at = req["case_id"], req["audit_at"]
-        authorized, why = classify(req["request_text"])
+        authorized, why = hints["intent"] if "intent" in hints else classify(req["request_text"])
         if not authorized:
             return CaseResult(case_id, "NOT_APPLICABLE", [], intent_reason=why)
 
@@ -212,6 +217,10 @@ class AuditEngine:
         resources = self.relevant_resources(subject, audit_at, since)
         account = self.workflow.account_for(case_id)
         tie = self.workflow.tie_breaks.get(case_id)
+        hinted = hints.get("account")
+        if hinted is not None and (hinted == "" or hinted in self.workflow.initial.get(case_id, ())):
+            account, tie = hinted, None
+            flags.append("agent_account")
         if account and tie and tie["margin"] == 0 and tie["candidates"] > 2:
             # Pure tie among 3+ runs: the pick is wrong more often than right, so do not assert it.
             flags.append("unresolved_workflow_account")

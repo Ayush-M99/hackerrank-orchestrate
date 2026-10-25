@@ -1,0 +1,12 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "{\"results\": [{\"id\": 1, \"label\": \"NON_DELETION\", \"reason\": \"Email change request, keep account\"}, {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"Remove personal details from deleted record\"}, {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"Audit prior deletion completeness\"}, {\"id\": 4, \"label\": \"NON_DELETION\", \"reason\": \"Data export request, keep account\"}, {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"Erase account and copies\"}, {\"id\": 6, \"label\": \"DELETION\", \"reason\": \"Investigate and finish deletion\"}, {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"Verify profile gone, retention limited\"}, {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"Close account, backups non-restorable\"}, {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"Permanently delete account, confirm\"}, {\"id\": 10, \"label\": \"NON_DELETION\", \"reason\": \"Marketing opt-out, keep account\"}, {\"id\": 11, \"label\": \"NON_DELETION\", \"reason\": \"Correct surname, no removal\"}, {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"Remove search result profile\"}]}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 702,
+  "completion_tokens": 310,
+  "total_tokens": 1012
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+ "message": {
+  "content": "{\n  \"results\": [\n    {\"id\": 1, \"label\": \"DELETION\", \"reason\": \"explicit request to delete account under standard procedure\"},\n    {\"id\": 2, \"label\": \"DELETION\", \"reason\": \"explicit request to erase account and review eligible data\"},\n    {\"id\": 3, \"label\": \"DELETION\", \"reason\": \"permanent account-deletion request with review of connected records\"},\n    {\"id\": 4, \"label\": \"DELETION\", \"reason\": \"request to begin deletion process and handle scoped copies\"},\n    {\"id\": 5, \"label\": \"DELETION\", \"reason\": \"explicit request to erase account with correct treatment of records\"},\n    {\"id\": 6, \"label\": \"NON_DELETION\", \"reason\": \"requests copy of invoices, explicitly says leave profile and history in place\"},\n    {\"id\": 7, \"label\": \"DELETION\", \"reason\": \"explicit request to erase account across systems covered by deletion policy\"},\n    {\"id\": 8, \"label\": \"DELETION\", \"reason\": \"request for permanent deletion of account and relevant records\"},\n    {\"id\": 9, \"label\": \"DELETION\", \"reason\": \"explicit request to erase account with retention requirements noted\"},\n    {\"id\": 10, \"label\": \"DELETION\", \"reason\": \"request to delete account and personal data with review of identifiers\"},\n    {\"id\": 11, \"label\": \"DELETION\", \"reason\": \"explicit request to erase account with identity and data review\"},\n    {\"id\": 12, \"label\": \"DELETION\", \"reason\": \"request to close account and process personal-data deletion with review\"},\n    {\"id\": 13, \"label\": \"DELETION\", \"reason\": \"request to delete account and personal data with retention requirements\"},\n    {\"id\": 14, \"label\": \"DELETION\", \"reason\": \"request to delete account and linked information with completion notice\"},\n    {\"id\": 15, \"label\": \"DELETION\", \"reason\": \"request to delete account across systems with confirmation of outcome\"}\n  ]\n}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 906,
+  "completion_tokens": 476,
+  "total_tokens": 1382,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

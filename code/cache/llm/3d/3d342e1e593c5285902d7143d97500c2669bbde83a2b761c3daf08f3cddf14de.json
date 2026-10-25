@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-1accc3d9-290c-40be-ae74-dc012145929e",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account\":\"\",\"account_evidence\":[],\"verdict\":\"revise\",\"concerns\":[\"No account observation links any candidate account to the requester's identifiers (user_297, yuki-takahashi@proton.me, 819070841570, or email hash).\",\"All three candidate accounts (account_7249, account_1618, account_9993) have only DELETE_RECORD activity with no identifying observations at or before audit_at.\",\"The rules engine's pick of account_7249 is unsupported by evidence; account must be set to empty string.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2543,
+  "completion_tokens": 180,
+  "total_tokens": 2723
+ }
+}

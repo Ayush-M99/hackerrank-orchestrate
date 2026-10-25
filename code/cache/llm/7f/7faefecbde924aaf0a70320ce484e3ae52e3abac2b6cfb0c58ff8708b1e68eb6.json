@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-7a37f3c1-0174-4e34-b037-9f3bd3c1e30e",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"account\":\"\",\"verdict\":\"revise\",\"account_evidence\":[],\"concerns\":[\"No evidence links account_8834 or account_5214 to the requester's identifiers (user_343, n.holm46@yahoo.com, 46707114051, email hash). The rules engine's account_8834 cannot be verified as the requester's account.\",\"audit_record_454 is correctly linked to user_343 and present at audit_at (evidence_71).\",\"analytics_3990 is anonymized at audit_at (evidence_71) but no identifier ties it to the requester.\"]}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 3042,
+  "completion_tokens": 195,
+  "total_tokens": 3237
+ }
+}

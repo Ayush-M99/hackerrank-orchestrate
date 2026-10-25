@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+ "message": {
+  "content": "{\n  \"system\": \"Northstar Shop\",\n  \"records\": [\n    {\n      \"resource_id\": \"marketing_001\",\n      \"emails\": [\"sj.park@naver.com\"],\n      \"user_refs\": [],\n      \"state\": \"Live\"\n    }\n  ]\n}"
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 1522,
+  "completion_tokens": 65,
+  "total_tokens": 1587,
+  "prompt_tokens_details": {
+   "audio_tokens": null,
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "accepted_prediction_tokens": null,
+   "audio_tokens": null,
+   "reasoning_tokens": 0,
+   "rejected_prediction_tokens": null
+  }
+ }
+}

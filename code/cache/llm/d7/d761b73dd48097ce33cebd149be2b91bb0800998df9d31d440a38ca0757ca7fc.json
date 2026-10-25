@@ -1,0 +1,22 @@
+{
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "message": {
+  "content": "\n",
+  "tool_calls": [
+   {
+    "id": "call-bdce6089-94ce-4e47-a695-51322279e79a",
+    "type": "function",
+    "function": {
+     "name": "submit_decision",
+     "arguments": "{\"verdict\":\"revise\",\"concerns\":[\"No observation links account_294 or account_8832 to the requester's identifiers (email, phone, hash, or user_ref). Both accounts have only DELETE_RECORD activity rows with no identifier evidence. The rules engine's account_294 assignment is unsupported.\"],\"account_evidence\":[],\"account\":\"\"}"
+    }
+   }
+  ]
+ },
+ "finish_reason": "tool_calls",
+ "usage": {
+  "prompt_tokens": 2787,
+  "completion_tokens": 120,
+  "total_tokens": 2907
+ }
+}
